@@ -103,5 +103,10 @@
     "match": "Australian Research Council",
     "image": "/images/logos/arc.png",
     "background": "#ffffff"
+  },
+  {
+    "match": "Academy of the Social Sciences in Australia",
+    "image": "/images/logos/assa.png",
+    "background": "#ffffff"
   }
 ]

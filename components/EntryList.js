@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { CoverThumb, findCover } from '@/components/Cover'
+import RichText from '@/components/RichText'
 
 // Generic list for publications, presentations, services, projects and media.
 // Entry shape: { title, authors?, venue?, year?, type?, description?, url?, venueUrl? }
@@ -53,7 +54,7 @@ export default function EntryList({ entries, empty = 'Nothing here yet.', showCo
                   ) : e.venue}
                 </p>
               )}
-              {e.description && <p className="type-body mt-2 max-w-3xl">{e.description}</p>}
+              {e.description && <p className="type-body mt-2 max-w-3xl"><RichText text={e.description} /></p>}
             </div>
           </li>
         )
@@ -74,7 +75,7 @@ function Roles({ roles }) {
             {r.url ? <Link href={r.url} className="underline-offset-4 hover:underline">{r.title}</Link> : r.title}
           </h4>
           <p className="type-small text-muted">{r.year}</p>
-          {r.description && <p className="type-body mt-1.5 max-w-3xl">{r.description}</p>}
+          {r.description && <p className="type-body mt-1.5 max-w-3xl"><RichText text={r.description} /></p>}
         </li>
       ))}
     </ol>

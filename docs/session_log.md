@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-23, Callum's MacBook Pro (2): to-do list
+- **Changed:** Added `docs/todo.md`, a running to-do list, and a rule in `AGENTS.md` to keep it current. The Associate Research Fellow role on the resume now links to the NIDG and OMCG projects. Descriptions in lists can now contain links. Homepage project cards show the funder's logo, like the publication cards. Added the Academy of the Social Sciences logo. NIPG page: added ethics approval (confirmed by Callum).
+- **Unfinished / next:** See `docs/todo.md`.
+- **Watch out for:** In descriptions, `*text*` now shows as italics and `[text](url)` as a link.
+
 ### 2026-12-23, Callum's MacBook Pro (2): header and resume links
 - **Changed:** Removed the name beside the home icon on inner pages. The resume ends with links to Publications, Commentary and Media coverage, which open in new tabs. The two Arts degrees are one entry, without the thesis grade.
 - **Unfinished / next:** Nothing outstanding.

@@ -1,8 +1,10 @@
 import Link from 'next/link'
 import data from '@/data/projects.json'
+import { CoverPanel, findCover } from '@/components/Cover'
 
 // Homepage list of the `current` projects in data/projects.json. `authors` says who leads each
-// one, so grants held by other people are not mistaken for Callum's.
+// one, so grants held by other people are not mistaken for Callum's. Cards match RecentPublications,
+// with the funder's logo from data/logos.json.
 export default function CurrentProjects() {
   return (
     <section className="bg-paper">
@@ -16,10 +18,15 @@ export default function CurrentProjects() {
         <ul className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
           {data.current.map((p) => (
             <li key={p.url} className="flex">
-              <Link href={p.url} className="group flex w-full flex-col bg-white border border-rule p-6 hover:border-ink transition-colors">
-                <h3 className="type-h3 group-hover:underline underline-offset-4">{p.title}</h3>
-                <p className="type-small text-muted mt-2">{p.authors}</p>
-                <p className="type-small italic text-muted mt-auto pt-4">{p.venue}, <span className="whitespace-nowrap">{p.year}</span></p>
+              <Link href={p.url} className="group flex w-full flex-col bg-white border border-rule hover:border-ink transition-colors">
+                <div className="relative h-36 overflow-hidden border-b border-rule bg-white">
+                  <CoverPanel cover={findCover(p)} />
+                </div>
+                <div className="flex flex-1 flex-col px-5 py-4">
+                  <h3 className="text-base font-semibold leading-snug group-hover:underline underline-offset-4">{p.title}</h3>
+                  <p className="text-[0.8125rem] leading-normal text-muted mt-1.5">{p.authors}</p>
+                  <p className="text-[0.8125rem] leading-normal italic text-muted mt-0.5">{p.venue}, <span className="whitespace-nowrap">{p.year}</span></p>
+                </div>
               </Link>
             </li>
           ))}
