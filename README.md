@@ -6,7 +6,9 @@ Personal site for Callum D. Jones. Next.js static export, deployed to GitHub Pag
 - Homepage "Recent research": the nine newest entries in `data/publications.json` by `date` (`YYYY-MM-DD` or `YYYY-MM`). Entries without a `date` are skipped
 - New publications: `.github/workflows/update-publications.yml` runs `scripts/update-publications.mjs` on the 1st and 15th of each month. It adds confident matches to `data/publications.json`, redeploys, and opens a GitHub issue for doubtful ones. To run it by hand: Actions > Update publications > Run workflow. To stop something being added or flagged again, list its DOI in `data/publications-review.json`
 - Grant page (`/projects/nipg`): edit `data/nipg.json`. Add progress to `updates` (`date`, `title`, `text`, optional `url`), newest first, and publications to `outputs`
-- PhD page (`/projects/phd`): edit `data/phd.json`. Add paragraphs to `overview`, and related publications to `outputs`. Both project pages share `components/ProjectPage.js`
+- PhD page (`/projects/phd`): edit `data/phd.json`. Add paragraphs to `overview`, and related publications to `outputs`. All project pages share `components/ProjectPage.js`
+- Other people's grants that Callum works on (`/projects/omcg`, `/projects/nidg`): edit `data/omcg.json` and `data/nidg.json`. Keep the investigators and `role` clear. To add an output, put its `url` from `data/publications.json` in `publications`
+- Project lists, and "Current projects" on the homepage: `data/projects.json`
 - Organisation logos: `data/logos.json`, matched on an entry's `venue`; images go in `public/images/logos/`. Reports, submissions, podcasts and radio without a logo get an icon
 - Journal covers: put the image in `public/images/covers/` and set it in `data/covers.json` (`match` is text found in the entry's `title` or `venue`; no image gives a lettered cover)
 - Colours and type: tokens at the top of `app/globals.css`

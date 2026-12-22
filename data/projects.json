@@ -3,10 +3,31 @@
     {
       "type": "National Intelligence Postdoctoral Grant",
       "title": "Mapping anti-authority extremism: developing and applying a typology-driven AI classification model",
-      "authors": "Callum D. Jones (lead investigator), with Chad Whelan and Lewis Mitchell",
+      "authors": "Callum D. Jones (lead investigator)",
       "venue": "Office of National Intelligence",
       "year": "2026–2028",
-      "url": "/projects/nipg"
+      "url": "/projects/nipg",
+      "role": "Lead investigator"
+    },
+    {
+      "type": "National Intelligence and Security Discovery Research Grant (NIDG)",
+      "title": "Using network science analytics for identifying, anticipating, and disrupting covert threats",
+      "authors": "Led by Chad Whelan, with David Bright, Matthew Roughan and Lewis Mitchell",
+      "role": "Researcher",
+      "venue": "Office of National Intelligence",
+      "year": "2023–2027",
+      "url": "/projects/nidg",
+      "description": "I work on this project as a researcher. The grant is held by the investigators named above."
+    },
+    {
+      "type": "Australian Research Council Discovery Project",
+      "title": "Analysing and disrupting outlaw motorcycle gangs in Australia",
+      "authors": "Led by David Bright, with Chad Whelan",
+      "role": "Researcher",
+      "venue": "Australian Research Council",
+      "year": "2024–2027",
+      "url": "/projects/omcg",
+      "description": "I work on this project as a researcher. The grant is held by David Bright and Chad Whelan."
     }
   ],
   "past": [

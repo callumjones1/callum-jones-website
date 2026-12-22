@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-23, Callum's MacBook Pro (2): project pages and homepage projects
+- **Changed:** New pages for two grants Callum works on but does not hold: `/projects/omcg` and `/projects/nidg` (both current). Homepage has a Current projects section below the publications. Removed AVERT from Editorial & Peer Review; it stays on the resume and in the bio. New green AVERT logo replaces the transparent one. Removed Chad Whelan and Lewis Mitchell from the NIPG, as they are not on that grant.
+- **Unfinished / next:** Nothing outstanding.
+- **Watch out for:** These are not Callum's grants. Keep the investigators and his role explicit wherever they appear. Only list outputs that came from the grant. NIDG is the team's name for the National Intelligence and Security Discovery Research Grant; its end date of June 2027 includes the follow-on award on Chad Whelan's Deakin profile.
+
 ### 2026-12-23, Callum's MacBook Pro (2): journal covers, menu and phone photo
 - **Changed:** Added the six missing journal covers (Conflict, Security & Development; Cultural Sociology; Information, Communication & Society; Media International Australia; Social Media + Society; Youth). Services is now Editorial & Peer Review, under the Research menu (address still `/services`). The phone headshot overlaps the light and dark bands again, at the smaller, centred size.
 - **Unfinished / next:** Nothing outstanding.

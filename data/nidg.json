@@ -1,0 +1,39 @@
+{
+  "title": "Using network science analytics for identifying, anticipating, and disrupting covert threats",
+  "subtitle": "A National Intelligence and Security Discovery Research Grant (NIDG) led by Chad Whelan",
+  "role": "The grant is held by Chad Whelan, David Bright, Matthew Roughan and Lewis Mitchell. I work on the project as a researcher and am not a named investigator.",
+  "overview": [
+    "The project uses network science to study organised crime, extremist and cybercriminal groups. It has two aims: to develop techniques that help focus intelligence collection and analysis, and to build simulated covert networks from real-world data so that disruption strategies can be tested on them."
+  ],
+  "details": [
+    {
+      "label": "Lead investigator",
+      "value": "Chad Whelan"
+    },
+    {
+      "label": "Investigators",
+      "value": "David Bright, Matthew Roughan and Lewis Mitchell"
+    },
+    {
+      "label": "My role",
+      "value": "Researcher"
+    },
+    {
+      "label": "Funding",
+      "value": "National Intelligence and Security Discovery Research Grant, Office of National Intelligence"
+    },
+    {
+      "label": "Dates",
+      "value": "December 2023 – June 2027, including a follow-on National Intelligence Explore Award"
+    }
+  ],
+  "contact": false,
+  "updates": [],
+  "outputs": [],
+  "publications": [
+    "https://arxiv.org/abs/2611.32181",
+    "https://doi.org/10.21428/cb6ab371.0715ebe6",
+    "https://doi.org/10.21428/cb6ab371.39254b45",
+    "https://doi.org/10.1080/17440572.2025.2534387"
+  ]
+}
