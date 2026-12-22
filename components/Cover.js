@@ -12,19 +12,19 @@ export function findCover(entry) {
 export function CoverPanel({ cover }) {
   if (cover.image && cover.wide) {
     return (
-      <div className="absolute inset-0 p-5" style={{ backgroundColor: cover.background }}>
+      <div className="absolute inset-0 p-4" style={{ backgroundColor: cover.background }}>
         <Image src={cover.image} alt="" width={600} height={350} className="h-full w-full object-contain" />
       </div>
     )
   }
   return (
-    <div className="absolute inset-0 flex items-center justify-center bg-ink-soft py-4">
+    <div className="absolute inset-0 flex items-center justify-center bg-ink-soft py-3">
       {cover.image ? (
         <Image src={cover.image} alt="" width={300} height={400} className="h-full w-auto shadow-xl" />
       ) : (
-        <div className="h-full aspect-[3/4] bg-paper-soft text-ink border-t-8 border-ink shadow-xl p-3 flex flex-col justify-between">
-          <span className="text-[0.95rem] font-bold leading-tight">{cover.name}</span>
-          <span className="h-px w-8 bg-ink/40" aria-hidden />
+        <div className="h-full aspect-[3/4] bg-paper-soft text-ink border-t-4 border-ink shadow-xl p-2 flex flex-col justify-between">
+          <span className="text-[0.7rem] font-bold leading-tight">{cover.name}</span>
+          <span className="h-px w-5 bg-ink/40" aria-hidden />
         </div>
       )}
     </div>

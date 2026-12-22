@@ -25,14 +25,14 @@ function formatDate(date) {
 export default function RecentPublications() {
   return (
     <section className="bg-paper">
-      <div className="max-w-site mx-auto px-6 py-16 md:py-20">
-        <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 mb-8">
+      <div className="max-w-site mx-auto px-6 py-12 md:py-16">
+        <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 mb-6">
           <h2 className="type-h2">Recent publications</h2>
           <Link href="/publications/papers" className="type-small font-semibold underline underline-offset-4">
             View all publications
           </Link>
         </div>
-        <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {recent.map((e) => {
             const cover = findCover(e)
             return (
@@ -43,16 +43,16 @@ export default function RecentPublications() {
                   rel="noopener noreferrer"
                   className="group flex h-full flex-col bg-white border border-rule hover:border-ink transition-colors"
                 >
-                  <div className="relative h-52 overflow-hidden border-b border-rule bg-white">
+                  <div className="relative h-36 overflow-hidden border-b border-rule bg-white">
                     <CoverPanel cover={cover} />
                   </div>
-                  <div className="p-6">
-                    <p className="text-xs text-muted mb-2">
+                  <div className="px-5 py-4">
+                    <p className="text-[0.7rem] text-muted mb-1.5">
                       <span className="font-semibold uppercase tracking-wider text-ink-soft">{cover.name}</span>
                       <span className="ml-2 whitespace-nowrap">{formatDate(e.date)}</span>
                     </p>
-                    <h3 className="text-lg font-semibold leading-snug line-clamp-3 group-hover:underline underline-offset-4">{e.title}</h3>
-                    <p className="type-small text-muted mt-2 line-clamp-2">{e.authors}</p>
+                    <h3 className="text-base font-semibold leading-snug line-clamp-3 group-hover:underline underline-offset-4">{e.title}</h3>
+                    <p className="text-[0.8125rem] leading-normal text-muted mt-1.5 line-clamp-2">{e.authors}</p>
                   </div>
                 </a>
               </li>

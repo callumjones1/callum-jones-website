@@ -33,11 +33,14 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Bio */}
-      <section className="max-w-site mx-auto px-6 py-16 md:py-24">
-        <div className="max-w-3xl mx-auto">
-          {site.shortBio.map((p, i) => (
-            <p key={i} className={i === 0 ? 'type-lead mb-6' : 'type-body text-muted mb-6'}><RichText text={p} /></p>
+      {/* Bio: lead paragraph on the left, the rest on the right, full content width */}
+      <section className="max-w-site mx-auto w-full px-6 py-14 md:py-20 grid lg:grid-cols-2 gap-x-16 gap-y-6">
+        <p className="type-lead lg:text-[1.5rem] lg:leading-normal">
+          <RichText text={site.shortBio[0]} />
+        </p>
+        <div>
+          {site.shortBio.slice(1).map((p, i) => (
+            <p key={i} className="type-body text-muted mb-6"><RichText text={p} /></p>
           ))}
           <Link href="/about" className="type-small font-semibold underline underline-offset-4">
             Read full bio
