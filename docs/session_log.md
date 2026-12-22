@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-22, Callum's MacBook Pro (2): visitor analytics
+- **Changed:** Added PostHog (`instrumentation-client.js`, `data/analytics.json`, new dependency `posthog-js`), a privacy page at `/privacy` with an opt-out button, and a footer link to it. Tested locally with intercepted requests before going live.
+- **Unfinished / next:** Check in PostHog (US region, project 836986) that live visits arrive with IP addresses and locations.
+- **Watch out for:** Run `npm install` after pulling. Decisions: everyone is tracked from page load, with a notice and no consent banner; no session recordings. If what is collected changes, update the privacy page. Node is not installed on this computer.
+
 ### 2026-12-22, Callum's MacBook Pro (2)
 - **Changed:** Created `docs/` and this log. Added instructions to `AGENTS.md` so Claude follows it each session. Starting point is commit `5e8fc26`, with this computer in sync with GitHub. For earlier changes, see `git log`.
 - **Unfinished / next:** Nothing outstanding.

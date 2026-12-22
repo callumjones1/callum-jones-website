@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import site from '@/data/site.json'
 import SocialLinks from '@/components/SocialLinks'
 
@@ -11,7 +12,9 @@ export default function Footer() {
         </div>
         <div className="flex flex-col items-start md:items-end gap-3">
           <SocialLinks variant="labels" />
-          <p className="text-xs text-white/50">© {new Date().getFullYear()} {site.name}</p>
+          <p className="text-xs text-white/50">
+            © {new Date().getFullYear()} {site.name} · <Link href="/privacy" className="underline underline-offset-4 hover:text-white">Privacy</Link>
+          </p>
         </div>
       </div>
     </footer>

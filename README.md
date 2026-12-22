@@ -12,6 +12,7 @@ Personal site for Callum D. Jones. Next.js static export, deployed to GitHub Pag
 - Menu: `lib/nav.js`
 - Headshot: `public/images/headshot.jpg`
 - CV: put a PDF in `public/` and set `"pdf": "/file.pdf"` in `data/resume.json`
+- Visitor analytics: PostHog, set in `data/analytics.json` and `instrumentation-client.js`. Runs only on the live domains in `siteHosts`, and only when `posthogToken` is set. Keep `app/privacy/page.js` in step with what is collected
 - Custom domain: set it in the repo's Settings > Pages, then re-run the deploy workflow. The path prefix adjusts itself
 
 ```
