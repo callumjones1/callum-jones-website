@@ -1,6 +1,6 @@
 import PageHeader from '@/components/PageHeader'
 import EntryList from '@/components/EntryList'
-import entries from '@/data/media.json'
+import sections from '@/data/media.json'
 
 export const metadata = { title: 'Media' }
 
@@ -9,7 +9,14 @@ export default function MediaPage() {
     <>
       <PageHeader title="Media" />
       <div className="max-w-site mx-auto px-6 py-16">
-        <EntryList entries={entries} />
+        <div className="space-y-14">
+          {sections.map((s) => (
+            <section key={s.heading}>
+              <h2 className="type-h2 mb-6">{s.heading}</h2>
+              <EntryList entries={s.items} />
+            </section>
+          ))}
+        </div>
       </div>
     </>
   )

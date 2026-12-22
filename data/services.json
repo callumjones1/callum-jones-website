@@ -1,16 +1,34 @@
 [
   {
-    "type": "Editorial",
-    "title": "Associate Editor",
-    "venue": "Terrorism and Political Violence",
-    "year": "Current",
-    "url": ""
+    "heading": "Editorial and networks",
+    "items": [
+      {
+        "type": "Editorial",
+        "title": "Associate Editor",
+        "venue": "Terrorism and Political Violence",
+        "year": "Jul 2024 – Present",
+        "url": ""
+      },
+      {
+        "type": "Research network",
+        "title": "Technical Coordinator and Executive Committee member",
+        "venue": "AVERT Research Network",
+        "year": "Jan 2026 – Present",
+        "url": "https://avert.net.au/people/callum-d-jones/"
+      }
+    ]
   },
   {
-    "type": "Research network",
-    "title": "Technical Lead",
-    "venue": "AVERT Research Network",
-    "year": "Current",
-    "url": "https://avert.net.au/people/callum-d-jones/"
+    "heading": "Peer review",
+    "list": [
+      "Australian Journal of Political Science",
+      "Conflict, Security & Development",
+      "European Journal of Cultural Studies",
+      "Global Crime",
+      "Journal of Youth Studies",
+      "Men and Masculinities",
+      "New Media & Society",
+      "Terrorism and Political Violence"
+    ]
   }
 ]

@@ -172,6 +172,22 @@
       "items": [
         {
           "type": "Book chapter",
+          "authors": "Callum D. Jones, Verity Trott, Marcus Maloney and Steven Roberts",
+          "title": "Andrew Tate and the Discursive Politics of Masculinity on Reddit",
+          "venue": "In Digital Masculinities. Oxford University Press",
+          "year": "In press",
+          "url": ""
+        },
+        {
+          "type": "Book chapter",
+          "authors": "Callum D. Jones, David Bright and Chad Whelan",
+          "title": "Disrupting organised criminal groups using Social Network Analysis",
+          "venue": "In Handbook of Network Criminology. Edward Elgar Publishing",
+          "year": "In press",
+          "url": ""
+        },
+        {
+          "type": "Book chapter",
           "title": "Gendered Environmental Propaganda: The Evolution of Far Right Political Messaging in Australia and New Zealand",
           "authors": "Imogen Richards and Callum D. Jones",
           "venue": "In Propaganda Studies in Criminology. Springer, 105–135",
@@ -252,6 +268,23 @@
       "covers": false,
       "items": [
         {
+          "type": "Report",
+          "authors": "Carlo Kopp and Callum D. Jones",
+          "date": "2026-08-13",
+          "title": "A Disinformation Defeat Capacity Maturity Model for Nations",
+          "venue": "Monash University",
+          "year": "2026",
+          "url": "https://doi.org/10.26180/33218691"
+        },
+        {
+          "type": "Submission",
+          "authors": "Imogen Richards, Maria O’Sullivan, Callum D. Jones, C. Smith, Jordan McSwiney and Kurt Sengul",
+          "title": "Submission to Legislative Assembly Committee on Law and Safety Inquiry into Measures to Combat Right-Wing Extremism in New South Wales",
+          "venue": "New South Wales Parliament",
+          "year": "2026",
+          "url": "https://www.parliament.nsw.gov.au/ladocs/submissions/94431/Submission%2030%20-%20Dr%20Imogen%20Richards,%20Dr%20Maria%20O%27Sullivan,%20et%20al..pdf"
+        },
+        {
           "type": "Submission",
           "title": "Submission to the Royal Commission on Antisemitism and Social Cohesion",
           "authors": "I. Richards, M. Grossman, L. Khalil, H. Young, W. Louis, K. Hardy, C. Jones et al.",
@@ -269,6 +302,15 @@
         },
         {
           "type": "Report",
+          "title": "Analysing the evolution and activities of ransomware criminal groups",
+          "authors": "Chad Whelan, David Bright, James Martin, Callum D. Jones and Benoit Dupont",
+          "venue": "Australian Institute of Criminology",
+          "year": "2025",
+          "url": "https://doi.org/10.52922/crg77963",
+          "date": "2025-09-04"
+        },
+        {
+          "type": "Report",
           "title": "Examining the activities and careers of ransomware criminal groups",
           "authors": "Chad Whelan, David Bright, James Martin, Callum D. Jones and Benoît Dupont",
           "venue": "Trends & Issues in Crime and Criminal Justice, Australian Institute of Criminology",
@@ -282,7 +324,7 @@
           "authors": "J. McSwiney, I. Richards, K. Sengul, C. Jones and C. Smith",
           "venue": "Deakin University",
           "year": "2024",
-          "url": ""
+          "url": "https://dro.deakin.edu.au/articles/report/Submission_to_Senate_Legal_and_Constitutional_Affairs_References_Committee_Inquiry_into_Right-wing_Extremist_Movements_in_Australia/25954927"
         },
         {
           "type": "Report",
@@ -297,6 +339,14 @@
           "title": "Barriers and Drivers Into Young People Aged 15-24 Years Utilising Career Guidance, Including the National Careers Institute’s School Leavers Information Service",
           "authors": "B. Lyall, S. Roberts, J. Smith, B. Wright, V. Trott, B. Robards, A. Genat et al.",
           "venue": "Department of Education, Skills and Employment (Australia)",
+          "year": "2021",
+          "url": "https://research.monash.edu/en/projects/barriers-and-drivers-into-young-people-aged-15-24-years-utilising/"
+        },
+        {
+          "type": "Report",
+          "authors": "Johan Koskinen, David Bright, Chad Whelan, D. Kernot, Callum D. Jones, G. Sadewo and S. Harris-Hogan",
+          "title": "Pathways to radicalisation: Using social network analysis to detect harmful and protective influences within social networks",
+          "venue": "Department of Justice",
           "year": "2021",
           "url": ""
         },

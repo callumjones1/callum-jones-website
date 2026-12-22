@@ -1,0 +1,66 @@
+name: Update publications
+
+# Roughly fortnightly: early on the 2nd and 16th in Melbourne.
+on:
+  schedule:
+    - cron: '17 20 1,15 * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/update-publications.mjs
+      - .github/workflows/update-publications.yml
+
+permissions:
+  contents: write
+  actions: write
+  issues: write
+
+concurrency:
+  group: update-publications
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      - name: Look for new publications
+        run: node scripts/update-publications.mjs --report "$RUNNER_TEMP/report.md" | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
+
+      - name: Check whether the list changed
+        id: diff
+        run: git diff --quiet data/publications.json && echo "changed=false" >> "$GITHUB_OUTPUT" || echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Make sure the site still builds
+        if: steps.diff.outputs.changed == 'true'
+        run: npm ci && npm run build
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/publications.json data/publications-review.json
+          git diff --cached --quiet || git commit -m "Update publications"
+          git pull --rebase origin main
+          git push
+
+      # Pushes made with the workflow token do not start other workflows, so deploy explicitly.
+      - name: Deploy
+        if: steps.diff.outputs.changed == 'true'
+        run: gh workflow run deploy.yml --ref main
+
+      - name: Raise doubtful matches
+        run: |
+          if [ -f "$RUNNER_TEMP/report.md" ]; then
+            gh issue create --title "Possible new publications to check" --body-file "$RUNNER_TEMP/report.md"
+          fi

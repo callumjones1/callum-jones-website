@@ -2,12 +2,84 @@
   "pdf": "",
   "sections": [
     {
-      "heading": "Appointments",
+      "heading": "Experience",
       "items": [
         {
-          "title": "Research Associate in Criminology",
+          "title": "Technical Coordinator",
+          "venue": "AVERT Research Network, Alfred Deakin Institute, Deakin University",
+          "year": "Jan 2026 – Present",
+          "description": "Digital and technical support for the network, including its website, social media and webinars. Member of the AVERT Executive Committee."
+        },
+        {
+          "title": "Postdoctoral Research Fellow",
           "venue": "School of Humanities and Social Sciences, Deakin University",
-          "year": "Current"
+          "year": "Jul 2024 – Present",
+          "description": "Developing simulation methodologies to analyse cybercrime, organised crime and extremist networks, funded by a National Intelligence and Security Discovery Research Grant. Teaching social network analysis to researchers and law enforcement, and running computational methods seminars for research students."
+        },
+        {
+          "title": "Head Tutor and Tutor",
+          "venue": "School of Culture and Communication, The University of Melbourne",
+          "year": "Mar 2019 – Present",
+          "description": "Head Tutor for Digital Media Research. Tutor for Independent Research Project, Media and Communications Project, and Digital Methods."
+        },
+        {
+          "title": "Research Associate",
+          "venue": "School of Humanities and Social Sciences, Deakin University",
+          "year": "Jun 2022 – Jul 2024",
+          "description": "Mapped the attack methods of ransomware organisations using a computational network approach."
+        },
+        {
+          "title": "Research Associate",
+          "venue": "School of Culture and Communication, The University of Melbourne",
+          "year": "Mar 2021 – Mar 2023",
+          "description": "Mapped extremism in the Australian public sphere, building web scrapers and temporal network models of extremist discourse across social media platforms."
+        },
+        {
+          "title": "Research Associate",
+          "venue": "Crawford School of Public Policy, Australian National University",
+          "year": "Jun 2022 – Jan 2023",
+          "description": "Analysed survey data on the impacts of COVID-19 on workplaces and working conditions in Australia."
+        },
+        {
+          "title": "Lead Analyst (Policy)",
+          "venue": "Academy of Social Sciences in Australia",
+          "year": "Feb 2022 – Aug 2022",
+          "description": "Led the analysis for a project on disability confidence training in Australia."
+        },
+        {
+          "title": "Research Associate",
+          "venue": "School of Social Sciences, Monash University",
+          "year": "Jun 2020 – Jul 2021",
+          "description": "Assessed young people’s attitudes towards public services, in a project funded by the Department of the Prime Minister and Cabinet."
+        },
+        {
+          "title": "Research Associate",
+          "venue": "College of Business, Government and Law, Flinders University",
+          "year": "Jun 2019 – Sep 2021",
+          "description": "Mapped the networks of Australian jihadists from open-source information, for a report delivered to the Department of Defence."
+        }
+      ]
+    },
+    {
+      "heading": "Education",
+      "items": [
+        {
+          "title": "Doctor of Philosophy",
+          "venue": "Monash University",
+          "year": "2020 – 2024",
+          "description": "Thesis: Anti-Social Networks: Exploring the Australian Far Right from a Network Perspective. Recipient of an RTP Stipend scholarship."
+        },
+        {
+          "title": "Bachelor of Arts (Honours)",
+          "venue": "The University of Melbourne",
+          "year": "2018",
+          "description": "First class (H1) weighted average mark, with a thesis grade of 87."
+        },
+        {
+          "title": "Bachelor of Arts",
+          "venue": "The University of Melbourne",
+          "year": "2015 – 2018",
+          "description": "First class (H1) weighted average mark."
         }
       ]
     },
@@ -23,28 +95,12 @@
       ]
     },
     {
-      "heading": "Editorial and service",
+      "heading": "Editorial",
       "items": [
         {
           "title": "Associate Editor",
           "venue": "Terrorism and Political Violence",
-          "year": "Current"
-        },
-        {
-          "title": "Technical Lead",
-          "venue": "AVERT Research Network",
-          "year": "Current"
-        }
-      ]
-    },
-    {
-      "heading": "Education",
-      "items": [
-        {
-          "title": "PhD",
-          "venue": "Monash University",
-          "year": "",
-          "description": "Thesis: Anti-Social Networks: Exploring the Australian Far Right from a Network Perspective."
+          "year": "Jul 2024 – Present"
         }
       ]
     }

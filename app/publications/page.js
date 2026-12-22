@@ -10,8 +10,8 @@ export default function PublicationsPage() {
       <div className="max-w-site mx-auto px-6 py-16">
         <SectionLinks
           items={[
-            { label: 'Research Publications', href: '/publications/research', description: 'Journal articles, books, book chapters, preprints, reports and submissions.' },
-            { label: 'Commentary', href: '/publications/commentary', description: 'Analysis and op-eds for The Conversation, Daily Maverick and Monash Lens.' },
+            { label: 'Research', href: '/publications/research', description: 'Articles, books, chapters and reports.' },
+            { label: 'Commentary', href: '/publications/commentary', description: 'Analysis and op-eds.' },
           ]}
         />
       </div>

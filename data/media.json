@@ -1,10 +1,120 @@
 [
   {
-    "type": "Podcast",
-    "title": "Are neo-Nazis really gaining traction in Australia?",
-    "authors": "with Greg Barton",
-    "venue": "SBS News",
-    "year": "Sep 2025",
-    "url": "https://www.sbs.com.au/news/podcast-episode/are-neo-nazis-really-gaining-traction-in-australia/hi4h1lcnw"
+    "heading": "Broadcast interviews",
+    "items": [
+      {
+        "type": "Podcast",
+        "title": "‘A shocking display of hatred’: Nazi chants targeted after police-approved parliament rally",
+        "venue": "SBS News",
+        "year": "Nov 2025",
+        "url": "https://www.sbs.com.au/news/podcast-episode/a-shocking-display-of-hatred-nazi-chants-targeted-after-police-approved-parliament-rally/ahr8c3za4"
+      },
+      {
+        "type": "Podcast",
+        "authors": "with Greg Barton",
+        "title": "Are neo-Nazis really gaining traction in Australia?",
+        "venue": "SBS News",
+        "year": "Sep 2025",
+        "url": "https://www.sbs.com.au/news/podcast-episode/are-neo-nazis-really-gaining-traction-in-australia/hi4h1lcnw"
+      },
+      {
+        "type": "Radio",
+        "title": "Live interview on 2SER Radio",
+        "venue": "2SER",
+        "year": "2021",
+        "url": "https://drive.google.com/file/d/1sk0UlPkoCRu4FMXZ2ocwqFoHxIwl88Qt/view?usp=sharing"
+      },
+      {
+        "type": "Radio",
+        "title": "Live interview on 3AW Radio",
+        "venue": "3AW",
+        "year": "2021",
+        "url": "https://drive.google.com/file/d/1C-sGQGwA8oVmKejrDiNPxTE4o0hUJIJM/view?usp=sharing"
+      },
+      {
+        "type": "Radio",
+        "title": "Interview on ABC Radio",
+        "venue": "ABC",
+        "year": "2020",
+        "url": "https://drive.google.com/file/d/10s2oJ-6R80PZfeXdu8CC9RnTs7MI8BXp/view?usp=sharing"
+      },
+      {
+        "type": "Radio",
+        "title": "Live interview on JOY Radio",
+        "venue": "JOY",
+        "year": "2020",
+        "url": "https://drive.google.com/file/d/1LDknH6IHs-ktVUeC15z3ip-YhwNKKftx/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "heading": "Print interviews and commentary",
+    "items": [
+      {
+        "title": "Inside the ‘hyper-connected’ nationalist groups fuelling protests in Australia and the UK",
+        "venue": "SBS News",
+        "year": "16 Sep 2025",
+        "url": "https://www.sbs.com.au/news/article/far-right-movements-australia-uk/qg4lpzb6n"
+      },
+      {
+        "title": "Dezi Freeman: The sovereign citizen movement faces an aggressive police response",
+        "venue": "The Nightly",
+        "year": "28 Aug 2025",
+        "url": "https://thenightly.com.au/politics/australia/dezi-freeman-the-sovereign-citizen-movement-faces-an-aggressive-police-response-c-19832309"
+      },
+      {
+        "title": "Trumpland is angry the President can’t produce a list of Jeffrey Epstein’s sex clients",
+        "venue": "The Nightly",
+        "year": "16 Jul 2025",
+        "url": "https://thenightly.com.au/world/usa/aaron-patrick-trumpland-is-angry-the-president-cant-produce-a-list-of-jeffrey-epsteins-sex-clients-c-19371094"
+      }
+    ]
+  },
+  {
+    "heading": "Print coverage",
+    "items": [
+      {
+        "title": "Most pandemic-era ransomware raids conducted by two gangs",
+        "venue": "iTnews",
+        "year": "9 Sep 2025",
+        "url": "https://www.itnews.com.au/news/most-pandemic-era-ransomware-raids-conducted-by-two-gangs-620171"
+      },
+      {
+        "title": "Conti leaks: Life inside a ransomware criminal gang is not that different to a regular office",
+        "venue": "The Nightly",
+        "year": "1 Aug 2025",
+        "url": "https://thenightly.com.au/world/conti-leaks-life-inside-a-ransomware-criminal-gang-is-not-that-different-to-a-regular-office-c-19544108"
+      },
+      {
+        "title": "Andrew Tate sues Adelaide YouTuber Nathan Pope",
+        "venue": "Herald Sun",
+        "year": "22 Mar 2025",
+        "url": "https://www.heraldsun.com.au/news/south-australia/tate-brothers-launch-defamation-against-adelaide-social-media-user-in-us-court/news-story/ab6d0dfd566b91d24808e9cec7a5c77e"
+      },
+      {
+        "title": "Monash University paper reveals ‘insidious’ Andrew Tate threat to Aussie men and women",
+        "venue": "news.com.au",
+        "year": "9 Mar 2025",
+        "url": "https://www.news.com.au/technology/online/social/monash-university-paper-reveals-insidious-andrew-tate-threat-to-aussie-men-and-women/news-story/f12fa45bfd1e3ac589b77f28d4e930d3"
+      },
+      {
+        "title": "Study links ‘manfluencer’ content to extremist radicalization in men",
+        "venue": "MSN",
+        "year": "4 Mar 2025",
+        "url": "https://www.msn.com/en-us/news/technology/study-links-manfluencer-content-to-extremist-radicalization-in-men/ar-AA1AaH0O"
+      },
+      {
+        "title": "Bombshell terrorism claim as the ‘extremist radicalisation’ of Australian boys by alleged rapist and men’s rights activist Andrew Tate is called out by experts",
+        "venue": "Daily Mail Australia",
+        "year": "28 Feb 2025",
+        "url": "https://www.dailymail.co.uk/news/article-14445567/Bring-Andrew-Tate-UK-trial-demand-victims-lands-Florida-Keir-Starmer.html"
+      },
+      {
+        "title": "As strongmen rhetoric infects our politics, has Andrew Tate’s gateway content helped pave the way?",
+        "venue": "Crikey",
+        "year": "26 Feb 2025",
+        "url": "https://www.crikey.com.au/2025/02/26/andrew-tate-strongmen-politics-sexism-misogyny/"
+      }
+    ]
   }
 ]
