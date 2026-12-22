@@ -15,7 +15,13 @@ How: covers go in `public/images/covers/` and `data/covers.json`; entries are in
 - [ ] PhD page (`/projects/phd`): add more detail (Callum to supply)
 - [ ] NIDG and OMCG pages: ask David Bright and Chad Whelan to check the wording
 - [ ] *Youth* journal: replace the wide logo with a proper cover, if there is one
-- [ ] NIPG page: add the month ethics was approved to the Progress entry in `data/nipg.json` (Callum to supply)
+
+## Features
+
+- [ ] Research themes (work streams): group papers by topic, so each theme collects its own papers. Themes so far: manosphere, far right, outlaw motorcycle gangs, organised crime networks, and others to be decided
+  - Likely approach: add a `themes` tag to each entry in `data/publications.json`, then build a page per theme from the tags. A paper can sit in more than one theme
+  - To decide: the final list of themes, a short description of each, and where they go in the menu
+  - The automatic publication updates will add papers without a theme, so new papers need tagging
 
 ## Set-up checks
 
@@ -32,4 +38,5 @@ How: covers go in `public/images/covers/` and `data/covers.json`; entries are in
 
 ## Done
 
+- [x] NIPG page: add the date to the ethics approval entry (2026-12-23)
 - [x] Academy of the Social Sciences in Australia: add a logo to the resume (2026-12-23)
