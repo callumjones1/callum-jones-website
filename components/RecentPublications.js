@@ -4,7 +4,7 @@ import { CoverPanel, findCover } from '@/components/Cover'
 
 // The newest papers, chapters, preprints and reports, read from data/publications.json and
 // sorted by `date` (YYYY-MM-DD or YYYY-MM).
-const COUNT = 6
+const COUNT = 9
 
 // Articles and preprints are labelled by section; everything else carries its own `type`.
 const SECTION_TYPES = { 'Journal articles': 'Paper', Preprints: 'Preprint' }

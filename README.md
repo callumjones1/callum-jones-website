@@ -3,7 +3,7 @@
 Personal site for Callum D. Jones. Next.js static export, deployed to GitHub Pages by `.github/workflows/deploy.yml` on every push to `main`.
 
 - Content: `data/*.json`
-- Homepage "Recent research": the six newest entries in `data/publications.json` by `date` (`YYYY-MM-DD` or `YYYY-MM`). Entries without a `date` are skipped
+- Homepage "Recent research": the nine newest entries in `data/publications.json` by `date` (`YYYY-MM-DD` or `YYYY-MM`). Entries without a `date` are skipped
 - New publications: `.github/workflows/update-publications.yml` runs `scripts/update-publications.mjs` on the 1st and 15th of each month. It adds confident matches to `data/publications.json`, redeploys, and opens a GitHub issue for doubtful ones. To run it by hand: Actions > Update publications > Run workflow. To stop something being added or flagged again, list its DOI in `data/publications-review.json`
 - Grant page (`/projects/nipg`): edit `data/nipg.json`. Add progress to `updates` (`date`, `title`, `text`, optional `url`), newest first, and publications to `outputs`
 - Organisation logos: `data/logos.json`, matched on an entry's `venue`; images go in `public/images/logos/`. Reports, submissions, podcasts and radio without a logo get an icon
