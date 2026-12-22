@@ -8,7 +8,8 @@
           "title": "Technical Coordinator",
           "venue": "AVERT Research Network, Alfred Deakin Institute, Deakin University",
           "year": "Jan 2026 – Present",
-          "description": "Digital and technical support for the network, including its website, social media and webinars. Member of the AVERT Executive Committee."
+          "description": "Digital and technical support for the network, including its website, social media and webinars. Member of the AVERT Executive Committee.",
+          "venueUrl": "https://avert.net.au/"
         },
         {
           "title": "Postdoctoral Research Fellow",
@@ -100,7 +101,8 @@
         {
           "title": "Associate Editor",
           "venue": "Terrorism and Political Violence",
-          "year": "Jul 2024 – Present"
+          "year": "Jul 2024 – Present",
+          "venueUrl": "https://www.tandfonline.com/journals/ftpv20"
         }
       ]
     }

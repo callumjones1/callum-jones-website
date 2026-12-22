@@ -1,7 +1,7 @@
 import { CoverThumb, findCover } from '@/components/Cover'
 
 // Generic list for publications, presentations, services, projects and media.
-// Entry shape: { title, authors?, venue?, year?, type?, description?, url? }
+// Entry shape: { title, authors?, venue?, year?, type?, description?, url?, venueUrl? }
 // `showCovers` adds the journal or book cover beside each entry (see data/covers.json).
 export default function EntryList({ entries, empty = 'Nothing here yet.', showCovers = false }) {
   if (!entries?.length) return <p className="type-body text-muted">{empty}</p>
@@ -24,7 +24,13 @@ export default function EntryList({ entries, empty = 'Nothing here yet.', showCo
                 </Title>
               </h3>
               {e.authors && <p className="type-small text-muted mt-1">{e.authors}</p>}
-              {e.venue && <p className="type-small italic text-muted mt-0.5">{e.venue}</p>}
+              {e.venue && (
+                <p className="type-small italic text-muted mt-0.5">
+                  {e.venueUrl ? (
+                    <a href={e.venueUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-ink">{e.venue}</a>
+                  ) : e.venue}
+                </p>
+              )}
               {e.description && <p className="type-body mt-2 max-w-3xl">{e.description}</p>}
             </div>
           </li>

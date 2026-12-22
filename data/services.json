@@ -7,28 +7,52 @@
         "title": "Associate Editor",
         "venue": "Terrorism and Political Violence",
         "year": "Jul 2024 – Present",
-        "url": ""
+        "venueUrl": "https://www.tandfonline.com/journals/ftpv20"
       },
       {
         "type": "Research network",
         "title": "Technical Coordinator and Executive Committee member",
         "venue": "AVERT Research Network",
         "year": "Jan 2026 – Present",
-        "url": "https://avert.net.au/people/callum-d-jones/"
+        "venueUrl": "https://avert.net.au/"
       }
     ]
   },
   {
     "heading": "Peer review",
     "list": [
-      "Australian Journal of Political Science",
-      "Conflict, Security & Development",
-      "European Journal of Cultural Studies",
-      "Global Crime",
-      "Journal of Youth Studies",
-      "Men and Masculinities",
-      "New Media & Society",
-      "Terrorism and Political Violence"
+      {
+        "title": "Australian Journal of Political Science",
+        "url": "https://www.tandfonline.com/journals/cajp20"
+      },
+      {
+        "title": "Conflict, Security & Development",
+        "url": "https://www.tandfonline.com/journals/ccsd20"
+      },
+      {
+        "title": "European Journal of Cultural Studies",
+        "url": "https://journals.sagepub.com/home/ecs"
+      },
+      {
+        "title": "Global Crime",
+        "url": "https://www.tandfonline.com/journals/fglc20"
+      },
+      {
+        "title": "Journal of Youth Studies",
+        "url": "https://www.tandfonline.com/journals/cjys20"
+      },
+      {
+        "title": "Men and Masculinities",
+        "url": "https://journals.sagepub.com/home/jmm"
+      },
+      {
+        "title": "New Media & Society",
+        "url": "https://journals.sagepub.com/home/nms"
+      },
+      {
+        "title": "Terrorism and Political Violence",
+        "url": "https://www.tandfonline.com/journals/ftpv20"
+      }
     ]
   }
 ]
