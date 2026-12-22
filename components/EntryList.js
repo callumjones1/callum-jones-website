@@ -1,24 +1,32 @@
+import Link from 'next/link'
 import { CoverThumb, findCover } from '@/components/Cover'
 
 // Generic list for publications, presentations, services, projects and media.
 // Entry shape: { title, authors?, venue?, year?, type?, description?, url?, venueUrl? }
-// `showCovers` adds the journal or book cover beside each entry (see data/covers.json).
-export default function EntryList({ entries, empty = 'Nothing here yet.', showCovers = false }) {
+// `showCovers` adds the journal or book cover beside each entry (see components/Cover.js);
+// `showLogos` does the same for lists of organisations, with square tiles and a wider date column.
+export default function EntryList({ entries, empty = 'Nothing here yet.', showCovers = false, showLogos = false }) {
   if (!entries?.length) return <p className="type-body text-muted">{empty}</p>
+
+  const thumbs = showCovers || showLogos
+  const columns = !thumbs
+    ? 'md:grid-cols-[10rem_1fr] gap-x-8'
+    : `grid-cols-[4rem_1fr] gap-x-5 md:gap-x-8 ${showLogos ? 'md:grid-cols-[6.5rem_5rem_1fr]' : 'md:grid-cols-[3.5rem_5rem_1fr]'}`
 
   return (
     <ol className="divide-y divide-rule border-y border-rule">
       {entries.map((e, i) => {
-        const Title = e.url ? 'a' : 'span'
+        const internal = e.url?.startsWith('/')
+        const Title = internal ? Link : e.url ? 'a' : 'span'
         return (
-          <li key={i} className={`grid gap-y-1 py-6 ${showCovers ? 'grid-cols-[4rem_1fr] md:grid-cols-[3rem_5rem_1fr] gap-x-5 md:gap-x-8' : 'md:grid-cols-[10rem_1fr] gap-x-8'}`}>
-            <p className={`type-small text-muted md:pt-0.5 ${showCovers ? 'col-span-2 md:col-span-1 mb-1 md:mb-0' : ''}`}>{e.year}</p>
-            {showCovers && <CoverThumb cover={findCover(e)} />}
+          <li key={i} className={`grid gap-y-1 py-6 ${columns}`}>
+            <p className={`type-small text-muted md:pt-0.5 ${thumbs ? 'col-span-2 md:col-span-1 mb-1 md:mb-0' : ''}`}>{e.year}</p>
+            {thumbs && <CoverThumb cover={findCover(e)} square={showLogos} />}
             <div>
               {e.type && <p className="type-label text-muted mb-1.5">{e.type}</p>}
               <h3 className="type-h3">
                 <Title
-                  {...(e.url ? { href: e.url, target: '_blank', rel: 'noopener noreferrer', className: 'underline-offset-4 hover:underline' } : {})}
+                  {...(e.url ? { href: e.url, ...(internal ? {} : { target: '_blank', rel: 'noopener noreferrer' }), className: 'underline-offset-4 hover:underline' } : {})}
                 >
                   {e.title}
                 </Title>

@@ -9,7 +9,7 @@ export default function CommentaryPage() {
     <>
       <PageHeader eyebrow="Publications" title="Commentary" />
       <div className="max-w-site mx-auto px-6 py-16">
-        <EntryList entries={data.commentary} />
+        <EntryList entries={data.commentary} showLogos />
       </div>
     </>
   )

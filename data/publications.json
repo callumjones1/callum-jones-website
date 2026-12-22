@@ -2,7 +2,6 @@
   "papers": [
     {
       "heading": "Journal articles",
-      "covers": true,
       "items": [
         {
           "title": "Revealing patterns of crime committed by affiliates of outlaw motorcycle gangs: A latent class analysis by rank and crime type",
@@ -168,7 +167,6 @@
     },
     {
       "heading": "Books and chapters",
-      "covers": true,
       "items": [
         {
           "type": "Book chapter",
@@ -235,7 +233,6 @@
     },
     {
       "heading": "Preprints",
-      "covers": true,
       "items": [
         {
           "title": "Multi-Scale Temporal Structure of the Conti Ransomware Communication Network",
@@ -265,7 +262,6 @@
     },
     {
       "heading": "Reports and submissions",
-      "covers": false,
       "items": [
         {
           "type": "Report",
@@ -365,14 +361,14 @@
     {
       "year": "15 Sep 2026",
       "title": "Violence without a ‘why’: A shocking online terror network reaches South Africa",
-      "authors": "with Isel van Zyl",
+      "authors": "Isel van Zyl and Callum D. Jones",
       "venue": "Daily Maverick",
       "url": "https://www.dailymaverick.co.za/article/2026-09-15-violence-without-a-why-a-shocking-online-terror-network-reaches-south-africa/"
     },
     {
       "year": "1 Sep 2025",
       "title": "How Australia’s anti-immigration rallies were amplified online by the global far right",
-      "authors": "with Kurt Sengul",
+      "authors": "Callum D. Jones and Kurt Sengul",
       "venue": "The Conversation",
       "url": "https://avert.net.au/commentary/how-australias-anti-immigration-rallies-were-amplified-online-by-the-global-far-right/"
     },
@@ -380,7 +376,8 @@
       "year": "4 Feb 2021",
       "title": "Conspiracy theories and the Australian far right",
       "venue": "Monash Lens",
-      "url": "https://lens.monash.edu/conspiracy-theories-and-the-australian-far-right/"
+      "url": "https://lens.monash.edu/conspiracy-theories-and-the-australian-far-right/",
+      "authors": "Callum D. Jones"
     }
   ]
 }

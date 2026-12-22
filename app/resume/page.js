@@ -24,7 +24,7 @@ export default function ResumePage() {
           {data.sections.map((s) => (
             <section key={s.heading}>
               <h2 className="type-h2 mb-6">{s.heading}</h2>
-              <EntryList entries={s.items} />
+              <EntryList entries={s.items} showLogos />
             </section>
           ))}
         </div>

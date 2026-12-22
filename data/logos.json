@@ -1,0 +1,102 @@
+[
+  {
+    "match": "AVERT Research Network",
+    "image": "/images/logos/avert.png",
+    "background": "#17304f"
+  },
+  {
+    "match": "SBS News",
+    "image": "/images/logos/sbs-news.png",
+    "background": "#ffffff"
+  },
+  {
+    "match": "2SER",
+    "image": "/images/logos/2ser.png",
+    "background": "#ffffff"
+  },
+  {
+    "match": "3AW",
+    "image": "/images/logos/3aw.png",
+    "background": "#ffffff"
+  },
+  {
+    "match": "ABC",
+    "image": "/images/logos/abc-radio.png",
+    "background": "#ffffff"
+  },
+  {
+    "match": "Crikey",
+    "image": "/images/logos/crikey.png",
+    "background": "#ffffff"
+  },
+  {
+    "match": "Daily Mail",
+    "image": "/images/logos/daily-mail.png",
+    "background": "#ffffff"
+  },
+  {
+    "match": "Daily Maverick",
+    "image": "/images/logos/daily-maverick.png",
+    "background": "#ffffff"
+  },
+  {
+    "match": "Herald Sun",
+    "image": "/images/logos/herald-sun.png",
+    "background": "#ffffff"
+  },
+  {
+    "match": "iTnews",
+    "image": "/images/logos/itnews.png",
+    "background": "#ffffff"
+  },
+  {
+    "match": "MSN",
+    "image": "/images/logos/msn.png",
+    "background": "#ffffff"
+  },
+  {
+    "match": "news.com.au",
+    "image": "/images/logos/news-com-au.png",
+    "background": "#ffffff"
+  },
+  {
+    "match": "The Conversation",
+    "image": "/images/logos/the-conversation.png",
+    "background": "#ffffff"
+  },
+  {
+    "match": "The Nightly",
+    "image": "/images/logos/the-nightly.png",
+    "background": "#ffffff"
+  },
+  {
+    "match": "Office of National Intelligence",
+    "image": "/images/logos/oni.png",
+    "background": "#ffffff"
+  },
+  {
+    "match": "Australian National University",
+    "image": "/images/logos/anu.png",
+    "background": "#ffffff"
+  },
+  {
+    "match": "Flinders University",
+    "image": "/images/logos/flinders.png",
+    "background": "#ffffff"
+  },
+  {
+    "match": "University of Melbourne",
+    "image": "/images/logos/melbourne.png",
+    "background": "#000f46"
+  },
+  {
+    "match": "Monash",
+    "image": "/images/logos/monash.png",
+    "background": "#ffffff"
+  },
+  {
+    "match": "Deakin University",
+    "image": "/images/logos/deakin.png",
+    "background": "#ffffff"
+  }
+]

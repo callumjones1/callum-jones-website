@@ -9,7 +9,7 @@ export default function PastProjectsPage() {
     <>
       <PageHeader eyebrow="Projects" title="Past Projects" />
       <div className="max-w-site mx-auto px-6 py-16">
-        <EntryList entries={data.past} />
+        <EntryList entries={data.past} showLogos />
       </div>
     </>
   )

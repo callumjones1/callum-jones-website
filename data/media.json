@@ -1,76 +1,5 @@
 [
   {
-    "heading": "Broadcast interviews",
-    "items": [
-      {
-        "type": "Podcast",
-        "title": "‘A shocking display of hatred’: Nazi chants targeted after police-approved parliament rally",
-        "venue": "SBS News",
-        "year": "Nov 2025",
-        "url": "https://www.sbs.com.au/news/podcast-episode/a-shocking-display-of-hatred-nazi-chants-targeted-after-police-approved-parliament-rally/ahr8c3za4"
-      },
-      {
-        "type": "Podcast",
-        "authors": "with Greg Barton",
-        "title": "Are neo-Nazis really gaining traction in Australia?",
-        "venue": "SBS News",
-        "year": "Sep 2025",
-        "url": "https://www.sbs.com.au/news/podcast-episode/are-neo-nazis-really-gaining-traction-in-australia/hi4h1lcnw"
-      },
-      {
-        "type": "Radio",
-        "title": "Live interview on 2SER Radio",
-        "venue": "2SER",
-        "year": "2021",
-        "url": "https://drive.google.com/file/d/1sk0UlPkoCRu4FMXZ2ocwqFoHxIwl88Qt/view?usp=sharing"
-      },
-      {
-        "type": "Radio",
-        "title": "Live interview on 3AW Radio",
-        "venue": "3AW",
-        "year": "2021",
-        "url": "https://drive.google.com/file/d/1C-sGQGwA8oVmKejrDiNPxTE4o0hUJIJM/view?usp=sharing"
-      },
-      {
-        "type": "Radio",
-        "title": "Interview on ABC Radio",
-        "venue": "ABC",
-        "year": "2020",
-        "url": "https://drive.google.com/file/d/10s2oJ-6R80PZfeXdu8CC9RnTs7MI8BXp/view?usp=sharing"
-      },
-      {
-        "type": "Radio",
-        "title": "Live interview on JOY Radio",
-        "venue": "JOY",
-        "year": "2020",
-        "url": "https://drive.google.com/file/d/1LDknH6IHs-ktVUeC15z3ip-YhwNKKftx/view?usp=sharing"
-      }
-    ]
-  },
-  {
-    "heading": "Print interviews and commentary",
-    "items": [
-      {
-        "title": "Inside the ‘hyper-connected’ nationalist groups fuelling protests in Australia and the UK",
-        "venue": "SBS News",
-        "year": "16 Sep 2025",
-        "url": "https://www.sbs.com.au/news/article/far-right-movements-australia-uk/qg4lpzb6n"
-      },
-      {
-        "title": "Dezi Freeman: The sovereign citizen movement faces an aggressive police response",
-        "venue": "The Nightly",
-        "year": "28 Aug 2025",
-        "url": "https://thenightly.com.au/politics/australia/dezi-freeman-the-sovereign-citizen-movement-faces-an-aggressive-police-response-c-19832309"
-      },
-      {
-        "title": "Trumpland is angry the President can’t produce a list of Jeffrey Epstein’s sex clients",
-        "venue": "The Nightly",
-        "year": "16 Jul 2025",
-        "url": "https://thenightly.com.au/world/usa/aaron-patrick-trumpland-is-angry-the-president-cant-produce-a-list-of-jeffrey-epsteins-sex-clients-c-19371094"
-      }
-    ]
-  },
-  {
     "heading": "Print coverage",
     "items": [
       {
@@ -114,6 +43,82 @@
         "venue": "Crikey",
         "year": "26 Feb 2025",
         "url": "https://www.crikey.com.au/2025/02/26/andrew-tate-strongmen-politics-sexism-misogyny/"
+      }
+    ]
+  },
+  {
+    "heading": "Print interviews and commentary",
+    "items": [
+      {
+        "title": "Inside the ‘hyper-connected’ nationalist groups fuelling protests in Australia and the UK",
+        "venue": "SBS News",
+        "year": "16 Sep 2025",
+        "url": "https://www.sbs.com.au/news/article/far-right-movements-australia-uk/qg4lpzb6n"
+      },
+      {
+        "title": "Dezi Freeman: The sovereign citizen movement faces an aggressive police response",
+        "venue": "The Nightly",
+        "year": "28 Aug 2025",
+        "url": "https://thenightly.com.au/politics/australia/dezi-freeman-the-sovereign-citizen-movement-faces-an-aggressive-police-response-c-19832309"
+      },
+      {
+        "title": "Trumpland is angry the President can’t produce a list of Jeffrey Epstein’s sex clients",
+        "venue": "The Nightly",
+        "year": "16 Jul 2025",
+        "url": "https://thenightly.com.au/world/usa/aaron-patrick-trumpland-is-angry-the-president-cant-produce-a-list-of-jeffrey-epsteins-sex-clients-c-19371094"
+      }
+    ]
+  },
+  {
+    "heading": "Broadcast interviews",
+    "items": [
+      {
+        "type": "Podcast",
+        "title": "‘A shocking display of hatred’: Nazi chants targeted after police-approved parliament rally",
+        "venue": "SBS News",
+        "year": "Nov 2025",
+        "url": "https://www.sbs.com.au/news/podcast-episode/a-shocking-display-of-hatred-nazi-chants-targeted-after-police-approved-parliament-rally/ahr8c3za4",
+        "authors": "Callum D. Jones"
+      },
+      {
+        "type": "Podcast",
+        "authors": "Callum D. Jones and Greg Barton",
+        "title": "Are neo-Nazis really gaining traction in Australia?",
+        "venue": "SBS News",
+        "year": "Sep 2025",
+        "url": "https://www.sbs.com.au/news/podcast-episode/are-neo-nazis-really-gaining-traction-in-australia/hi4h1lcnw"
+      },
+      {
+        "type": "Radio",
+        "title": "Live interview on 2SER Radio",
+        "venue": "2SER",
+        "year": "2021",
+        "url": "https://drive.google.com/file/d/1sk0UlPkoCRu4FMXZ2ocwqFoHxIwl88Qt/view?usp=sharing",
+        "authors": "Callum D. Jones"
+      },
+      {
+        "type": "Radio",
+        "title": "Live interview on 3AW Radio",
+        "venue": "3AW",
+        "year": "2021",
+        "url": "https://drive.google.com/file/d/1C-sGQGwA8oVmKejrDiNPxTE4o0hUJIJM/view?usp=sharing",
+        "authors": "Callum D. Jones"
+      },
+      {
+        "type": "Radio",
+        "title": "Interview on ABC Radio",
+        "venue": "ABC",
+        "year": "2020",
+        "url": "https://drive.google.com/file/d/10s2oJ-6R80PZfeXdu8CC9RnTs7MI8BXp/view?usp=sharing",
+        "authors": "Callum D. Jones"
+      },
+      {
+        "type": "Radio",
+        "title": "Live interview on JOY Radio",
+        "venue": "JOY",
+        "year": "2020",
+        "url": "https://drive.google.com/file/d/1LDknH6IHs-ktVUeC15z3ip-YhwNKKftx/view?usp=sharing",
+        "authors": "Callum D. Jones"
       }
     ]
   }

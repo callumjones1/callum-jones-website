@@ -9,7 +9,7 @@ export default function CurrentProjectsPage() {
     <>
       <PageHeader eyebrow="Projects" title="Current Projects" />
       <div className="max-w-site mx-auto px-6 py-16">
-        <EntryList entries={data.current} />
+        <EntryList entries={data.current} showLogos />
       </div>
     </>
   )

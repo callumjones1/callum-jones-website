@@ -13,7 +13,7 @@ export default function ServicesPage() {
           {sections.map((s) => (
             <section key={s.heading}>
               <h2 className="type-h2 mb-6">{s.heading}</h2>
-              {s.items && <EntryList entries={s.items} />}
+              {s.items && <EntryList entries={s.items} showLogos />}
               {s.list && (
                 <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-3 type-body italic border-t border-rule pt-6">
                   {s.list.map((x) => (
