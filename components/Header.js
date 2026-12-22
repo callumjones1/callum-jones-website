@@ -40,8 +40,12 @@ export default function Header() {
     <header className="bg-paper text-ink">
       <div className="border-b border-ink/40">
         <div className="max-w-site mx-auto px-6 flex items-center justify-between gap-6 h-20">
-          <Link href="/" className="font-serif font-bold text-xl md:text-2xl tracking-tight whitespace-nowrap">
-            {site.name}
+          {/* Home icon; the name joins it on inner pages (the homepage hero already shows it). */}
+          <Link href="/" aria-label={`${site.name}: home`} title="Home" className="flex items-center gap-2.5 py-2 hover:opacity-75 transition-opacity">
+            <svg className="w-6 h-6 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+              <path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h4.75v-5.5h3.5V20h4.75V9.5" />
+            </svg>
+            {pathname !== '/' && <span className="font-semibold text-base whitespace-nowrap">{site.name}</span>}
           </Link>
 
           <nav className="hidden lg:flex items-center ml-auto" aria-label="Main">

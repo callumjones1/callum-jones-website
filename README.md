@@ -3,6 +3,8 @@
 Personal site for Callum D. Jones. Next.js static export, deployed to GitHub Pages by `.github/workflows/deploy.yml` on every push to `main`.
 
 - Content: `data/*.json`
+- Homepage "Recent publications": the six newest entries in `data/publications.json` by `date` (`YYYY-MM-DD` or `YYYY-MM`). Entries without a `date` are skipped
+- Journal covers: put the image in `public/images/covers/` and set it in `data/covers.json` (`match` is text found in the entry's `title` or `venue`; no image gives a lettered cover)
 - Colours and type: tokens at the top of `app/globals.css`
 - Menu: `lib/nav.js`
 - Headshot: `public/images/headshot.jpg`

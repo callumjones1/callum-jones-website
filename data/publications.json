@@ -2,151 +2,173 @@
   "papers": [
     {
       "heading": "Journal articles",
+      "covers": true,
       "items": [
         {
           "title": "Revealing patterns of crime committed by affiliates of outlaw motorcycle gangs: A latent class analysis by rank and crime type",
           "authors": "David Bright, C. W. Dollar, Callum D. Jones, Chad Whelan and Hamid Azizi",
           "venue": "Journal of Criminal Justice, 106, 102715",
           "year": "2026",
-          "url": "https://doi.org/10.1016/j.jcrimjus.2026.102715"
+          "url": "https://doi.org/10.1016/j.jcrimjus.2026.102715",
+          "date": "2026-09"
         },
         {
           "title": "Environmental imagery, far-right ideologies, and the conflict-peace-climate nexus in Europe",
           "authors": "Imogen Richards and Callum D. Jones",
           "venue": "Conflict, Security & Development, 26(5), 541–571",
           "year": "2026",
-          "url": "https://doi.org/10.1080/14678802.2026.2725261"
+          "url": "https://doi.org/10.1080/14678802.2026.2725261",
+          "date": "2026-09-24"
         },
         {
           "title": "Co-Offending Networks of Outlaw Motorcycle Gangs: The Relationship Between Rank and Participation in Co-Offending",
           "authors": "David Bright, Jürgen Lerner, Hamid Azizi, Chad Whelan and Callum D. Jones",
           "venue": "Deviant Behavior, 1–22",
           "year": "2026",
-          "url": "https://doi.org/10.1080/01639625.2026.2683997"
+          "url": "https://doi.org/10.1080/01639625.2026.2683997",
+          "date": "2026-06-28"
         },
         {
           "title": "What Does the Non-Party Sector Think About Far-Right Political Parties? Understanding the Place of Parties in the Australian Far Right",
           "authors": "Imogen Richards, Callum D. Jones, Jordan McSwiney and Kurt Sengul",
           "venue": "Political Studies, 74(3), 1230–1250",
           "year": "2026",
-          "url": "https://doi.org/10.1177/00323217251360526"
+          "url": "https://doi.org/10.1177/00323217251360526",
+          "date": "2025-08-18"
         },
         {
           "title": "Neoliberal capitalism and the political aesthetics of tradwife imagery",
           "authors": "Imogen Richards, Callum D. Jones and Verity Trott",
           "venue": "Distinktion: Journal of Social Theory, 27(1), 102–117",
           "year": "2026",
-          "url": "https://doi.org/10.1080/1600910X.2025.2550259"
+          "url": "https://doi.org/10.1080/1600910X.2025.2550259",
+          "date": "2025-09-25"
         },
         {
           "title": "The internal structure of ransomware criminal groups: an analysis of organisational units, functions, roles, and communication patterns within Conti",
           "authors": "Chad Whelan, Callum D. Jones, James Martin and David Bright",
           "venue": "Global Crime, 27(2–3), 112–134",
           "year": "2026",
-          "url": "https://doi.org/10.1080/17440572.2025.2534387"
+          "url": "https://doi.org/10.1080/17440572.2025.2534387",
+          "date": "2025-07-31"
         },
         {
           "title": "Organize and Fight (Online): Assessing the Discursive Extremism of Anti-Lockdown Groups in Australia",
           "authors": "Philip Pond, Callum D. Jones and Kim Doyle",
           "venue": "Terrorism and Political Violence, 38(1), 54–70",
           "year": "2026",
-          "url": "https://doi.org/10.1080/09546553.2024.2397646"
+          "url": "https://doi.org/10.1080/09546553.2024.2397646",
+          "date": "2024-09-13"
         },
         {
           "title": "White Warriors and Weak Women: Identifying Central Discourses of Masculinity in Neo-Nazi Telegram Channels",
           "authors": "Callum D. Jones, Steven Roberts and Brady Robards",
           "venue": "Studies in Conflict & Terrorism, 49(6), 956–981",
           "year": "2026",
-          "url": "https://doi.org/10.1080/1057610X.2024.2318813"
+          "url": "https://doi.org/10.1080/1057610X.2024.2318813",
+          "date": "2024-02-19"
         },
         {
           "title": "Beyond the Clickbait: Analysing the Masculinist Ideology in Andrew Tate’s Online Written Discourses",
           "authors": "Steven Roberts, Callum D. Jones, Lucy Nicholas, Stephanie Wescott and Marcus Maloney",
           "venue": "Cultural Sociology, 20(2), 459–483",
           "year": "2026",
-          "url": "https://doi.org/10.1177/17499755241307414"
+          "url": "https://doi.org/10.1177/17499755241307414",
+          "date": "2025-01-14"
         },
         {
           "title": "‘You can’t trust the mainstream media’: exploring shifts in racist, homophobic, transphobic, sexist, antisemitic and Islamophobic sentiment within Australian far-right alternative news media",
           "authors": "Callum D. Jones, Verity Trott, Brady Robards and Steven Roberts",
           "venue": "Media International Australia, 199(1), 309–327",
           "year": "2026",
-          "url": "https://doi.org/10.1177/1329878X241291312"
+          "url": "https://doi.org/10.1177/1329878X241291312",
+          "date": "2024-10-30"
         },
         {
           "title": "Public service sentiment in Australian digital communities on Reddit and Whirlpool during the COVID-19 pandemic",
           "authors": "Verity Trott, Ben Lyall, Callum D. Jones, Brady Robards and Steven Roberts",
           "venue": "Media International Australia, 201(1), 295–313",
           "year": "2026",
-          "url": "https://doi.org/10.1177/1329878X251332657"
+          "url": "https://doi.org/10.1177/1329878X251332657",
+          "date": "2025-04-15"
         },
         {
           "title": "The utility of social network analysis to examine conflict and collaboration across boundaries: A review and research agenda for Outlaw Motorcycle Gangs",
           "authors": "David Bright, Chad Whelan, Callum D. Jones and Kelly Edson-Wilkinson",
           "venue": "Journal of Criminal Justice, 97, 102346",
           "year": "2025",
-          "url": "https://doi.org/10.1016/j.jcrimjus.2024.102346"
+          "url": "https://doi.org/10.1016/j.jcrimjus.2024.102346",
+          "date": "2025-03"
         },
         {
           "title": "Eco-Fascism Online: Conceptualizing Far-Right Actors’ Response to Climate Change on Stormfront",
           "authors": "Imogen Richards, Callum D. Jones and Gearóid Brinn",
           "venue": "Studies in Conflict & Terrorism, 48(9), 982–1008",
           "year": "2025",
-          "url": "https://doi.org/10.1080/1057610X.2022.2156036"
+          "url": "https://doi.org/10.1080/1057610X.2022.2156036",
+          "date": "2022-12-18"
         },
         {
           "title": "“I Can Choose to be a Good Man Even if I Got a Raw Deal”: Neoliberal Heteromasculinity as Manosphere Counter Narrative in r/Stoicism",
           "authors": "Marcus Maloney, Callum D. Jones and Steven Roberts",
           "venue": "Social Media + Society, 10(3)",
           "year": "2024",
-          "url": "https://doi.org/10.1177/20563051241274677"
+          "url": "https://doi.org/10.1177/20563051241274677",
+          "date": "2024-08-27"
         },
         {
           "title": "‘How do I become blue pilled?’: Masculine ontological insecurity on 4chan’s advice board",
           "authors": "Marcus Maloney, Steven Roberts and Callum D. Jones",
           "venue": "New Media & Society, 26(6), 3307–3326",
           "year": "2024",
-          "url": "https://doi.org/10.1177/14614448221103124"
+          "url": "https://doi.org/10.1177/14614448221103124",
+          "date": "2022-06-13"
         },
         {
           "title": "‘We the people, not the sheeple’: QAnon and the transnational mobilisation of millennialist far-right conspiracy theories",
           "authors": "Callum D. Jones",
           "venue": "First Monday, 28(3)",
           "year": "2023",
-          "url": "https://doi.org/10.5210/fm.v28i3.12854"
+          "url": "https://doi.org/10.5210/fm.v28i3.12854",
+          "date": "2023-03-13"
         },
         {
           "title": "Young Australians Navigating the ‘Careers Information Ecology’",
           "authors": "Steven Roberts, Ben Lyall, Verity Trott, Elsie Foeken, Jonathan Smith, Brady Robards, Anna Genat, Darren Graf, Callum D. Jones, Patrick Marple, Catherine Waite and Breanna Wright",
           "venue": "Youth, 3(1), 300–320",
           "year": "2023",
-          "url": "https://doi.org/10.3390/youth3010020"
+          "url": "https://doi.org/10.3390/youth3010020",
+          "date": "2023-02-20"
         },
         {
           "title": "Political philosophy and Australian far-right media: A critical discourse analysis of The Unshackled and XYZ",
           "authors": "Imogen Richards, Maria Rae, Matteo Vergani and Callum D. Jones",
           "venue": "Thesis Eleven, 163(1), 103–130",
           "year": "2021",
-          "url": "https://doi.org/10.1177/07255136211008605"
+          "url": "https://doi.org/10.1177/07255136211008605",
+          "date": "2021-04-12"
         },
         {
           "title": "Sluts and soyboys: MGTOW and the production of misogynistic online harassment",
           "authors": "Callum D. Jones, Verity Trott and Scott Wright",
           "venue": "New Media & Society, 22(10), 1903–1921",
           "year": "2020",
-          "url": "https://doi.org/10.1177/1461444819887141"
+          "url": "https://doi.org/10.1177/1461444819887141",
+          "date": "2019-11-08"
         },
         {
           "title": "‘The pussy ain’t worth it, bro’: assessing the discourse and structure of MGTOW",
           "authors": "Scott Wright, Verity Trott and Callum D. Jones",
           "venue": "Information, Communication & Society, 23(6), 908–925",
           "year": "2020",
-          "url": "https://doi.org/10.1080/1369118X.2020.1751867"
+          "url": "https://doi.org/10.1080/1369118X.2020.1751867",
+          "date": "2020-04-27"
         }
       ]
     },
     {
       "heading": "Books and chapters",
+      "covers": true,
       "items": [
         {
           "type": "Book chapter",
@@ -154,7 +176,8 @@
           "authors": "Imogen Richards and Callum D. Jones",
           "venue": "In Propaganda Studies in Criminology. Springer, 105–135",
           "year": "2026",
-          "url": "https://doi.org/10.1007/978-3-032-10296-6_5"
+          "url": "https://doi.org/10.1007/978-3-032-10296-6_5",
+          "date": "2026-05-01"
         },
         {
           "type": "Book chapter",
@@ -162,7 +185,8 @@
           "authors": "Kurt Sengul, Imogen Richards, Callum D. Jones and Jordan McSwiney",
           "venue": "In The Routledge Companion to Social Media and Politics (2nd ed.). Routledge, 367–382",
           "year": "2026",
-          "url": "https://doi.org/10.4324/9781003359524-26"
+          "url": "https://doi.org/10.4324/9781003359524-26",
+          "date": "2026-06-24"
         },
         {
           "type": "Book",
@@ -170,7 +194,8 @@
           "authors": "Imogen Richards, Gearóid Brinn and Callum D. Jones",
           "venue": "Routledge",
           "year": "2023",
-          "url": "https://doi.org/10.4324/9781003325437"
+          "url": "https://doi.org/10.4324/9781003325437",
+          "date": "2023-09-27"
         },
         {
           "type": "Book chapter",
@@ -178,7 +203,8 @@
           "authors": "Imogen Richards and Callum D. Jones",
           "venue": "In Global Identitarianism. Routledge, 199–218",
           "year": "2023",
-          "url": "https://doi.org/10.4324/9781003197607-17"
+          "url": "https://doi.org/10.4324/9781003197607-17",
+          "date": "2023-04-12"
         },
         {
           "type": "Book chapter",
@@ -186,38 +212,44 @@
           "authors": "Imogen Richards and Callum D. Jones",
           "venue": "In Contemporary Far-Right Thinkers and the Future of Liberal Democracy. Routledge, 121–148",
           "year": "2021",
-          "url": "https://doi.org/10.4324/9781003105176-10"
+          "url": "https://doi.org/10.4324/9781003105176-10",
+          "date": "2021-08-10"
         }
       ]
     },
     {
       "heading": "Preprints",
+      "covers": true,
       "items": [
         {
           "title": "Multi-Scale Temporal Structure of the Conti Ransomware Communication Network",
           "authors": "Cameron Cornell, Matthew Roughan, Lewis Mitchell, Chad Whelan, David Bright and Callum D. Jones",
           "venue": "arXiv:2611.32181",
           "year": "2026",
-          "url": "https://arxiv.org/abs/2611.32181"
+          "url": "https://arxiv.org/abs/2611.32181",
+          "date": "2026-11-24"
         },
         {
           "title": "Targeting Drug Trafficking Networks: A Comparative Evaluation of SNA-Informed Disruption Strategies",
           "authors": "David Bright, Callum D. Jones, Chad Whelan, Lewis Mitchell, Matthew Roughan and Cameron Cornell",
           "venue": "CrimRxiv",
           "year": "2026",
-          "url": "https://doi.org/10.21428/cb6ab371.0715ebe6"
+          "url": "https://doi.org/10.21428/cb6ab371.0715ebe6",
+          "date": "2026-10-08"
         },
         {
           "title": "Disrupting organised criminal groups using Social Network Analysis",
           "authors": "Callum D. Jones, David Bright and Chad Whelan",
           "venue": "CrimRxiv",
           "year": "2026",
-          "url": "https://doi.org/10.21428/cb6ab371.39254b45"
+          "url": "https://doi.org/10.21428/cb6ab371.39254b45",
+          "date": "2026-03-10"
         }
       ]
     },
     {
       "heading": "Reports and submissions",
+      "covers": false,
       "items": [
         {
           "type": "Submission",
@@ -241,7 +273,8 @@
           "authors": "Chad Whelan, David Bright, James Martin, Callum D. Jones and Benoît Dupont",
           "venue": "Trends & Issues in Crime and Criminal Justice, Australian Institute of Criminology",
           "year": "2025",
-          "url": "https://doi.org/10.52922/ti77970"
+          "url": "https://doi.org/10.52922/ti77970",
+          "date": "2025-09-04"
         },
         {
           "type": "Submission",

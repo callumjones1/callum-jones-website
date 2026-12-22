@@ -1,0 +1,73 @@
+[
+  {
+    "match": "arXiv",
+    "name": "arXiv",
+    "image": "/images/covers/arxiv.png",
+    "background": "#ffffff",
+    "wide": true
+  },
+  {
+    "match": "CrimRxiv",
+    "name": "CrimRxiv",
+    "image": "/images/covers/crimrxiv.png",
+    "background": "#f68212",
+    "wide": true
+  },
+  {
+    "match": "Journal of Criminal Justice",
+    "name": "Journal of Criminal Justice",
+    "image": "/images/covers/journal-of-criminal-justice.jpg"
+  },
+  {
+    "match": "Routledge Companion to Social Media and Politics",
+    "name": "Routledge Companion",
+    "image": "/images/covers/routledge-companion-social-media-politics.jpg"
+  },
+  {
+    "match": "Propaganda Studies in Criminology",
+    "name": "Propaganda Studies in Criminology",
+    "image": "/images/covers/propaganda-studies-in-criminology.jpg"
+  },
+  {
+    "match": "Conflict, Security & Development",
+    "name": "Conflict, Security & Development",
+    "image": ""
+  },
+  {
+    "match": "Deviant Behavior",
+    "name": "Deviant Behavior",
+    "image": ""
+  },
+  {
+    "match": "Global Heating and the Australian Far Right",
+    "name": "Global Heating and the Australian Far Right",
+    "image": "/images/covers/global-heating-australian-far-right.jpg"
+  },
+  {
+    "match": "Global Identitarianism",
+    "name": "Global Identitarianism",
+    "image": "/images/covers/global-identitarianism.jpg"
+  },
+  {
+    "match": "Contemporary Far-Right Thinkers",
+    "name": "Contemporary Far-Right Thinkers",
+    "image": "/images/covers/contemporary-far-right-thinkers.jpg"
+  },
+  {
+    "match": "Distinktion",
+    "name": "Distinktion",
+    "image": "/images/covers/distinktion.jpg"
+  },
+  {
+    "match": "Political Studies",
+    "name": "Political Studies",
+    "image": "/images/covers/political-studies.jpg",
+    "wide": true,
+    "background": "#028bb1"
+  },
+  {
+    "match": "Information, Communication & Society",
+    "name": "Information, Communication & Society",
+    "image": ""
+  }
+]

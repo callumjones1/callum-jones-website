@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import Image from 'next/image'
+import RecentPublications from '@/components/RecentPublications'
 import RichText from '@/components/RichText'
 import site from '@/data/site.json'
 
@@ -23,10 +24,11 @@ export default function HomePage() {
             className="block w-60 md:w-64 lg:w-[21rem] h-auto max-w-none shrink-0"
           />
 
-          <div className="relative z-10 py-8 md:pt-0 md:pb-[8.25rem] lg:pb-[10.5rem] md:pl-10 lg:pl-16">
+          <div className="relative z-10 py-8 md:pt-0 md:pb-[7rem] lg:pb-[9rem] md:pl-10 lg:pl-16">
             <h1 className="type-hero text-white">
               {site.name}
             </h1>
+            <p className="type-label text-white/75 mt-4 md:mt-5 lg:mt-6">{site.role}</p>
           </div>
         </div>
       </section>
@@ -42,6 +44,8 @@ export default function HomePage() {
           </Link>
         </div>
       </section>
+
+      <RecentPublications />
     </>
   )
 }
