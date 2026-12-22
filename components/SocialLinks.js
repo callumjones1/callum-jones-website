@@ -36,7 +36,7 @@ export default function SocialLinks({ variant = 'icons', className = '' }) {
             title={it.label}
             className="flex items-center gap-2 opacity-75 hover:opacity-100 transition-opacity"
           >
-            <svg className="w-[1.15rem] h-[1.15rem] flex-shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden>
+            <svg className={`flex-shrink-0 ${variant === 'icons' ? 'w-[1.15rem] h-[1.15rem] xl:w-[1.35rem] xl:h-[1.35rem]' : 'w-[1.15rem] h-[1.15rem]'}`} fill="currentColor" viewBox="0 0 24 24" aria-hidden>
               {icons[it.icon]}
             </svg>
             {variant === 'labels' && <span className="type-small">{it.text || it.label}</span>}

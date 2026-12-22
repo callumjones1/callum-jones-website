@@ -42,7 +42,7 @@ export default function Header() {
         <div className="max-w-site mx-auto px-6 flex items-center justify-between gap-6 h-20">
           {/* Home icon; the name joins it on inner pages (the homepage hero already shows it). */}
           <Link href="/" aria-label={`${site.name}: home`} title="Home" className="flex items-center gap-2.5 py-2 hover:opacity-75 transition-opacity">
-            <svg className="w-6 h-6 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+            <svg className="w-8 h-8 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" aria-hidden>
               <path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h4.75v-5.5h3.5V20h4.75V9.5" />
             </svg>
             {pathname !== '/' && <span className="font-semibold text-base whitespace-nowrap">{site.name}</span>}
@@ -62,7 +62,7 @@ export default function Header() {
                   <Link
                     href={item.href}
                     aria-current={active ? 'page' : undefined}
-                    className={`nav-link inline-block mx-3.5 py-2 text-[0.95rem] transition-colors ${active ? 'text-ink' : 'text-ink/75 hover:text-ink'}`}
+                    className={`nav-link inline-block mx-3.5 py-2 text-[0.95rem] xl:text-[1.125rem] transition-colors ${active ? 'text-ink' : 'text-ink/75 hover:text-ink'}`}
                   >
                     {item.label}
                     {item.children && <span className="ml-1 text-[0.65rem] opacity-60">▾</span>}
