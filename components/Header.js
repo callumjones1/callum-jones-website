@@ -6,6 +6,9 @@ import { navItems } from '@/lib/nav'
 import site from '@/data/site.json'
 import SocialLinks from '@/components/SocialLinks'
 
+// One size for everything written in the header.
+const MENU_TEXT = 'text-[0.95rem] xl:text-[1.0625rem]'
+
 function isActive(pathname, item) {
   const path = pathname.replace(/\/$/, '') || '/'
   return path === item.href || path.startsWith(item.href + '/')
@@ -45,7 +48,7 @@ export default function Header() {
             <svg className="w-8 h-8 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" aria-hidden>
               <path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h4.75v-5.5h3.5V20h4.75V9.5" />
             </svg>
-            {pathname !== '/' && <span className="font-semibold text-base whitespace-nowrap">{site.name}</span>}
+            {pathname !== '/' && <span className={`font-semibold ${MENU_TEXT} whitespace-nowrap`}>{site.name}</span>}
           </Link>
 
           <nav className="hidden lg:flex items-center ml-auto" aria-label="Main">
@@ -62,10 +65,14 @@ export default function Header() {
                   <Link
                     href={item.href}
                     aria-current={active ? 'page' : undefined}
-                    className={`nav-link inline-block mx-3.5 py-2 text-[0.95rem] xl:text-[1.125rem] transition-colors ${active ? 'text-ink' : 'text-ink/75 hover:text-ink'}`}
+                    className={`nav-link inline-flex items-center mx-3.5 py-2 ${MENU_TEXT} transition-colors ${active ? 'text-ink' : 'text-ink/85 hover:text-ink'}`}
                   >
                     {item.label}
-                    {item.children && <span className="ml-1 text-[0.65rem] opacity-60">▾</span>}
+                    {item.children && (
+                      <svg className="ml-1.5 w-2.5 h-2.5 opacity-70" fill="none" stroke="currentColor" viewBox="0 0 10 10" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+                        <path d="M1.5 3.25 5 6.75l3.5-3.5" />
+                      </svg>
+                    )}
                   </Link>
                   {item.children && openDropdown === item.label && (
                     <div
@@ -77,7 +84,7 @@ export default function Header() {
                           <Link
                             key={child.href}
                             href={child.href}
-                            className="block px-4 py-2.5 text-[0.95rem] text-ink/80 hover:text-ink hover:bg-paper transition-colors"
+                            className={`block px-4 py-2.5 ${MENU_TEXT} text-ink/85 hover:text-ink hover:bg-paper transition-colors`}
                           >
                             {child.label}
                           </Link>
