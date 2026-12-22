@@ -9,8 +9,8 @@
   /* Two-tone hero + page backgrounds */
   --paper: #e1e7ee;        /* light neutral: header, top band of hero */
   --paper-soft: #f5f7fa;   /* lighter neutral for alternate sections */
-  --ink: #22405f;          /* dark neutral: bottom band of hero, footer */
-  --ink-soft: #2f5479;
+  --ink: #0a1a2f;          /* dark neutral: bottom band of hero, footer */
+  --ink-soft: #17304f;
 
   /* Text */
   --text: #18202a;
@@ -20,7 +20,7 @@
 
   /* Lines + accent */
   --rule: #b4c0cd;
-  --accent: #22405f;
+  --accent: #0a1a2f;
 
   /* Fonts — one sans-serif system stack site-wide, matching the AVERT site.
      --font-display is kept separate so a heading typeface can be swapped in later. */
@@ -28,7 +28,7 @@
   --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
 
   /* Type scale */
-  --type-hero: clamp(3rem, 7.5vw, 7rem);
+  --type-hero: clamp(3rem, 6.4vw, 6rem);
   --type-h1: clamp(2.25rem, 4vw, 3.25rem);
   --type-h2: 1.75rem;
   --type-h3: 1.25rem;
