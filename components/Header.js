@@ -11,7 +11,7 @@ const MENU_TEXT = 'text-[0.95rem] xl:text-[1.0625rem]'
 
 function isActive(pathname, item) {
   const path = pathname.replace(/\/$/, '') || '/'
-  return path === item.href || path.startsWith(item.href + '/')
+  return [item, ...(item.children ?? [])].some(({ href }) => path === href || path.startsWith(href + '/'))
 }
 
 export default function Header() {

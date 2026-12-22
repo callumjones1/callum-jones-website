@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-22, Callum's MacBook Pro (2): Research menu
+- **Changed:** The Publications menu is now Research, containing Publications, Commentary and Presentations. Page headings and the overview page match.
+- **Unfinished / next:** Nothing outstanding.
+- **Watch out for:** Page addresses were kept (`/publications`, `/publications/research`, `/publications/commentary`, `/presentations`) so existing links still work.
+
 ### 2026-12-22, Callum's MacBook Pro (2): visitor analytics
 - **Changed:** Added PostHog (`instrumentation-client.js`, `data/analytics.json`, new dependency `posthog-js`), a privacy page at `/privacy` with an opt-out button, and a footer link to it. Tested locally with intercepted requests before going live.
 - **Unfinished / next:** Check in PostHog (US region, project 836986) that live visits arrive with IP addresses and locations.

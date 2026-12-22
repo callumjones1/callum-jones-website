@@ -32,7 +32,7 @@ export default function RecentPublications() {
         <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 mb-6">
           <h2 className="type-h2">Recent research</h2>
           <Link href="/publications/research" className="type-small font-semibold underline underline-offset-4">
-            View all research
+            View all publications
           </Link>
         </div>
         <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">

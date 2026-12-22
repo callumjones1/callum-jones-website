@@ -7,7 +7,7 @@ export const metadata = { title: 'Presentations' }
 export default function PresentationsPage() {
   return (
     <>
-      <PageHeader title="Presentations" />
+      <PageHeader eyebrow="Research" title="Presentations" />
       <div className="max-w-site mx-auto px-6 py-16">
         <EntryList entries={entries} />
       </div>
