@@ -1,0 +1,26 @@
+{
+  "name": "Callum D. Jones",
+  "role": "Research Associate in Criminology, Deakin University",
+  "email": "callum.jones@deakin.edu.au",
+  "links": [
+    {
+      "label": "Google Scholar",
+      "icon": "scholar",
+      "url": "https://scholar.google.com/citations?user=cMMHblEAAAAJ&hl=en"
+    },
+    {
+      "label": "ORCID",
+      "icon": "orcid",
+      "url": "https://orcid.org/0000-0002-4269-4827"
+    }
+  ],
+  "shortBio": [
+    "Callum D. Jones is a Research Associate in Criminology at Deakin University and lead investigator of a National Intelligence Postdoctoral Grant from the Office of National Intelligence.",
+    "His research focuses on extremism, particularly the far right and the manosphere, and on organised crime, including outlaw motorcycle gangs and drug trafficking networks. Recent publications have appeared in *Terrorism and Political Violence*, *Studies in Conflict & Terrorism*, *New Media & Society*, and *Journal of Criminal Justice*."
+  ],
+  "bio": [
+    "Callum D. Jones is a Research Associate in Criminology at Deakin University and lead investigator of a National Intelligence Postdoctoral Grant from the Office of National Intelligence. His research focuses on extremism, particularly the far right and the manosphere, and on organised crime, including outlaw motorcycle gangs and drug trafficking networks. He has authored more than 30 journal articles, book chapters, and reports on these topics.",
+    "Callum also serves as an Associate Editor of *Terrorism and Political Violence*, one of the leading journals in terrorism and extremism research, and is the Technical Lead of the AVERT Research Network."
+  ],
+  "interests": ["Extremism", "Far right", "Manosphere", "Organised crime", "Social networks"]
+}

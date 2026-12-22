@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+/* ─────────────────────────────────────────────────────────────────────────
+   BRAND TOKENS (blue / blue-grey).
+   Everything colour/font related on the site reads from these variables.
+   Change the values here and the whole site follows. Nothing else should hard-code a colour or font family.
+   ───────────────────────────────────────────────────────────────────────── */
+:root {
+  /* Two-tone hero + page backgrounds */
+  --paper: #e1e7ee;        /* light neutral: header, top band of hero */
+  --paper-soft: #f5f7fa;   /* lighter neutral for alternate sections */
+  --ink: #22405f;          /* dark neutral: bottom band of hero, footer */
+  --ink-soft: #2f5479;
+
+  /* Text */
+  --text: #18202a;
+  --text-muted: #55616f;
+  --text-on-ink: #ffffff;
+  --text-on-ink-muted: rgb(255 255 255 / 0.72);
+
+  /* Lines + accent */
+  --rule: #b4c0cd;
+  --accent: #22405f;
+
+  /* Fonts — one sans-serif system stack site-wide, matching the AVERT site.
+     --font-display is kept separate so a heading typeface can be swapped in later. */
+  --font-display: var(--font-body);
+  --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+  /* Type scale */
+  --type-hero: clamp(3rem, 7.5vw, 7rem);
+  --type-h1: clamp(2.25rem, 4vw, 3.25rem);
+  --type-h2: 1.75rem;
+  --type-h3: 1.25rem;
+  --type-lead: 1.25rem;
+  --type-body: 1.0625rem;
+  --type-small: 0.9375rem;
+  --type-label: 0.8125rem;
+}
+
+@theme {
+  --container-site: 80rem; /* 1280px content width */
+  --font-sans: var(--font-body);
+  --font-serif: var(--font-display);
+
+  --color-paper: var(--paper);
+  --color-paper-soft: var(--paper-soft);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-text: var(--text);
+  --color-muted: var(--text-muted);
+  --color-rule: var(--rule);
+  --color-accent: var(--accent);
+}
+
+@utility type-hero {
+  font-family: var(--font-display);
+  font-size: var(--type-hero);
+  line-height: 0.98;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+@utility type-h1 {
+  font-family: var(--font-display);
+  font-size: var(--type-h1);
+  line-height: 1.1;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+@utility type-h2 {
+  font-family: var(--font-display);
+  font-size: var(--type-h2);
+  line-height: 1.2;
+  font-weight: 700;
+}
+@utility type-h3 {
+  font-size: var(--type-h3);
+  line-height: 1.35;
+  font-weight: 600;
+}
+@utility type-lead {
+  font-size: var(--type-lead);
+  line-height: 1.6;
+}
+@utility type-body {
+  font-size: var(--type-body);
+  line-height: 1.75;
+}
+@utility type-small {
+  font-size: var(--type-small);
+  line-height: 1.55;
+}
+@utility type-label {
+  font-size: var(--type-label);
+  line-height: 1.4;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+body {
+  background: var(--paper-soft);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: var(--type-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+button, input, select, textarea { font-family: inherit; }
+
+.nav-link { position: relative; }
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: currentColor;
+  transition: width 0.2s ease;
+}
+.nav-link:hover::after,
+.nav-link[aria-current='page']::after { width: 100%; }
+
+/* Placeholder content marker — delete the class from an element once real copy is in. */
+.placeholder-note {
+  border: 1px dashed var(--rule);
+  background: var(--paper);
+  color: var(--text-muted);
+  padding: 0.75rem 1rem;
+  font-size: var(--type-small);
+}

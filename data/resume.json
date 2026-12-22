@@ -1,0 +1,52 @@
+{
+  "pdf": "",
+  "sections": [
+    {
+      "heading": "Appointments",
+      "items": [
+        {
+          "title": "Research Associate in Criminology",
+          "venue": "School of Humanities and Social Sciences, Deakin University",
+          "year": "Current"
+        }
+      ]
+    },
+    {
+      "heading": "Grants",
+      "items": [
+        {
+          "title": "National Intelligence Postdoctoral Grant (lead investigator)",
+          "venue": "Office of National Intelligence",
+          "year": "2026–2028",
+          "description": "Mapping anti-authority extremism: developing and applying a typology-driven AI classification model. $364,733."
+        }
+      ]
+    },
+    {
+      "heading": "Editorial and service",
+      "items": [
+        {
+          "title": "Associate Editor",
+          "venue": "Terrorism and Political Violence",
+          "year": "Current"
+        },
+        {
+          "title": "Technical Lead",
+          "venue": "AVERT Research Network",
+          "year": "Current"
+        }
+      ]
+    },
+    {
+      "heading": "Education",
+      "items": [
+        {
+          "title": "PhD",
+          "venue": "Monash University",
+          "year": "",
+          "description": "Thesis: Anti-Social Networks: Exploring the Australian Far Right from a Network Perspective."
+        }
+      ]
+    }
+  ]
+}

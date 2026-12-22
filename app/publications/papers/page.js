@@ -1,0 +1,23 @@
+import PageHeader from '@/components/PageHeader'
+import EntryList from '@/components/EntryList'
+import data from '@/data/publications.json'
+
+export const metadata = { title: 'Papers' }
+
+export default function PapersPage() {
+  return (
+    <>
+      <PageHeader eyebrow="Publications" title="Papers" />
+      <div className="max-w-site mx-auto px-6 py-16">
+        <div className="space-y-14">
+          {data.papers.map((s) => (
+            <section key={s.heading}>
+              <h2 className="type-h2 mb-6">{s.heading}</h2>
+              <EntryList entries={s.items} />
+            </section>
+          ))}
+        </div>
+      </div>
+    </>
+  )
+}
