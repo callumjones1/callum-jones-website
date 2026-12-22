@@ -36,7 +36,7 @@
   {
     "match": "Deviant Behavior",
     "name": "Deviant Behavior",
-    "image": ""
+    "image": "/images/covers/deviant-behavior.jpg"
   },
   {
     "match": "Global Heating and the Australian Far Right",
@@ -69,5 +69,37 @@
     "match": "Information, Communication & Society",
     "name": "Information, Communication & Society",
     "image": ""
+  },
+  {
+    "match": "Global Crime",
+    "name": "Global Crime",
+    "image": "/images/covers/global-crime.jpg"
+  },
+  {
+    "match": "New Media & Society",
+    "name": "New Media & Society",
+    "image": "/images/covers/new-media-and-society.jpg"
+  },
+  {
+    "match": "Studies in Conflict & Terrorism",
+    "name": "Studies in Conflict & Terrorism",
+    "image": "/images/covers/studies-in-conflict-and-terrorism.jpg"
+  },
+  {
+    "match": "Terrorism and Political Violence",
+    "name": "Terrorism and Political Violence",
+    "image": "/images/covers/terrorism-and-political-violence.jpg"
+  },
+  {
+    "match": "Thesis Eleven",
+    "name": "Thesis Eleven",
+    "image": "/images/covers/thesis-eleven.jpg"
+  },
+  {
+    "match": "First Monday",
+    "name": "First Monday",
+    "image": "/images/covers/first-monday.png",
+    "wide": true,
+    "background": "#ffffff"
   }
 ]
