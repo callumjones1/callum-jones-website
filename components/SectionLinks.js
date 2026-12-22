@@ -1,6 +1,6 @@
 import Link from 'next/link'
 
-// Overview cards for a parent menu item (e.g. Publications → Papers / Commentary).
+// Overview cards for a parent menu item (e.g. Publications → Research / Commentary).
 export default function SectionLinks({ items }) {
   return (
     <div className="grid sm:grid-cols-2 gap-6">

@@ -28,7 +28,7 @@ export default function RecentPublications() {
       <div className="max-w-site mx-auto px-6 py-12 md:py-16">
         <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 mb-6">
           <h2 className="type-h2">Recent publications</h2>
-          <Link href="/publications/papers" className="type-small font-semibold underline underline-offset-4">
+          <Link href="/publications/research" className="type-small font-semibold underline underline-offset-4">
             View all publications
           </Link>
         </div>
