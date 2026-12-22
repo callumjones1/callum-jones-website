@@ -9,7 +9,8 @@ export default function HomePage() {
     <>
       {/* Hero: light band on top, dark band below, headshot spanning both and
           standing on the bottom edge. The name sits beside the photo,
-          centred in the dark band. */}
+          centred in the dark band. On phones the photo fills the width,
+          with the name below. */}
       <section className="relative overflow-hidden">
         <div className="absolute inset-x-0 top-0 h-[24%] md:h-[27%] lg:h-[23%] bg-paper" aria-hidden />
         <div className="absolute inset-x-0 bottom-0 top-[24%] md:top-[27%] lg:top-[23%] bg-ink" aria-hidden />
@@ -21,10 +22,10 @@ export default function HomePage() {
             width={1000}
             height={1442}
             priority
-            className="block w-60 md:w-64 lg:w-[21rem] h-auto max-w-none shrink-0"
+            className="block w-full max-w-md mx-auto aspect-[4/5] object-cover object-[50%_20%] md:w-64 lg:w-[21rem] md:h-auto md:max-w-none md:mx-0 md:aspect-auto shrink-0"
           />
 
-          <div className="relative z-10 py-8 md:pt-0 md:pb-[7rem] lg:pb-[9rem] md:pl-10 lg:pl-16">
+          <div className="relative z-10 w-full max-w-md mx-auto md:w-auto md:max-w-none md:mx-0 py-8 md:pt-0 md:pb-[7rem] lg:pb-[9rem] md:pl-10 lg:pl-16">
             <h1 className="type-hero text-white">
               {site.name}
             </h1>

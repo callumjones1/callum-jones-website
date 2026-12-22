@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-23, Callum's MacBook Pro (2): homepage photo on phones
+- **Changed:** On phones the homepage photo now fills the width with equal margins, instead of a small photo pinned to the left. Tablet and desktop are unchanged.
+- **Unfinished / next:** Nothing outstanding.
+- **Watch out for:** Nothing.
+
 ### 2026-12-23, Callum's MacBook Pro (2): Cloudflare
 - **Changed:** Moved DNS for callumdjones.com from Porkbun to Cloudflare (nameservers `carmelo` and `romina`). The domain is still registered at Porkbun, and the site is still hosted on GitHub Pages. The Cloudflare proxy is on for the main domain, with SSL/TLS mode Full. Added Cloudflare to the privacy page.
 - **Unfinished / next:** `www` is still DNS only; switch it to Proxied to match (optional). Check in early March 2027 that GitHub's HTTPS certificate has renewed.
