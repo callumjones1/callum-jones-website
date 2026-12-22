@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-23, Callum's MacBook Pro (2): resume grouped by employer
+- **Changed:** Resume roles at the same employer (Deakin, Monash, Melbourne) are grouped under one heading and logo. NIDG dates corrected to December 2023 – June 2027. Added the Australian Research Council logo. `AGENTS.md` now says to commit and push finished work without asking.
+- **Unfinished / next:** Nothing outstanding.
+- **Watch out for:** In `data/resume.json`, a grouped employer has `employer`, `year` (overall dates) and `roles`. Update the overall `year` by hand when adding a role.
+
 ### 2026-12-23, Callum's MacBook Pro (2): contact page and quieter project credits
 - **Changed:** New page at `/contact`, last in the menu, showing just the email address. Homepage: Current projects now sits above Recent research, with simpler cards. Project pages: Callum's role is only in the side panel, and the "My role" section is gone.
 - **Unfinished / next:** No contact form. The site is static, so a form would need an outside service.
@@ -36,7 +41,7 @@ A record of changes across computers and sessions. Newest entry first.
 ### 2026-12-23, Callum's MacBook Pro (2): project pages and homepage projects
 - **Changed:** New pages for two grants Callum works on but does not hold: `/projects/omcg` and `/projects/nidg` (both current). Homepage has a Current projects section below the publications. Removed AVERT from Editorial & Peer Review; it stays on the resume and in the bio. New green AVERT logo replaces the transparent one. Removed Chad Whelan and Lewis Mitchell from the NIPG, as they are not on that grant.
 - **Unfinished / next:** Nothing outstanding.
-- **Watch out for:** These are not Callum's grants. Keep the investigators and his role explicit wherever they appear. Only list outputs that came from the grant. NIDG is the team's name for the National Intelligence and Security Discovery Research Grant; its end date of June 2027 includes the follow-on award on Chad Whelan's Deakin profile.
+- **Watch out for:** These are not Callum's grants. Keep the investigators and his role explicit wherever they appear. Only list outputs that came from the grant. NIDG is the team's name for the National Intelligence and Security Discovery Research Grant; the grant was extended to June 2027 (confirmed by Callum).
 
 ### 2026-12-23, Callum's MacBook Pro (2): journal covers, menu and phone photo
 - **Changed:** Added the six missing journal covers (Conflict, Security & Development; Cultural Sociology; Information, Communication & Society; Media International Australia; Social Media + Society; Youth). Services is now Editorial & Peer Review, under the Research menu (address still `/services`). The phone headshot overlaps the light and dark bands again, at the smaller, centred size.

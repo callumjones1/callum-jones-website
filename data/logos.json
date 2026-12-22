@@ -98,5 +98,10 @@
     "match": "Deakin University",
     "image": "/images/logos/deakin.png",
     "background": "#ffffff"
+  },
+  {
+    "match": "Australian Research Council",
+    "image": "/images/logos/arc.png",
+    "background": "#ffffff"
   }
 ]

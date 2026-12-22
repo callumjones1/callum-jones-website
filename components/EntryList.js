@@ -3,6 +3,7 @@ import { CoverThumb, findCover } from '@/components/Cover'
 
 // Generic list for publications, presentations, services, projects and media.
 // Entry shape: { title, authors?, venue?, year?, type?, description?, url?, venueUrl? }
+// An entry with { employer, venue?, year, roles: [entries] } groups several roles at one employer.
 // `showCovers` adds the journal or book cover beside each entry (see components/Cover.js);
 // `showLogos` does the same for lists of organisations, with square tiles and a wider date column.
 export default function EntryList({ entries, empty = 'Nothing here yet.', showCovers = false, showLogos = false }) {
@@ -16,6 +17,19 @@ export default function EntryList({ entries, empty = 'Nothing here yet.', showCo
   return (
     <ol className="divide-y divide-rule border-y border-rule">
       {entries.map((e, i) => {
+        if (e.roles) {
+          return (
+            <li key={i} className={`grid gap-y-1 py-6 ${columns}`}>
+              <p className={`type-small text-muted md:pt-0.5 ${thumbs ? 'col-span-2 md:col-span-1 mb-1 md:mb-0' : ''}`}>{e.year}</p>
+              {thumbs && <CoverThumb cover={findCover({ title: '', venue: e.employer })} square={showLogos} />}
+              <div>
+                <h3 className="type-h3">{e.employer}</h3>
+                {e.venue && <p className="type-small italic text-muted mt-0.5">{e.venue}</p>}
+                <Roles roles={e.roles} />
+              </div>
+            </li>
+          )
+        }
         const internal = e.url?.startsWith('/')
         const Title = internal ? Link : e.url ? 'a' : 'span'
         return (
@@ -44,6 +58,25 @@ export default function EntryList({ entries, empty = 'Nothing here yet.', showCo
           </li>
         )
       })}
+    </ol>
+  )
+}
+
+// Roles under one employer, joined by a line with a dot for each role.
+function Roles({ roles }) {
+  return (
+    <ol className="mt-5">
+      {roles.map((r, i) => (
+        <li key={i} className="relative pl-6 pb-6 last:pb-0">
+          {i < roles.length - 1 && <span className="absolute left-[3px] top-3 -bottom-3 w-0.5 bg-rule" aria-hidden />}
+          <span className="absolute left-0 top-[0.55rem] h-2 w-2 rounded-full bg-ink" aria-hidden />
+          <h4 className="type-body font-semibold leading-normal">
+            {r.url ? <Link href={r.url} className="underline-offset-4 hover:underline">{r.title}</Link> : r.title}
+          </h4>
+          <p className="type-small text-muted">{r.year}</p>
+          {r.description && <p className="type-body mt-1.5 max-w-3xl">{r.description}</p>}
+        </li>
+      ))}
     </ol>
   )
 }

@@ -5,11 +5,27 @@
       "heading": "Experience",
       "items": [
         {
-          "title": "Research Fellow (National Intelligence Postdoctoral Grant)",
-          "venue": "School of Humanities and Social Sciences, Deakin University",
-          "year": "Sep 2026 – Present",
-          "description": "Leading a project that will develop a typology of anti-authority extremism, covering the beliefs a person holds, the actions they see as necessary or justifiable, and the likelihood of enactment. The typology will be used to fine-tune an AI model that classifies extremist beliefs and flags possible escalation into violence.",
-          "url": "/projects/nipg"
+          "employer": "Deakin University",
+          "year": "Jan 2019 – Present",
+          "venue": "School of Humanities and Social Sciences",
+          "roles": [
+            {
+              "title": "Research Fellow (National Intelligence Postdoctoral Grant)",
+              "year": "Sep 2026 – Present",
+              "description": "Leading a project that will develop a typology of anti-authority extremism, covering the beliefs a person holds, the actions they see as necessary or justifiable, and the likelihood of enactment. The typology will be used to fine-tune an AI model that classifies extremist beliefs and flags possible escalation into violence.",
+              "url": "/projects/nipg"
+            },
+            {
+              "title": "Associate Research Fellow",
+              "year": "May 2024 – Sep 2026",
+              "description": "Developed simulation methodologies to analyse cybercrime, organised crime and extremist networks, funded by a National Intelligence and Security Discovery Research Grant. Taught social network analysis to researchers and law enforcement, and ran computational methods seminars for research students."
+            },
+            {
+              "title": "Research Associate",
+              "year": "Jan 2019 – May 2024",
+              "description": "Mapped the attack methods of ransomware organisations using a computational network approach."
+            }
+          ]
         },
         {
           "title": "Technical Coordinator",
@@ -19,50 +35,45 @@
           "venueUrl": "https://avert.net.au/"
         },
         {
-          "title": "Associate Research Fellow",
-          "venue": "School of Humanities and Social Sciences, Deakin University",
-          "year": "May 2024 – Sep 2026",
-          "description": "Developed simulation methodologies to analyse cybercrime, organised crime and extremist networks, funded by a National Intelligence and Security Discovery Research Grant. Taught social network analysis to researchers and law enforcement, and ran computational methods seminars for research students."
-        },
-        {
-          "title": "Research Associate",
-          "venue": "Monash University",
+          "employer": "Monash University",
           "year": "Mar 2020 – Jul 2025",
-          "description": "Worked on projects across the Faculty of IT, Faculty of Arts and Faculty of Education, including a study of young people’s attitudes towards public services funded by the Department of the Prime Minister and Cabinet."
+          "roles": [
+            {
+              "title": "Research Associate",
+              "year": "Mar 2020 – Jul 2025",
+              "description": "Worked on projects across the Faculty of IT, Faculty of Arts and Faculty of Education, including a study of young people’s attitudes towards public services funded by the Department of the Prime Minister and Cabinet."
+            },
+            {
+              "title": "Sessional Lecturer",
+              "year": "Mar 2020 – May 2024"
+            }
+          ]
         },
         {
-          "title": "Head Tutor",
-          "venue": "School of Culture and Communication, The University of Melbourne",
-          "year": "Feb 2023 – Jul 2024",
-          "description": "Head Tutor for Digital Media Research."
-        },
-        {
-          "title": "Sessional Lecturer",
-          "venue": "School of Culture and Communication, The University of Melbourne",
-          "year": "Mar 2022 – Jul 2024"
-        },
-        {
-          "title": "Academic Tutor",
-          "venue": "School of Culture and Communication, The University of Melbourne",
+          "employer": "The University of Melbourne",
           "year": "Mar 2019 – Jul 2024",
-          "description": "Tutor for Digital Media Research, Independent Research Project, Media and Communications Project, and Digital Methods."
-        },
-        {
-          "title": "Sessional Lecturer",
-          "venue": "Monash University",
-          "year": "Mar 2020 – May 2024"
-        },
-        {
-          "title": "Research Associate",
-          "venue": "School of Culture and Communication, The University of Melbourne",
-          "year": "Mar 2019 – May 2024",
-          "description": "Mapped extremism in the Australian public sphere, building web scrapers and temporal network models of extremist discourse across social media platforms."
-        },
-        {
-          "title": "Research Associate",
-          "venue": "School of Humanities and Social Sciences, Deakin University",
-          "year": "Jan 2019 – May 2024",
-          "description": "Mapped the attack methods of ransomware organisations using a computational network approach."
+          "venue": "School of Culture and Communication",
+          "roles": [
+            {
+              "title": "Head Tutor",
+              "year": "Feb 2023 – Jul 2024",
+              "description": "Head Tutor for Digital Media Research."
+            },
+            {
+              "title": "Sessional Lecturer",
+              "year": "Mar 2022 – Jul 2024"
+            },
+            {
+              "title": "Academic Tutor",
+              "year": "Mar 2019 – Jul 2024",
+              "description": "Tutor for Digital Media Research, Independent Research Project, Media and Communications Project, and Digital Methods."
+            },
+            {
+              "title": "Research Associate",
+              "year": "Mar 2019 – May 2024",
+              "description": "Mapped extremism in the Australian public sphere, building web scrapers and temporal network models of extremist discourse across social media platforms."
+            }
+          ]
         },
         {
           "title": "Research Associate",
