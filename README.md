@@ -3,7 +3,7 @@
 Personal site for Callum D. Jones. Next.js static export, deployed to GitHub Pages by `.github/workflows/deploy.yml` on every push to `main`.
 
 - Content: `data/*.json`
-- Homepage "Recent publications": the six newest entries in `data/publications.json` by `date` (`YYYY-MM-DD` or `YYYY-MM`). Entries without a `date` are skipped
+- Homepage "Recent research": the six newest entries in `data/publications.json` by `date` (`YYYY-MM-DD` or `YYYY-MM`). Entries without a `date` are skipped
 - New publications: `.github/workflows/update-publications.yml` runs `scripts/update-publications.mjs` on the 1st and 15th of each month. It adds confident matches to `data/publications.json`, redeploys, and opens a GitHub issue for doubtful ones. To run it by hand: Actions > Update publications > Run workflow. To stop something being added or flagged again, list its DOI in `data/publications-review.json`
 - Journal covers: put the image in `public/images/covers/` and set it in `data/covers.json` (`match` is text found in the entry's `title` or `venue`; no image gives a lettered cover)
 - Colours and type: tokens at the top of `app/globals.css`
