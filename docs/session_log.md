@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-23, Callum's MacBook Pro (2): journal covers, menu and phone photo
+- **Changed:** Added the six missing journal covers (Conflict, Security & Development; Cultural Sociology; Information, Communication & Society; Media International Australia; Social Media + Society; Youth). Services is now Editorial & Peer Review, under the Research menu (address still `/services`). The phone headshot overlaps the light and dark bands again, at the smaller, centred size.
+- **Unfinished / next:** Nothing outstanding.
+- **Watch out for:** The Youth cover matches on `Youth, 3(` in `data/covers.json`, because "Youth" alone would catch other titles. A new article in that journal needs its own volume added.
+
 ### 2026-12-23, Callum's MacBook Pro (2): resume, phone photo and PhD page
 - **Changed:** Resume roles and dates updated from LinkedIn. Job title is now Research Fellow across the site (homepage, bio, footer). Services dates match. Homepage photo on phones is smaller, centred and level with the top of the blue banner, with the name centred below. New PhD page at `/projects/phd` (content in `data/phd.json`), linked from Past Projects and the resume; it shares its layout with the grant page.
 - **Unfinished / next:** Callum plans to add more detail to the PhD page.

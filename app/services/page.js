@@ -2,12 +2,12 @@ import PageHeader from '@/components/PageHeader'
 import EntryList from '@/components/EntryList'
 import sections from '@/data/services.json'
 
-export const metadata = { title: 'Services' }
+export const metadata = { title: 'Editorial & Peer Review' }
 
 export default function ServicesPage() {
   return (
     <>
-      <PageHeader title="Services" />
+      <PageHeader eyebrow="Research" title="Editorial & Peer Review" />
       <div className="max-w-site mx-auto px-6 py-16">
         <div className="space-y-14">
           {sections.map((s) => (

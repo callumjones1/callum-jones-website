@@ -31,7 +31,7 @@
   {
     "match": "Conflict, Security & Development",
     "name": "Conflict, Security & Development",
-    "image": ""
+    "image": "/images/covers/conflict-security-and-development.jpg"
   },
   {
     "match": "Deviant Behavior",
@@ -68,7 +68,7 @@
   {
     "match": "Information, Communication & Society",
     "name": "Information, Communication & Society",
-    "image": ""
+    "image": "/images/covers/information-communication-and-society.jpg"
   },
   {
     "match": "Global Crime",
@@ -99,6 +99,28 @@
     "match": "First Monday",
     "name": "First Monday",
     "image": "/images/covers/first-monday.png",
+    "wide": true,
+    "background": "#ffffff"
+  },
+  {
+    "match": "Cultural Sociology",
+    "name": "Cultural Sociology",
+    "image": "/images/covers/cultural-sociology.jpg"
+  },
+  {
+    "match": "Media International Australia",
+    "name": "Media International Australia",
+    "image": "/images/covers/media-international-australia.jpg"
+  },
+  {
+    "match": "Social Media + Society",
+    "name": "Social Media + Society",
+    "image": "/images/covers/social-media-and-society.jpg"
+  },
+  {
+    "match": "Youth, 3(",
+    "name": "Youth",
+    "image": "/images/covers/youth.png",
     "wide": true,
     "background": "#ffffff"
   }

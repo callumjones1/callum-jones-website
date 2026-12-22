@@ -13,6 +13,7 @@ export default function PublicationsPage() {
             { label: 'Publications', href: '/publications/research', description: 'Articles, books, chapters and reports.' },
             { label: 'Commentary', href: '/publications/commentary', description: 'Analysis and op-eds.' },
             { label: 'Presentations', href: '/presentations', description: 'Conference papers and talks.' },
+            { label: 'Editorial & Peer Review', href: '/services', description: 'Journal and research network roles.' },
           ]}
         />
       </div>

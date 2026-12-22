@@ -9,14 +9,13 @@ export default function HomePage() {
     <>
       {/* Hero: light band on top, dark band below, headshot spanning both and
           standing on the bottom edge. The name sits beside the photo,
-          centred in the dark band. On phones there is no light band: the
-          photo is smaller and centred, level with the top of the dark band,
-          with the name below. */}
+          centred in the dark band. On phones the photo is smaller and
+          centred, with the name below. */}
       <section className="relative overflow-hidden">
-        <div className="hidden md:block absolute inset-x-0 top-0 md:h-[27%] lg:h-[23%] bg-paper" aria-hidden />
-        <div className="absolute inset-x-0 bottom-0 top-0 md:top-[27%] lg:top-[23%] bg-ink" aria-hidden />
+        <div className="absolute inset-x-0 top-0 h-[24%] md:h-[27%] lg:h-[23%] bg-paper" aria-hidden />
+        <div className="absolute inset-x-0 bottom-0 top-[24%] md:top-[27%] lg:top-[23%] bg-ink" aria-hidden />
 
-        <div className="relative max-w-site mx-auto px-6 md:pt-14 md:flex md:items-end">
+        <div className="relative max-w-site mx-auto px-6 pt-10 md:pt-14 md:flex md:items-end">
           <Image
             src="/images/headshot.jpg"
             alt={`Portrait of ${site.name}`}

@@ -84,7 +84,7 @@ export default function Header() {
                           <Link
                             key={child.href}
                             href={child.href}
-                            className={`block px-4 py-2.5 ${MENU_TEXT} text-ink/85 hover:text-ink hover:bg-paper transition-colors`}
+                            className={`block whitespace-nowrap px-4 py-2.5 ${MENU_TEXT} text-ink/85 hover:text-ink hover:bg-paper transition-colors`}
                           >
                             {child.label}
                           </Link>
