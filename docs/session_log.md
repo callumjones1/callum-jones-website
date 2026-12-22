@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-23, Callum's MacBook Pro (2): header and resume links
+- **Changed:** Removed the name beside the home icon on inner pages. The resume ends with links to Publications, Commentary and Media coverage, which open in new tabs. The two Arts degrees are one entry, without the thesis grade.
+- **Unfinished / next:** Nothing outstanding.
+- **Watch out for:** Nothing.
+
 ### 2026-12-23, Callum's MacBook Pro (2): resume grouped by employer
 - **Changed:** Resume roles at the same employer (Deakin, Monash, Melbourne) are grouped under one heading and logo. NIDG dates corrected to December 2023 – June 2027. Added the Australian Research Council logo. `AGENTS.md` now says to commit and push finished work without asking.
 - **Unfinished / next:** Nothing outstanding.
