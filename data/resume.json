@@ -5,58 +5,81 @@
       "heading": "Experience",
       "items": [
         {
+          "title": "Research Fellow (National Intelligence Postdoctoral Grant)",
+          "venue": "School of Humanities and Social Sciences, Deakin University",
+          "year": "Sep 2026 – Present",
+          "description": "Leading a project that will develop a typology of anti-authority extremism, covering the beliefs a person holds, the actions they see as necessary or justifiable, and the likelihood of enactment. The typology will be used to fine-tune an AI model that classifies extremist beliefs and flags possible escalation into violence.",
+          "url": "/projects/nipg"
+        },
+        {
           "title": "Technical Coordinator",
           "venue": "AVERT Research Network, Alfred Deakin Institute, Deakin University",
-          "year": "Jan 2026 – Present",
+          "year": "Mar 2026 – Present",
           "description": "Digital and technical support for the network, including its website, social media and webinars. Member of the AVERT Executive Committee.",
           "venueUrl": "https://avert.net.au/"
         },
         {
-          "title": "Postdoctoral Research Fellow",
+          "title": "Associate Research Fellow",
           "venue": "School of Humanities and Social Sciences, Deakin University",
-          "year": "Jul 2024 – Present",
-          "description": "Developing simulation methodologies to analyse cybercrime, organised crime and extremist networks, funded by a National Intelligence and Security Discovery Research Grant. Teaching social network analysis to researchers and law enforcement, and running computational methods seminars for research students."
-        },
-        {
-          "title": "Head Tutor and Tutor",
-          "venue": "School of Culture and Communication, The University of Melbourne",
-          "year": "Mar 2019 – Present",
-          "description": "Head Tutor for Digital Media Research. Tutor for Independent Research Project, Media and Communications Project, and Digital Methods."
+          "year": "May 2024 – Sep 2026",
+          "description": "Developed simulation methodologies to analyse cybercrime, organised crime and extremist networks, funded by a National Intelligence and Security Discovery Research Grant. Taught social network analysis to researchers and law enforcement, and ran computational methods seminars for research students."
         },
         {
           "title": "Research Associate",
-          "venue": "School of Humanities and Social Sciences, Deakin University",
-          "year": "Jun 2022 – Jul 2024",
-          "description": "Mapped the attack methods of ransomware organisations using a computational network approach."
+          "venue": "Monash University",
+          "year": "Mar 2020 – Jul 2025",
+          "description": "Worked on projects across the Faculty of IT, Faculty of Arts and Faculty of Education, including a study of young people’s attitudes towards public services funded by the Department of the Prime Minister and Cabinet."
+        },
+        {
+          "title": "Head Tutor",
+          "venue": "School of Culture and Communication, The University of Melbourne",
+          "year": "Feb 2023 – Jul 2024",
+          "description": "Head Tutor for Digital Media Research."
+        },
+        {
+          "title": "Sessional Lecturer",
+          "venue": "School of Culture and Communication, The University of Melbourne",
+          "year": "Mar 2022 – Jul 2024"
+        },
+        {
+          "title": "Academic Tutor",
+          "venue": "School of Culture and Communication, The University of Melbourne",
+          "year": "Mar 2019 – Jul 2024",
+          "description": "Tutor for Digital Media Research, Independent Research Project, Media and Communications Project, and Digital Methods."
+        },
+        {
+          "title": "Sessional Lecturer",
+          "venue": "Monash University",
+          "year": "Mar 2020 – May 2024"
         },
         {
           "title": "Research Associate",
           "venue": "School of Culture and Communication, The University of Melbourne",
-          "year": "Mar 2021 – Mar 2023",
+          "year": "Mar 2019 – May 2024",
           "description": "Mapped extremism in the Australian public sphere, building web scrapers and temporal network models of extremist discourse across social media platforms."
         },
         {
           "title": "Research Associate",
+          "venue": "School of Humanities and Social Sciences, Deakin University",
+          "year": "Jan 2019 – May 2024",
+          "description": "Mapped the attack methods of ransomware organisations using a computational network approach."
+        },
+        {
+          "title": "Research Associate",
           "venue": "Crawford School of Public Policy, Australian National University",
-          "year": "Jun 2022 – Jan 2023",
+          "year": "May 2022 – May 2023",
           "description": "Analysed survey data on the impacts of COVID-19 on workplaces and working conditions in Australia."
         },
         {
-          "title": "Lead Analyst (Policy)",
-          "venue": "Academy of Social Sciences in Australia",
+          "title": "Policy Analyst",
+          "venue": "Academy of the Social Sciences in Australia",
           "year": "Feb 2022 – Aug 2022",
           "description": "Led the analysis for a project on disability confidence training in Australia."
         },
         {
           "title": "Research Associate",
-          "venue": "School of Social Sciences, Monash University",
-          "year": "Jun 2020 – Jul 2021",
-          "description": "Assessed young people’s attitudes towards public services, in a project funded by the Department of the Prime Minister and Cabinet."
-        },
-        {
-          "title": "Research Associate",
           "venue": "College of Business, Government and Law, Flinders University",
-          "year": "Jun 2019 – Sep 2021",
+          "year": "Jun 2019 – Sep 2020",
           "description": "Mapped the networks of Australian jihadists from open-source information, for a report delivered to the Department of Defence."
         }
       ]
@@ -69,7 +92,7 @@
           "venue": "Monash University",
           "year": "2020 – 2024",
           "description": "Thesis: Anti-Social Networks: Exploring the Australian Far Right from a Network Perspective. Recipient of an RTP Stipend scholarship.",
-          "url": "https://doi.org/10.26180/27168909"
+          "url": "/projects/phd"
         },
         {
           "title": "Bachelor of Arts (Honours)",
@@ -103,7 +126,7 @@
         {
           "title": "Associate Editor",
           "venue": "Terrorism and Political Violence",
-          "year": "Jul 2024 – Present",
+          "year": "Apr 2025 – Present",
           "venueUrl": "https://www.tandfonline.com/journals/ftpv20"
         }
       ]
