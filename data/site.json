@@ -4,6 +4,11 @@
   "email": "callum.jones@deakin.edu.au",
   "links": [
     {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/callum-d-jones/"
+    },
+    {
       "label": "Google Scholar",
       "icon": "scholar",
       "url": "https://scholar.google.com/citations?user=cMMHblEAAAAJ&hl=en"

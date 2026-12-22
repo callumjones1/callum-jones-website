@@ -7,8 +7,8 @@ export default function HomePage() {
   return (
     <>
       {/* Hero: light band on top, dark band below, headshot spanning both and
-          standing on the bottom edge. The name is split over two lines beside
-          the photo, centred in the dark band. */}
+          standing on the bottom edge. The name sits beside the photo,
+          centred in the dark band. */}
       <section className="relative overflow-hidden">
         <div className="absolute inset-x-0 top-0 h-[24%] md:h-[27%] lg:h-[23%] bg-paper" aria-hidden />
         <div className="absolute inset-x-0 bottom-0 top-[24%] md:top-[27%] lg:top-[23%] bg-ink" aria-hidden />
@@ -23,11 +23,9 @@ export default function HomePage() {
             className="block w-60 md:w-64 lg:w-[21rem] h-auto max-w-none shrink-0"
           />
 
-          <div className="relative z-10 py-8 md:pt-0 md:pb-[6.75rem] lg:pb-[7.75rem] md:pl-10 lg:pl-16">
+          <div className="relative z-10 py-8 md:pt-0 md:pb-[8.25rem] lg:pb-[10.5rem] md:pl-10 lg:pl-16">
             <h1 className="type-hero text-white">
-              {site.name.split(' ').slice(0, -1).join(' ')}
-              <br />
-              {site.name.split(' ').slice(-1).join(' ')}
+              {site.name}
             </h1>
           </div>
         </div>
