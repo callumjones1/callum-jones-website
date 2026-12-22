@@ -28,7 +28,7 @@
   --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
 
   /* Type scale */
-  --type-hero: clamp(3rem, 6.4vw, 6rem);
+  --type-hero: clamp(2.75rem, 5.5vw, 5.25rem);
   --type-h1: clamp(2.25rem, 4vw, 3.25rem);
   --type-h2: 1.75rem;
   --type-h3: 1.25rem;

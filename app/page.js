@@ -23,15 +23,12 @@ export default function HomePage() {
             className="block w-60 md:w-64 lg:w-[21rem] h-auto max-w-none shrink-0"
           />
 
-          <div className="relative z-10 py-8 md:pt-0 md:pb-20 lg:pb-[5.75rem] md:pl-10 lg:pl-16">
+          <div className="relative z-10 py-8 md:pt-0 md:pb-[6.75rem] lg:pb-[7.75rem] md:pl-10 lg:pl-16">
             <h1 className="type-hero text-white">
               {site.name.split(' ').slice(0, -1).join(' ')}
               <br />
               {site.name.split(' ').slice(-1).join(' ')}
             </h1>
-            <p className="type-label text-white/75 mt-5 md:mt-7">
-              {site.role}
-            </p>
           </div>
         </div>
       </section>
