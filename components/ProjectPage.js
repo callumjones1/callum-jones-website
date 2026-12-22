@@ -7,7 +7,7 @@ import publications from '@/data/publications.json'
 // Layout for a single project's page. Content comes from the project's file in data/
 // (nipg.json, phd.json, omcg.json, nidg.json). Empty sections are hidden.
 // `publications` lists the URLs of entries in data/publications.json to show as outputs;
-// `role` states Callum's part in grants held by other people, and `contact: false` hides his email.
+// `contact: false` hides Callum's email on grants held by other people.
 const papers = publications.papers.flatMap((s) => s.items)
 
 export default function ProjectPage({ project, eyebrow }) {
@@ -30,12 +30,6 @@ export default function ProjectPage({ project, eyebrow }) {
               <p key={i} className="type-body mb-6 max-w-3xl"><RichText text={p} /></p>
             ))}
           </section>
-          {project.role && (
-            <section>
-              <h2 className="type-h2 mb-6">My role</h2>
-              <p className="type-body max-w-3xl">{project.role}</p>
-            </section>
-          )}
           {project.updates.length > 0 && (
             <section>
               <h2 className="type-h2 mb-6">Progress</h2>

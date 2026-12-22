@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-23, Callum's MacBook Pro (2): contact page and quieter project credits
+- **Changed:** New page at `/contact`, last in the menu, showing just the email address. Homepage: Current projects now sits above Recent research, with simpler cards. Project pages: Callum's role is only in the side panel, and the "My role" section is gone.
+- **Unfinished / next:** No contact form. The site is static, so a form would need an outside service.
+- **Watch out for:** Nothing.
+
 ### 2026-12-23, Callum's MacBook Pro (2): project pages and homepage projects
 - **Changed:** New pages for two grants Callum works on but does not hold: `/projects/omcg` and `/projects/nidg` (both current). Homepage has a Current projects section below the publications. Removed AVERT from Editorial & Peer Review; it stays on the resume and in the bio. New green AVERT logo replaces the transparent one. Removed Chad Whelan and Lewis Mitchell from the NIPG, as they are not on that grant.
 - **Unfinished / next:** Nothing outstanding.

@@ -27,7 +27,7 @@ function formatDate(date) {
 
 export default function RecentPublications() {
   return (
-    <section className="bg-paper">
+    <section>
       <div className="max-w-site mx-auto px-6 py-12 md:py-16">
         <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 mb-6">
           <h2 className="type-h2">Recent research</h2>

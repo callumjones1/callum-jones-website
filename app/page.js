@@ -50,9 +50,9 @@ export default function HomePage() {
         </div>
       </section>
 
-      <RecentPublications />
-
       <CurrentProjects />
+
+      <RecentPublications />
     </>
   )
 }
