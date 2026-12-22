@@ -28,11 +28,17 @@ export default function PrivacyPage() {
             {collected.map((item) => <li key={item}>{item}</li>)}
           </ul>
           <h2 className="type-h3 mb-3">Where it goes</h2>
-          <p className="type-body mb-10">
+          <p className="type-body mb-6">
             The information is processed and stored for me by PostHog, an analytics company, on servers in
             the United States. See{' '}
             <a href="https://posthog.com/privacy" className="underline underline-offset-4">PostHog&apos;s privacy policy</a>.
             I do not sell it or use it for advertising.
+          </p>
+          <p className="type-body mb-10">
+            Visits also pass through Cloudflare, which helps deliver and protect the site. It processes
+            your IP address and details of each page request, and gives me traffic totals. The opt-out below
+            does not apply to this. See{' '}
+            <a href="https://www.cloudflare.com/privacypolicy/" className="underline underline-offset-4">Cloudflare&apos;s privacy policy</a>.
           </p>
           <h2 className="type-h3 mb-3">Your choice</h2>
           <div className="mb-10"><AnalyticsOptOut /></div>

@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-23, Callum's MacBook Pro (2): Cloudflare
+- **Changed:** Moved DNS for callumdjones.com from Porkbun to Cloudflare (nameservers `carmelo` and `romina`). The domain is still registered at Porkbun, and the site is still hosted on GitHub Pages. The Cloudflare proxy is on for the main domain, with SSL/TLS mode Full. Added Cloudflare to the privacy page.
+- **Unfinished / next:** `www` is still DNS only; switch it to Proxied to match (optional). Check in early March 2027 that GitHub's HTTPS certificate has renewed.
+- **Watch out for:** Edit DNS in Cloudflare; changes in Porkbun's DNS records no longer have any effect. Keep the MX and SPF records, which run Porkbun email forwarding. While the proxy is on, GitHub may fail to renew its HTTPS certificate (current one expires 2027-03-22). If so, switch the proxy off briefly so it can renew. Email Address Obfuscation was left on; email links were tested and work.
+
 ### 2026-12-22, Callum's MacBook Pro (2): Research menu
 - **Changed:** The Publications menu is now Research, containing Publications, Commentary and Presentations. Page headings and the overview page match.
 - **Unfinished / next:** Nothing outstanding.
