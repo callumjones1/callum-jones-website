@@ -43,11 +43,11 @@ function YearBars({ compact = false }) {
 export function CitationCounter() {
   return (
     <div className="relative w-full max-w-sm lg:w-80 shrink-0 bg-white border border-rule p-4 hover:border-ink transition-colors">
-      <p className="flex items-baseline justify-between gap-4 mb-1">
-        <button type="button" onClick={openCitations} className="type-small font-semibold cursor-pointer after:absolute after:inset-0">
+      <p className="flex flex-wrap items-baseline justify-between gap-x-4 mb-1">
+        <button type="button" onClick={openCitations} className="type-small font-semibold whitespace-nowrap cursor-pointer after:absolute after:inset-0">
           Cited by {format(totals.citations.all)}
         </button>
-        <span className="text-xs text-muted">h-index {totals.hIndex.all}</span>
+        <span className="text-xs text-muted whitespace-nowrap">h-index {totals.hIndex.all} · i10-index {totals.i10Index.all}</span>
       </p>
       <YearBars compact />
     </div>
