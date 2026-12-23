@@ -8,7 +8,7 @@ import themes from '@/data/themes.json'
 
 // Publications by section, with theme buttons that filter them and a choice of sort order. Themes are listed in
 // data/themes.json and set on each entry's `themes` in data/publications.json.
-// The theme and sort order are kept in the address (?theme=manosphere&sort=citations) so a view can be shared.
+// The theme and sort order are kept in the address (?theme=manosphere&sort=year) so a view can be shared.
 function updateAddress(changes) {
   const params = new URLSearchParams(window.location.search)
   for (const [key, value] of Object.entries(changes)) {
@@ -19,10 +19,10 @@ function updateAddress(changes) {
 }
 
 // Sorting is within each section. Entries are stored newest first, so sorting by year keeps their order.
-// `arrows` are the normal and reversed directions.
+// The first option is the default. `arrows` are the normal and reversed directions.
 const SORTS = [
-  { id: 'year', label: 'Year', arrows: ['↓', '↑'], names: ['newest first', 'oldest first'], compare: () => 0 },
   { id: 'citations', label: 'Citations', arrows: ['↓', '↑'], names: ['most first', 'fewest first'], compare: (a, b) => (b.citations?.count || 0) - (a.citations?.count || 0) },
+  { id: 'year', label: 'Year', arrows: ['↓', '↑'], names: ['newest first', 'oldest first'], compare: () => 0 },
   { id: 'title', label: 'Title', arrows: ['↑', '↓'], names: ['A to Z', 'Z to A'], compare: (a, b) => a.title.localeCompare(b.title, 'en', { ignorePunctuation: true }) },
 ]
 
