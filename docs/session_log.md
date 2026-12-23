@@ -30,7 +30,7 @@ A record of changes across computers and sessions. Newest entry first.
 
 ### 2026-12-24, Callum's MacBook Pro: sitemap
 - **Changed:** Added `/sitemap.xml` (built from the pages in `app/`), `/robots.txt` pointing to it, and canonical addresses on every page.
-- **Unfinished / next:** Callum to submit the sitemap in Google Search Console.
+- **Unfinished / next:** Nothing outstanding. Sitemap submitted in Google Search Console and read successfully.
 - **Watch out for:** The site address is `url` in `data/site.json`.
 
 ### 2026-12-23, Callum's MacBook Pro (6): bio links to research themes
