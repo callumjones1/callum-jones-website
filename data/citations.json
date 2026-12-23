@@ -1,5 +1,50 @@
 {
   "updated": "2026-12-23",
+  "totals": {
+    "citations": {
+      "all": 836,
+      "recent": 807
+    },
+    "hIndex": {
+      "all": 12,
+      "recent": 12
+    },
+    "i10Index": {
+      "all": 14,
+      "recent": 14
+    }
+  },
+  "sinceYear": 2021,
+  "years": [
+    {
+      "year": 2020,
+      "count": 19
+    },
+    {
+      "year": 2021,
+      "count": 33
+    },
+    {
+      "year": 2022,
+      "count": 63
+    },
+    {
+      "year": 2023,
+      "count": 100
+    },
+    {
+      "year": 2024,
+      "count": 123
+    },
+    {
+      "year": 2025,
+      "count": 182
+    },
+    {
+      "year": 2026,
+      "count": 291
+    }
+  ],
   "counts": {
     "https://doi.org/10.1177/1461444819887141": 335,
     "https://doi.org/10.1080/1369118X.2020.1751867": 136,

@@ -2,6 +2,7 @@
 
 import { Suspense } from 'react'
 import { useSearchParams } from 'next/navigation'
+import CitationPanel, { openCitations, scholarUrl, updated } from '@/components/CitationPanel'
 import EntryList from '@/components/EntryList'
 import themes from '@/data/themes.json'
 
@@ -44,7 +45,7 @@ function View({ sections, theme }) {
           .map((s) => (
             <section key={s.heading}>
               <h2 className="type-h2 mb-6">{s.heading}</h2>
-              <EntryList entries={s.items} showCovers />
+              <EntryList entries={s.items} showCovers onCitations={openCitations} />
             </section>
           ))}
       </div>
@@ -59,8 +60,15 @@ function Filtered({ sections }) {
 // The fallback is the full list, so the exported page contains every publication.
 export default function PublicationList({ sections }) {
   return (
-    <Suspense fallback={<View sections={sections} theme="" />}>
-      <Filtered sections={sections} />
-    </Suspense>
+    <>
+      <Suspense fallback={<View sections={sections} theme="" />}>
+        <Filtered sections={sections} />
+      </Suspense>
+      <p className="type-small text-muted mt-10">
+        Citation counts from{' '}
+        <a href={scholarUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-ink">Google Scholar</a>, updated {updated}.
+      </p>
+      <CitationPanel papers={sections.flatMap((s) => s.items)} />
+    </>
   )
 }

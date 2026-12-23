@@ -30,7 +30,7 @@ A record of changes across computers and sessions. Newest entry first.
 
 ### 2026-12-23, Callum's MacBook Pro (3): theme filters, media enquiries, past project
 - **Changed:** Publications page has theme buttons that filter the list; the choice is kept in the address (`?theme=manosphere`). Added the Pathways to Radicalisation report and the AIC ransomware study to Past Projects. Media page opens with a media enquiries box (topics in `data/site.json`, `mediaTopics`).
-- **Also:** Publications show "Cited by" counts from Google Scholar, refreshed weekly by `update-citations.yml`, which commits `data/citations.json` to `main`.
+- **Also:** Publications show "Cited by" counts from Google Scholar, refreshed weekly by `update-citations.yml`, which commits `data/citations.json` to `main`. Clicking a count, or the yearly counter in the page header, opens a pop-up with totals, citations per year and most cited papers (`components/CitationPanel.js`). Scholar blocks embedding, so its own page cannot be shown.
 - **Unfinished / next:** Callum to check the draft theme tags. See `docs/todo.md`.
 - **Watch out for:** Pull before editing, as the weekly job commits too. If Scholar blocks the job, the old counts stay; it fails once they are 60 days old. Papers added by the automatic update need a theme added by hand.
 

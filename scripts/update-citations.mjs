@@ -1,4 +1,4 @@
-// Copies citation counts from Callum's public Google Scholar profile to data/citations.json.
+// Copies citation counts, totals and citations per year from Callum's public Google Scholar profile to data/citations.json.
 //
 //   node scripts/update-citations.mjs
 //
@@ -25,24 +25,46 @@ function similarity(a, b) {
 
 const previous = JSON.parse(await readFile(FILE, 'utf8').catch(() => '{"updated":"","counts":{}}'))
 
-async function fetchRows() {
+// The six figures in the profile's table: citations, h-index and i10-index, each for all time and recent years.
+function readTotals(page) {
+  const n = [...page.matchAll(/gsc_rsb_std">(\d+)</g)].map((m) => Number(m[1]))
+  const sinceYear = Number(page.match(/>Since (\d{4})</)?.[1])
+  if (n.length !== 6 || !sinceYear) throw new Error('could not read the totals')
+  const pair = (i) => ({ all: n[i], recent: n[i + 1] })
+  return { sinceYear, totals: { citations: pair(0), hIndex: pair(2), i10Index: pair(4) } }
+}
+
+// Bars are matched to years by z-index (the first year has the highest), as years with no citations have no bar.
+function readYears(page) {
+  const years = [...page.matchAll(/class="gsc_g_t"[^>]*>(\d{4})</g)].map((m) => ({ year: Number(m[1]), count: 0 }))
+  for (const [, z, count] of page.matchAll(/class="gsc_g_a"[^>]*z-index:(\d+)[^>]*><span class="gsc_g_al">(\d+)</g)) {
+    const year = years[years.length - Number(z)]
+    if (!year) throw new Error('could not read the citations per year')
+    year.count = Number(count)
+  }
+  if (!years.some((y) => y.count)) throw new Error('could not read the citations per year')
+  return years
+}
+
+async function fetchProfile() {
   const res = await fetch(PROFILE, { headers: { 'User-Agent': 'citation-count-updater/1.0' }, signal: AbortSignal.timeout(30000) })
   if (!res.ok) throw new Error(`Scholar answered ${res.status}`)
   const page = await res.text()
   const rows = [...page.matchAll(/class="gsc_a_at">(.*?)<\/a>.*?class="gsc_a_ac[^"]*">(\d*)<\/a>/gs)].map((m) => ({ title: clean(m[1]), count: Number(m[2]) }))
   if (!rows.some((r) => r.count)) throw new Error('no citation counts on the page')
-  return rows
+  return { rows, ...readTotals(page), years: readYears(page) }
 }
 
-let rows
+let profile
 try {
-  rows = await fetchRows()
+  profile = await fetchProfile()
 } catch (e) {
   const age = (Date.now() - Date.parse(previous.updated)) / 864e5
   console.log(`::warning::Citation counts not updated: ${e.message}. Keeping those from ${previous.updated || 'never'}.`)
   process.exit(age < STALE_DAYS ? 0 : 1)
 }
 
+const { rows, totals, sinceYear, years } = profile
 const { papers } = JSON.parse(await readFile('data/publications.json', 'utf8'))
 const entries = papers.flatMap((s) => s.items)
 const counts = {}
@@ -55,5 +77,5 @@ for (const row of rows.filter((r) => r.count)) {
   console.log(`${key ? 'OK  ' : 'SKIP'} ${row.count} | ${row.title}${key ? ` -> ${best.e.title}` : ''}`)
   if (key) counts[key] = Math.max(counts[key] || 0, row.count)
 }
-await writeFile(FILE, JSON.stringify({ updated: new Date().toISOString().slice(0, 10), counts }, null, 2) + '\n')
+await writeFile(FILE, JSON.stringify({ updated: new Date().toISOString().slice(0, 10), totals, sinceYear, years, counts }, null, 2) + '\n')
 console.log(`${Object.keys(counts).length} publications with citations`)
