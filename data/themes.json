@@ -45,6 +45,7 @@
   },
   {
     "id": "public-services",
-    "label": "Public services and careers"
+    "label": "Public services and careers",
+    "interest": false
   }
 ]
