@@ -1,0 +1,30 @@
+{
+  "title": "Analysing the evolution and activities of ransomware criminal groups",
+  "subtitle": "A Criminology Research Grant project by Chad Whelan, David Bright, James Martin, Callum D. Jones and Benoît Dupont",
+  "overview": [
+    "The project examined the criminal groups behind ransomware: how they form and evolve, how long they last, how they carry out attacks, and where they could be disrupted.",
+    "The team collected data on 865 ransomware attacks on organisations in Australia, Canada, New Zealand and the United Kingdom between 2020 and 2022, then used crime script analysis to break down how the attacks were carried out.",
+    "Two groups dominated: Conti, with 141 attacks, and LockBit, with 129 across its three versions. Most groups were short-lived, with a median of just over one active year. The industrial sector was regularly the most targeted."
+  ],
+  "details": [
+    {
+      "label": "Project team",
+      "value": "Chad Whelan, David Bright, James Martin, Callum D. Jones and Benoît Dupont"
+    },
+    {
+      "label": "Funding",
+      "value": "Criminology Research Grant CRG 01/21–22, Australian Institute of Criminology"
+    },
+    {
+      "label": "Published",
+      "value": "September 2025"
+    }
+  ],
+  "contact": false,
+  "updates": [],
+  "outputs": [],
+  "publications": [
+    "https://doi.org/10.52922/crg77963",
+    "https://doi.org/10.52922/ti77970"
+  ]
+}

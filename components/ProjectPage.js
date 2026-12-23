@@ -5,17 +5,17 @@ import site from '@/data/site.json'
 import publications from '@/data/publications.json'
 
 // Layout for a single project's page. Content comes from the project's file in data/
-// (nipg.json, phd.json, omcg.json, nidg.json). Empty sections are hidden.
-// `publications` lists the URLs of entries in data/publications.json to show as outputs;
+// (nipg.json, phd.json, omcg.json, nidg.json, ransomware.json, pathways.json). Empty sections are hidden.
+// `publications` lists entries in data/publications.json to show as outputs, by URL or by title if they have none;
 // `contact: false` hides Callum's email on grants held by other people.
 const papers = publications.papers.flatMap((s) => s.items)
 
 export default function ProjectPage({ project, eyebrow }) {
   const outputs = [
     ...project.outputs,
-    ...(project.publications ?? []).map((url) => {
-      const entry = papers.find((p) => p.url === url)
-      if (!entry) throw new Error(`${project.title}: no entry in data/publications.json for ${url}`)
+    ...(project.publications ?? []).map((ref) => {
+      const entry = papers.find((p) => p.url === ref || p.title === ref)
+      if (!entry) throw new Error(`${project.title}: no entry in data/publications.json for ${ref}`)
       return entry
     }),
   ]

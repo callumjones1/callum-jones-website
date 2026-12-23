@@ -41,13 +41,13 @@ export function CoverPanel({ cover }) {
   }
   if (cover.icon) {
     return (
-      <div className="absolute inset-0 flex items-center justify-center bg-ink-soft text-white">
+      <div className="absolute inset-0 flex items-center justify-center bg-backing text-ink-soft">
         <TypeIcon type={cover.icon} className="h-16 w-16" />
       </div>
     )
   }
   return (
-    <div className="absolute inset-0 flex items-center justify-center bg-ink-soft py-3">
+    <div className="absolute inset-0 flex items-center justify-center bg-backing py-3">
       {cover.image ? (
         <Image src={cover.image} alt="" width={300} height={400} className="h-full w-auto shadow-xl" />
       ) : (

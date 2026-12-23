@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-23, Callum's MacBook Pro (5): past project pages
+- **Changed:** Added pages for the ransomware (`/projects/ransomware`) and Pathways to Radicalisation (`/projects/pathways`) projects. Ransomware details and grant number come from the published report; Pathways uses only the citation Callum gave. Homepage publication cards have a neutral grey backing (`--backing` in `app/globals.css`) instead of dark blue.
+- **Unfinished / next:** More detail for Pathways. See `docs/todo.md`.
+- **Watch out for:** Neither is Callum's own grant. Keep the full team on both.
+
 ### 2026-12-23, Callum's MacBook Pro (4): site search
 - **Changed:** Search icon in the header opens a search box covering pages, projects, publications, commentary, presentations, media, resume and editorial roles. It runs in the browser from `/search.json`, built from the data files by `lib/search-index.js`.
 - **Unfinished / next:** Nothing outstanding.
