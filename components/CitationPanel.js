@@ -17,9 +17,8 @@ const format = (n) => n.toLocaleString('en-AU')
 const PANEL_ID = 'citation-panel'
 export const openCitations = () => document.getElementById(PANEL_ID).showModal()
 
-// Citations per year. `compact` is the small version for the dark page header.
+// Citations per year. `compact` is the small version for the counter.
 function YearBars({ compact = false }) {
-  const rule = compact ? 'border-white/30' : 'border-rule'
   const text = compact ? 'text-xs' : 'type-small'
   return (
     <ol className="flex">
@@ -28,27 +27,27 @@ function YearBars({ compact = false }) {
           <div className={`${compact ? 'h-20' : 'h-44'} w-full flex flex-col items-center justify-end`}>
             <span className={`order-1 ${text} font-semibold`}>{format(y.count)}</span>
             <span
-              className={`order-2 w-3/5 max-w-10 rounded-t ${compact ? 'bg-white' : 'bg-ink'}`}
+              className={`order-2 w-3/5 max-w-10 rounded-t bg-ink`}
               style={{ height: `${(y.count / max) * (compact ? 75 : 80)}%` }}
               aria-hidden
             />
           </div>
-          <span className={`${text} ${compact ? 'text-white/70 pt-1' : 'text-muted py-1.5'} border-t ${rule} w-full text-center`}>{y.year}</span>
+          <span className={`${text} text-muted ${compact ? 'pt-1' : 'py-1.5'} border-t border-rule w-full text-center`}>{y.year}</span>
         </li>
       ))}
     </ol>
   )
 }
 
-// Counter for the top corner of the Publications page. Opens the pop-up.
+// Counter shown beside the theme filters. Opens the pop-up.
 export function CitationCounter() {
   return (
-    <div className="relative w-full max-w-sm md:w-80 border border-white/30 p-4 hover:border-white transition-colors">
+    <div className="relative w-full max-w-sm lg:w-80 shrink-0 bg-white border border-rule p-4 hover:border-ink transition-colors">
       <p className="flex items-baseline justify-between gap-4 mb-1">
         <button type="button" onClick={openCitations} className="type-small font-semibold cursor-pointer after:absolute after:inset-0">
           Cited by {format(totals.citations.all)}
         </button>
-        <span className="text-xs text-white/70">h-index {totals.hIndex.all}</span>
+        <span className="text-xs text-muted">h-index {totals.hIndex.all}</span>
       </p>
       <YearBars compact />
     </div>

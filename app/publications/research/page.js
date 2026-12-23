@@ -1,5 +1,4 @@
 import PageHeader from '@/components/PageHeader'
-import { CitationCounter } from '@/components/CitationPanel'
 import PublicationList from '@/components/PublicationList'
 import data from '@/data/publications.json'
 import citations from '@/data/citations.json'
@@ -15,7 +14,7 @@ const sections = data.papers.map((s) => ({
 export default function ResearchPublicationsPage() {
   return (
     <>
-      <PageHeader eyebrow="Research" title="Publications" aside={<CitationCounter />} />
+      <PageHeader eyebrow="Research" title="Publications" />
       <div className="max-w-site mx-auto px-6 py-16">
         <PublicationList sections={sections} />
       </div>

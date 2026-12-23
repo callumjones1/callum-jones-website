@@ -3,7 +3,7 @@
 //   node scripts/update-citations.mjs
 //
 // Scholar has no API. Its robots.txt allows profile pages (/citations?user=), so this makes one
-// request a week. If Scholar refuses, the last good counts are kept, and the script only fails
+// request a day. If Scholar refuses, the last good counts are kept, and the script only fails
 // once they are more than STALE_DAYS old.
 import { readFile, writeFile } from 'node:fs/promises'
 
@@ -77,5 +77,12 @@ for (const row of rows.filter((r) => r.count)) {
   console.log(`${key ? 'OK  ' : 'SKIP'} ${row.count} | ${row.title}${key ? ` -> ${best.e.title}` : ''}`)
   if (key) counts[key] = Math.max(counts[key] || 0, row.count)
 }
-await writeFile(FILE, JSON.stringify({ updated: new Date().toISOString().slice(0, 10), totals, sinceYear, years, counts }, null, 2) + '\n')
+// Unchanged figures are only re-dated weekly, to avoid a commit every day.
+const figures = { totals, sinceYear, years, counts }
+const { updated, ...before } = previous
+if (JSON.stringify(figures) === JSON.stringify(before) && Date.now() - Date.parse(updated) < 7 * 864e5) {
+  console.log(`No change since ${updated}`)
+  process.exit(0)
+}
+await writeFile(FILE, JSON.stringify({ updated: new Date().toISOString().slice(0, 10), ...figures }, null, 2) + '\n')
 console.log(`${Object.keys(counts).length} publications with citations`)

@@ -1,9 +1,9 @@
 name: Update citation counts
 
-# Weekly: early Tuesday in Melbourne.
+# Daily: early morning in Melbourne.
 on:
   schedule:
-    - cron: '43 19 * * 1'
+    - cron: '43 19 * * *'
   workflow_dispatch:
   push:
     branches: [main]

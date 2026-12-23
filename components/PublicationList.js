@@ -2,7 +2,7 @@
 
 import { Suspense } from 'react'
 import { useSearchParams } from 'next/navigation'
-import CitationPanel, { openCitations, scholarUrl, updated } from '@/components/CitationPanel'
+import CitationPanel, { CitationCounter, openCitations, scholarUrl, updated } from '@/components/CitationPanel'
 import EntryList from '@/components/EntryList'
 import themes from '@/data/themes.json'
 
@@ -23,20 +23,23 @@ function View({ sections, theme }) {
 
   return (
     <>
-      <div role="group" aria-label="Filter by theme" className="flex flex-wrap gap-2 mb-12">
-        {buttons.map((t) => (
-          <button
-            key={t.id}
-            type="button"
-            aria-pressed={t.id === active}
-            onClick={() => selectTheme(t.id)}
-            className={`type-small border px-3.5 py-1.5 cursor-pointer transition-colors ${
-              t.id === active ? 'bg-ink text-white border-ink' : 'bg-white border-rule hover:border-ink'
-            }`}
-          >
-            {t.label} <span className={t.id === active ? 'text-white/70' : 'text-muted'}>{t.count}</span>
-          </button>
-        ))}
+      <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-8 mb-12">
+        <div role="group" aria-label="Filter by theme" className="flex flex-wrap gap-2">
+          {buttons.map((t) => (
+            <button
+              key={t.id}
+              type="button"
+              aria-pressed={t.id === active}
+              onClick={() => selectTheme(t.id)}
+              className={`type-small border px-3.5 py-1.5 cursor-pointer transition-colors ${
+                t.id === active ? 'bg-ink text-white border-ink' : 'bg-white border-rule hover:border-ink'
+              }`}
+            >
+              {t.label} <span className={t.id === active ? 'text-white/70' : 'text-muted'}>{t.count}</span>
+            </button>
+          ))}
+        </div>
+        <CitationCounter />
       </div>
       <div className="space-y-14">
         {sections
