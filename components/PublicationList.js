@@ -6,44 +6,82 @@ import CitationPanel, { CitationCounter, scholarUrl, updated } from '@/component
 import EntryList from '@/components/EntryList'
 import themes from '@/data/themes.json'
 
-// Publications by section, with theme buttons that filter them. Themes are listed in
+// Publications by section, with theme buttons that filter them and a choice of sort order. Themes are listed in
 // data/themes.json and set on each entry's `themes` in data/publications.json.
-// The chosen theme is kept in the address (?theme=manosphere) so a filtered list can be shared.
-function selectTheme(id) {
-  window.history.replaceState(null, '', id ? `?theme=${id}` : window.location.pathname)
+// The theme and sort order are kept in the address (?theme=manosphere&sort=citations) so a view can be shared.
+function updateAddress(changes) {
+  const params = new URLSearchParams(window.location.search)
+  for (const [key, value] of Object.entries(changes)) {
+    if (value) params.set(key, value)
+    else params.delete(key)
+  }
+  window.history.replaceState(null, '', params.size ? `?${params}` : window.location.pathname)
 }
 
-function View({ sections, theme }) {
+// Sorting is within each section. Entries are stored newest first, so sorting by year keeps their order.
+// `arrows` are the normal and reversed directions.
+const SORTS = [
+  { id: 'year', label: 'Year', arrows: ['↓', '↑'], names: ['newest first', 'oldest first'], compare: () => 0 },
+  { id: 'citations', label: 'Citations', arrows: ['↓', '↑'], names: ['most first', 'fewest first'], compare: (a, b) => (b.citations?.count || 0) - (a.citations?.count || 0) },
+  { id: 'title', label: 'Title', arrows: ['↑', '↓'], names: ['A to Z', 'Z to A'], compare: (a, b) => a.title.localeCompare(b.title, 'en', { ignorePunctuation: true }) },
+]
+
+function View({ sections, theme, sort, reverse }) {
   const all = sections.flatMap((s) => s.items)
   const inTheme = (e, id) => !id || e.themes?.includes(id)
   const buttons = [{ id: '', label: 'All' }, ...themes]
     .map((t) => ({ ...t, count: all.filter((e) => inTheme(e, t.id)).length }))
     .filter((t) => t.count)
   const active = buttons.some((t) => t.id === theme) ? theme : ''
+  const order = SORTS.find((o) => o.id === sort) || SORTS[0]
+  const arrange = (items) => {
+    const sorted = items.filter((e) => inTheme(e, active)).sort(order.compare)
+    return reverse ? sorted.reverse() : sorted
+  }
 
   return (
     <>
       <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-8 mb-12">
-        <div role="group" aria-label="Filter by theme" className="flex flex-wrap gap-2">
-          {buttons.map((t) => (
-            <button
-              key={t.id}
-              type="button"
-              aria-pressed={t.id === active}
-              onClick={() => selectTheme(t.id)}
-              className={`type-small border px-3.5 py-1.5 cursor-pointer transition-colors ${
-                t.id === active ? 'bg-ink text-white border-ink' : 'bg-white border-rule hover:border-ink'
-              }`}
-            >
-              {t.label} <span className={t.id === active ? 'text-white/70' : 'text-muted'}>{t.count}</span>
-            </button>
-          ))}
+        <div>
+          <div role="group" aria-label="Filter by theme" className="flex flex-wrap gap-2">
+            {buttons.map((t) => (
+              <button
+                key={t.id}
+                type="button"
+                aria-pressed={t.id === active}
+                onClick={() => updateAddress({ theme: t.id })}
+                className={`type-small border px-3.5 py-1.5 cursor-pointer transition-colors ${
+                  t.id === active ? 'bg-ink text-white border-ink' : 'bg-white border-rule hover:border-ink'
+                }`}
+              >
+                {t.label} <span className={t.id === active ? 'text-white/70' : 'text-muted'}>{t.count}</span>
+              </button>
+            ))}
+          </div>
+          <div role="group" aria-label="Sort publications" className="flex flex-wrap items-center gap-x-5 gap-y-2 mt-5 type-small">
+            <span className="text-muted">Sort by</span>
+            {SORTS.map((o) => {
+              const on = o === order
+              return (
+                <button
+                  key={o.id}
+                  type="button"
+                  aria-pressed={on}
+                  aria-label={on ? `${o.label}, ${o.names[reverse ? 1 : 0]}. Click to reverse` : o.label}
+                  onClick={() => updateAddress({ sort: o === SORTS[0] ? '' : o.id, order: on && !reverse ? 'reverse' : '' })}
+                  className={`cursor-pointer underline-offset-4 ${on ? 'font-semibold underline' : 'hover:underline'}`}
+                >
+                  {o.label}{on && ` ${o.arrows[reverse ? 1 : 0]}`}
+                </button>
+              )
+            })}
+          </div>
         </div>
         <CitationCounter />
       </div>
       <div className="space-y-14">
         {sections
-          .map((s) => ({ ...s, items: s.items.filter((e) => inTheme(e, active)) }))
+          .map((s) => ({ ...s, items: arrange(s.items) }))
           .filter((s) => s.items.length)
           .map((s) => (
             <section key={s.heading}>
@@ -57,14 +95,15 @@ function View({ sections, theme }) {
 }
 
 function Filtered({ sections }) {
-  return <View sections={sections} theme={useSearchParams().get('theme') || ''} />
+  const params = useSearchParams()
+  return <View sections={sections} theme={params.get('theme')} sort={params.get('sort')} reverse={params.get('order') === 'reverse'} />
 }
 
 // The fallback is the full list, so the exported page contains every publication.
 export default function PublicationList({ sections }) {
   return (
     <>
-      <Suspense fallback={<View sections={sections} theme="" />}>
+      <Suspense fallback={<View sections={sections} />}>
         <Filtered sections={sections} />
       </Suspense>
       <p className="type-small text-muted mt-10">
