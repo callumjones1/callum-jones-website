@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-23, Callum's MacBook Pro (4): site search
+- **Changed:** Search icon in the header opens a search box covering pages, projects, publications, commentary, presentations, media, resume and editorial roles. It runs in the browser from `/search.json`, built from the data files by `lib/search-index.js`.
+- **Unfinished / next:** Nothing outstanding.
+- **Watch out for:** A new project page needs adding to `projectPages` in `lib/search-index.js` for its text to be searchable.
+
 ### 2026-12-23, Callum's MacBook Pro (3): theme filters, media enquiries, past project
 - **Changed:** Publications page has theme buttons that filter the list; the choice is kept in the address (`?theme=manosphere`). They can also be sorted by citations (the default), year or title. Added the Pathways to Radicalisation report and the AIC ransomware study to Past Projects. Media page opens with a media enquiries box (topics in `data/site.json`, `mediaTopics`).
 - **Also:** Publications show "Cited by" counts from Google Scholar, checked daily by `update-citations.yml`, which commits `data/citations.json` to `main`. Clicking a count opens that paper's citing works on Scholar; clicking the yearly counter beside the filters (total, h-index, i10-index, citations per year) opens a pop-up with totals, citations per year and most cited papers (`components/CitationPanel.js`). Scholar blocks embedding, so its own page cannot be shown.

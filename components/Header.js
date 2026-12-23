@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react'
 import { usePathname } from 'next/navigation'
 import { navItems } from '@/lib/nav'
 import site from '@/data/site.json'
+import Search from '@/components/Search'
 import SocialLinks from '@/components/SocialLinks'
 
 // One size for everything written in the header.
@@ -95,9 +96,10 @@ export default function Header() {
             })}
           </nav>
 
-          <div className="hidden lg:flex items-center gap-6 flex-shrink-0">
-            <span className="h-5 w-px bg-ink/30" aria-hidden />
-            <SocialLinks />
+          <div className="flex items-center gap-6 flex-shrink-0 ml-auto lg:ml-0">
+            <Search />
+            <span className="hidden lg:block h-5 w-px bg-ink/30" aria-hidden />
+            <div className="hidden lg:block"><SocialLinks /></div>
           </div>
 
           <button
