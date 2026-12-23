@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-24, Callum's MacBook Pro: sitemap
+- **Changed:** Added `/sitemap.xml` (built from the pages in `app/`), `/robots.txt` pointing to it, and canonical addresses on every page.
+- **Unfinished / next:** Callum to submit the sitemap in Google Search Console.
+- **Watch out for:** The site address is `url` in `data/site.json`.
+
 ### 2026-12-23, Callum's MacBook Pro (6): bio links to research themes
 - **Changed:** Bio and short bio rewritten around the research themes, with links to the filtered publications list. Research interests on the About page come from `data/themes.json`; `"interest": false` leaves a theme out. "PhD" added after the name on the homepage (`postnominal` in `data/site.json`), and the name made smaller so it fits on one line.
 - **Also:** Resume roles now link to the ransomware (Deakin) and Pathways (Flinders) projects. AVERT is listed without the Alfred Deakin Institute or Deakin, as it is moving to Griffith.

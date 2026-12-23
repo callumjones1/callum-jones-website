@@ -4,6 +4,9 @@ import Footer from '@/components/Footer'
 import site from '@/data/site.json'
 
 export const metadata = {
+  metadataBase: new URL(site.url),
+  // Each page names its own address as the main one, without any ?theme= or ?sort=.
+  alternates: { canonical: './' },
   title: {
     default: site.name,
     template: `%s | ${site.name}`,

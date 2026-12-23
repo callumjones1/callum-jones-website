@@ -28,6 +28,7 @@ How: covers go in `public/images/covers/` and `data/covers.json`; entries are in
 
 ## Set-up checks
 
+- [ ] Google Search Console: add callumdjones.com and submit `https://callumdjones.com/sitemap.xml`
 - [ ] PostHog: confirm visits show an IP address and city. If not, turn on IP data capture in Settings > Project > General
 - [ ] Opt out of analytics at callumdjones.com/privacy in each browser Callum uses
 - [ ] Cloudflare: switch `www` to Proxied, to match the other records (optional)
