@@ -32,7 +32,7 @@ A record of changes across computers and sessions. Newest entry first.
 - **Changed:** Bio and short bio rewritten around the research themes, with links to the filtered publications list. Research interests on the About page come from `data/themes.json`; `"interest": false` leaves a theme out. "PhD" added after the name on the homepage (`postnominal` in `data/site.json`), and the name made smaller so it fits on one line.
 - **Also:** Resume roles now link to the ransomware (Deakin) and Pathways (Flinders) projects. AVERT is listed without the Alfred Deakin Institute or Deakin, as it is moving to Griffith.
 - **Unfinished / next:** Callum to check the new bio wording.
-- **Watch out for:** Naming: "Callum D. Jones" at first mention and in name lists, then "Dr Jones", never "Callum" alone. Bio links use theme ids from `data/themes.json`. If an id changes, update `data/site.json` too.
+- **Watch out for:** Naming: "Callum D. Jones" at first mention and in name lists, then "Dr Jones", never "Callum" alone. Third person throughout, except the privacy page. Bio links use theme ids from `data/themes.json`. If an id changes, update `data/site.json` too.
 
 ### 2026-12-23, Callum's MacBook Pro (5): past project pages
 - **Changed:** Added pages for the ransomware (`/projects/ransomware`) and Pathways to Radicalisation (`/projects/pathways`) projects. Ransomware details and grant number come from the published report; Pathways uses only the citation Callum gave. Homepage publication cards have a neutral grey backing (`--backing` in `app/globals.css`) instead of dark blue.
