@@ -30,8 +30,9 @@ A record of changes across computers and sessions. Newest entry first.
 
 ### 2026-12-23, Callum's MacBook Pro (3): theme filters, media enquiries, past project
 - **Changed:** Publications page has theme buttons that filter the list; the choice is kept in the address (`?theme=manosphere`). Added the Pathways to Radicalisation report and the AIC ransomware study to Past Projects. Media page opens with a media enquiries box (topics in `data/site.json`, `mediaTopics`).
+- **Also:** Publications show "Cited by" counts from Google Scholar, refreshed weekly by `update-citations.yml`, which commits `data/citations.json` to `main`.
 - **Unfinished / next:** Callum to check the draft theme tags. See `docs/todo.md`.
-- **Watch out for:** Papers added by the automatic update need a theme added by hand.
+- **Watch out for:** Pull before editing, as the weekly job commits too. If Scholar blocks the job, the old counts stay; it fails once they are 60 days old. Papers added by the automatic update need a theme added by hand.
 
 ### 2026-12-23, Callum's MacBook Pro (2): to-do list
 - **Changed:** Added `docs/todo.md`, a running to-do list, and a rule in `AGENTS.md` to keep it current. The Associate Research Fellow role on the resume now links to the NIDG and OMCG projects. Descriptions in lists can now contain links. Homepage project cards show the funder's logo, like the publication cards. Added the Academy of the Social Sciences logo. NIPG page: added ethics approval, December 2026 (submitted 15 December, approval confirmed by Callum). Research themes added to the to-do list.

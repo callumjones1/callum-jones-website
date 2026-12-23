@@ -1,0 +1,48 @@
+name: Update citation counts
+
+# Weekly: early Tuesday in Melbourne.
+on:
+  schedule:
+    - cron: '43 19 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/update-citations.mjs
+      - .github/workflows/update-citations.yml
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: update-citations
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Read counts from Google Scholar
+        run: node scripts/update-citations.mjs | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
+
+      # Pushes made with the workflow token do not start other workflows, so deploy explicitly.
+      - name: Commit and deploy
+        run: |
+          git diff --quiet data/citations.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/citations.json
+          git commit -m "Update citation counts"
+          git pull --rebase origin main
+          git push
+          gh workflow run deploy.yml --ref main
