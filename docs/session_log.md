@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-23, Callum's MacBook Pro (6): bio links to research themes
+- **Changed:** Bio and short bio rewritten around the research themes, with links to the filtered publications list. "PhD" added after the name on the homepage (`postnominal` in `data/site.json`).
+- **Unfinished / next:** Callum to check the new bio wording.
+- **Watch out for:** Bio links use theme ids from `data/themes.json`. If an id changes, update `data/site.json` too.
+
 ### 2026-12-23, Callum's MacBook Pro (5): past project pages
 - **Changed:** Added pages for the ransomware (`/projects/ransomware`) and Pathways to Radicalisation (`/projects/pathways`) projects. Ransomware details and grant number come from the published report; Pathways uses only the citation Callum gave. Homepage publication cards have a neutral grey backing (`--backing` in `app/globals.css`) instead of dark blue.
 - **Unfinished / next:** More detail for Pathways. See `docs/todo.md`.

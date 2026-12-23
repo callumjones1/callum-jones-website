@@ -28,7 +28,7 @@ export default function HomePage() {
 
           <div className="relative z-10 text-center md:text-left py-8 md:pt-0 md:pb-[7rem] lg:pb-[9rem] md:pl-10 lg:pl-16">
             <h1 className="type-hero text-white">
-              {site.name}
+              {site.name}, {site.postnominal}
             </h1>
             <p className="type-label text-white/75 mt-4 md:mt-5 lg:mt-6">{site.role}</p>
           </div>
@@ -38,11 +38,11 @@ export default function HomePage() {
       {/* Bio: lead paragraph on the left, the rest on the right, full content width */}
       <section className="max-w-site mx-auto w-full px-6 py-14 md:py-20 grid lg:grid-cols-2 gap-x-16 gap-y-6">
         <p className="type-lead lg:text-[1.5rem] lg:leading-normal">
-          <RichText text={site.shortBio[0]} />
+          <RichText text={site.shortBio[0]} sameTab />
         </p>
         <div>
           {site.shortBio.slice(1).map((p, i) => (
-            <p key={i} className="type-body text-muted mb-6"><RichText text={p} /></p>
+            <p key={i} className="type-body text-muted mb-6"><RichText text={p} sameTab /></p>
           ))}
           <Link href="/about" className="type-small font-semibold underline underline-offset-4">
             Read full bio
