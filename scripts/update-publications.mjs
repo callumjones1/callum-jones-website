@@ -214,6 +214,8 @@ for (const [id, c] of candidates) {
   }
 
   if (supersedes) {
+    const themes = [...new Set(duplicates.flatMap((d) => d.entry.themes || []))]
+    if (themes.length) record.entry.themes = themes
     for (const s of pubs.papers) s.items = s.items.filter((e) => !duplicates.some((d) => d.entry === e))
   }
   const items = pubs.papers.find((s) => s.heading === record.section).items

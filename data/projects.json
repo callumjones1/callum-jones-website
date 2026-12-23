@@ -34,6 +34,14 @@
       "url": "/projects/phd",
       "authors": "Callum D. Jones",
       "description": "My doctoral research mapped the Australian far right as an evolving network."
+    },
+    {
+      "type": "Research report",
+      "title": "Pathways to radicalisation: Using social network analysis to detect harmful and protective influences within social networks",
+      "authors": "Johan Koskinen, David Bright, Chad Whelan, David Kernot, Callum D. Jones, Giovanni Sadewo and Shandon Harris-Hogan",
+      "venue": "Department of Justice, Victoria, via the Australian Institute of Criminology",
+      "year": "2021",
+      "description": "Official report for Victoria Police."
     }
   ]
 }

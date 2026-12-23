@@ -18,10 +18,9 @@ How: covers go in `public/images/covers/` and `data/covers.json`; entries are in
 
 ## Features
 
-- [ ] Research themes (work streams): group papers by topic, so each theme collects its own papers. Themes so far: manosphere, far right, outlaw motorcycle gangs, organised crime networks, and others to be decided
-  - Likely approach: add a `themes` tag to each entry in `data/publications.json`, then build a page per theme from the tags. A paper can sit in more than one theme
-  - To decide: the final list of themes, a short description of each, and where they go in the menu
-  - The automatic publication updates will add papers without a theme, so new papers need tagging
+- [ ] Research themes: Callum to check the draft theme tags on each paper (`themes` in `data/publications.json`, names in `data/themes.json`)
+- [ ] Research themes: decide whether each theme also gets its own page with a short description
+- [ ] New papers added by the automatic update have no theme until one is added by hand (a published version keeps its preprint's themes)
 
 ## Set-up checks
 
@@ -38,5 +37,6 @@ How: covers go in `public/images/covers/` and `data/covers.json`; entries are in
 
 ## Done
 
+- [x] Research themes: tag papers and add theme filters to the Publications page (2026-12-23)
 - [x] NIPG page: add the date to the ethics approval entry (2026-12-23)
 - [x] Academy of the Social Sciences in Australia: add a logo to the resume (2026-12-23)

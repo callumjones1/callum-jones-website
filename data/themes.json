@@ -1,0 +1,50 @@
+[
+  {
+    "id": "far-right",
+    "label": "Far right"
+  },
+  {
+    "id": "manosphere",
+    "label": "Manosphere"
+  },
+  {
+    "id": "extremism",
+    "label": "Extremism and radicalisation"
+  },
+  {
+    "id": "gender",
+    "label": "Gender and masculinity"
+  },
+  {
+    "id": "climate",
+    "label": "Climate and environment"
+  },
+  {
+    "id": "disinformation",
+    "label": "Conspiracy and disinformation"
+  },
+  {
+    "id": "organised-crime",
+    "label": "Organised crime"
+  },
+  {
+    "id": "omcgs",
+    "label": "Outlaw motorcycle gangs"
+  },
+  {
+    "id": "drug-trafficking",
+    "label": "Drug trafficking"
+  },
+  {
+    "id": "ransomware",
+    "label": "Ransomware"
+  },
+  {
+    "id": "networks",
+    "label": "Networks"
+  },
+  {
+    "id": "public-services",
+    "label": "Public services and careers"
+  }
+]
