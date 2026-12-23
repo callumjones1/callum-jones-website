@@ -4,6 +4,14 @@
     "label": "Far right"
   },
   {
+    "id": "visual-humour",
+    "label": "Far-right visual humour"
+  },
+  {
+    "id": "climate",
+    "label": "Far right and the environment"
+  },
+  {
     "id": "manosphere",
     "label": "Manosphere"
   },
@@ -14,10 +22,6 @@
   {
     "id": "gender",
     "label": "Gender and masculinity"
-  },
-  {
-    "id": "climate",
-    "label": "Climate and environment"
   },
   {
     "id": "disinformation",
