@@ -2,7 +2,7 @@
 
 import { Suspense } from 'react'
 import { useSearchParams } from 'next/navigation'
-import CitationPanel, { CitationCounter, openCitations, scholarUrl, updated } from '@/components/CitationPanel'
+import CitationPanel, { CitationCounter, scholarUrl, updated } from '@/components/CitationPanel'
 import EntryList from '@/components/EntryList'
 import themes from '@/data/themes.json'
 
@@ -48,7 +48,7 @@ function View({ sections, theme }) {
           .map((s) => (
             <section key={s.heading}>
               <h2 className="type-h2 mb-6">{s.heading}</h2>
-              <EntryList entries={s.items} showCovers onCitations={openCitations} />
+              <EntryList entries={s.items} showCovers />
             </section>
           ))}
       </div>

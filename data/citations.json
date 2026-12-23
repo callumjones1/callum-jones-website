@@ -46,25 +46,85 @@
     }
   ],
   "counts": {
-    "https://doi.org/10.1177/1461444819887141": 335,
-    "https://doi.org/10.1080/1369118X.2020.1751867": 136,
-    "https://doi.org/10.1177/17499755241307414": 76,
-    "https://doi.org/10.1177/14614448221103124": 51,
-    "https://doi.org/10.1177/07255136211008605": 31,
-    "https://doi.org/10.1080/1057610X.2022.2156036": 29,
-    "https://doi.org/10.1177/20563051241274677": 26,
-    "https://doi.org/10.1080/1057610X.2024.2318813": 24,
-    "https://doi.org/10.4324/9781003325437": 24,
-    "https://doi.org/10.5210/fm.v28i3.12854": 24,
-    "https://doi.org/10.1080/1600910X.2025.2550259": 18,
-    "https://doi.org/10.1080/17440572.2025.2534387": 12,
-    "https://doi.org/10.1177/1329878X241291312": 12,
-    "https://doi.org/10.4324/9781003105176-10": 12,
-    "https://doi.org/10.3390/youth3010020": 8,
-    "https://doi.org/10.4324/9781003359524-26": 4,
-    "https://doi.org/10.1016/j.jcrimjus.2024.102346": 3,
-    "https://doi.org/10.1177/00323217251360526": 2,
-    "https://doi.org/10.4324/9781003197607-17": 2,
-    "https://doi.org/10.52922/ti77970": 1
+    "https://doi.org/10.1177/1461444819887141": {
+      "count": 335,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10244078919334708942"
+    },
+    "https://doi.org/10.1080/1369118X.2020.1751867": {
+      "count": 136,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8896626950901064429,11484291323837769575"
+    },
+    "https://doi.org/10.1177/17499755241307414": {
+      "count": 76,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12658017216109140857"
+    },
+    "https://doi.org/10.1177/14614448221103124": {
+      "count": 51,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10723156617419057007"
+    },
+    "https://doi.org/10.1177/07255136211008605": {
+      "count": 31,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8211212194078021357"
+    },
+    "https://doi.org/10.1080/1057610X.2022.2156036": {
+      "count": 29,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7993989746013973109"
+    },
+    "https://doi.org/10.1177/20563051241274677": {
+      "count": 26,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17063239620915914096"
+    },
+    "https://doi.org/10.1080/1057610X.2024.2318813": {
+      "count": 24,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3659317225643053361"
+    },
+    "https://doi.org/10.4324/9781003325437": {
+      "count": 24,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6548963639878662036"
+    },
+    "https://doi.org/10.5210/fm.v28i3.12854": {
+      "count": 24,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11239774648936903195"
+    },
+    "https://doi.org/10.1080/1600910X.2025.2550259": {
+      "count": 18,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3940288226267747303"
+    },
+    "https://doi.org/10.1080/17440572.2025.2534387": {
+      "count": 12,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15621622645729855949"
+    },
+    "https://doi.org/10.1177/1329878X241291312": {
+      "count": 12,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17907006006971416605"
+    },
+    "https://doi.org/10.4324/9781003105176-10": {
+      "count": 12,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2605899643693699774"
+    },
+    "https://doi.org/10.3390/youth3010020": {
+      "count": 8,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12590686659284787879"
+    },
+    "https://doi.org/10.4324/9781003359524-26": {
+      "count": 4,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17871590620980268832"
+    },
+    "https://doi.org/10.1016/j.jcrimjus.2024.102346": {
+      "count": 3,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15863183053706494544"
+    },
+    "https://doi.org/10.1177/00323217251360526": {
+      "count": 2,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8275212345026770887"
+    },
+    "https://doi.org/10.4324/9781003197607-17": {
+      "count": 2,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12605264830107920216"
+    },
+    "https://doi.org/10.52922/ti77970": {
+      "count": 1,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13398885319057450166"
+    }
   }
 }

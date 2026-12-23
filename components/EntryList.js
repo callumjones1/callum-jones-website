@@ -5,10 +5,10 @@ import RichText from '@/components/RichText'
 // Generic list for publications, presentations, services, projects and media.
 // Entry shape: { title, authors?, venue?, year?, type?, description?, url?, venueUrl?, citations? }
 // An entry with { employer, venue?, year, roles: [entries] } groups several roles at one employer.
-// `onCitations` makes the "Cited by" counts clickable.
+// `citations` is { count, url }, where url is the list of citing works on Google Scholar.
 // `showCovers` adds the journal or book cover beside each entry (see components/Cover.js);
 // `showLogos` does the same for lists of organisations, with square tiles and a wider date column.
-export default function EntryList({ entries, empty = 'Nothing here yet.', showCovers = false, showLogos = false, onCitations }) {
+export default function EntryList({ entries, empty = 'Nothing here yet.', showCovers = false, showLogos = false }) {
   if (!entries?.length) return <p className="type-body text-muted">{empty}</p>
 
   const thumbs = showCovers || showLogos
@@ -55,11 +55,9 @@ export default function EntryList({ entries, empty = 'Nothing here yet.', showCo
                   ) : e.venue}
                 </p>
               )}
-              {e.citations > 0 && (
+              {e.citations && (
                 <p className="type-small text-muted mt-0.5">
-                  {onCitations ? (
-                    <button type="button" onClick={onCitations} className="underline underline-offset-4 cursor-pointer hover:text-ink">Cited by {e.citations}</button>
-                  ) : `Cited by ${e.citations}`}
+                  <a href={e.citations.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-ink">Cited by {e.citations.count}</a>
                 </p>
               )}
               {e.description && <p className="type-body mt-2 max-w-3xl"><RichText text={e.description} /></p>}

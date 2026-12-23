@@ -15,7 +15,7 @@ const currentYear = Number(citations.updated.slice(0, 4))
 const format = (n) => n.toLocaleString('en-AU')
 
 const PANEL_ID = 'citation-panel'
-export const openCitations = () => document.getElementById(PANEL_ID).showModal()
+const openCitations = () => document.getElementById(PANEL_ID).showModal()
 
 // Citations per year. `compact` is the small version for the counter.
 function YearBars({ compact = false }) {
@@ -55,7 +55,7 @@ export function CitationCounter() {
 }
 
 export default function CitationPanel({ papers }) {
-  const top = papers.filter((e) => e.citations).sort((a, b) => b.citations - a.citations).slice(0, 5)
+  const top = papers.filter((e) => e.citations).sort((a, b) => b.citations.count - a.citations.count).slice(0, 5)
   return (
     <dialog
       id={PANEL_ID}
@@ -94,7 +94,7 @@ export default function CitationPanel({ papers }) {
           {top.map((e) => (
             <li key={e.title} className="flex justify-between gap-6 py-3 type-small">
               <a href={e.url} target="_blank" rel="noopener noreferrer" className="underline-offset-4 hover:underline">{e.title}</a>
-              <span className="font-semibold">{format(e.citations)}</span>
+              <a href={e.citations.url} target="_blank" rel="noopener noreferrer" aria-label={`Cited by ${e.citations.count}, on Google Scholar`} className="font-semibold underline underline-offset-4">{format(e.citations.count)}</a>
             </li>
           ))}
         </ol>

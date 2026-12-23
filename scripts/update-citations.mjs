@@ -50,7 +50,8 @@ async function fetchProfile() {
   const res = await fetch(PROFILE, { headers: { 'User-Agent': 'citation-count-updater/1.0' }, signal: AbortSignal.timeout(30000) })
   if (!res.ok) throw new Error(`Scholar answered ${res.status}`)
   const page = await res.text()
-  const rows = [...page.matchAll(/class="gsc_a_at">(.*?)<\/a>.*?class="gsc_a_ac[^"]*">(\d*)<\/a>/gs)].map((m) => ({ title: clean(m[1]), count: Number(m[2]) }))
+  const rows = [...page.matchAll(/class="gsc_a_at">(.*?)<\/a>.*?class="gsc_a_c"><a href="(?:[^"]*?cites=([\d,]+))?[^"]*"[^>]*>(\d*)<\/a>/gs)].map((m) => ({ title: clean(m[1]), cites: m[2], count: Number(m[3]) }))
+  if (rows.some((r) => r.count && !r.cites)) throw new Error('could not read the cited-by links')
   if (!rows.some((r) => r.count)) throw new Error('no citation counts on the page')
   return { rows, ...readTotals(page), years: readYears(page) }
 }
@@ -75,7 +76,8 @@ for (const row of rows.filter((r) => r.count)) {
     .sort((a, b) => b.score - a.score)
   const key = best.score >= 0.75 && (best.e.url || best.e.title)
   console.log(`${key ? 'OK  ' : 'SKIP'} ${row.count} | ${row.title}${key ? ` -> ${best.e.title}` : ''}`)
-  if (key) counts[key] = Math.max(counts[key] || 0, row.count)
+  // `url` is Scholar's list of the works citing this one.
+  if (key && row.count > (counts[key]?.count || 0)) counts[key] = { count: row.count, url: `https://scholar.google.com/scholar?oi=bibs&hl=en&cites=${row.cites}` }
 }
 // Unchanged figures are only re-dated weekly, to avoid a commit every day.
 const figures = { totals, sinceYear, years, counts }
