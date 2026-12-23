@@ -13,6 +13,8 @@ How: covers go in `public/images/covers/` and `data/covers.json`; entries are in
 ## Content
 
 - [ ] Bio: Callum to check the new wording on the homepage and About page
+- [ ] AVERT is moving to Griffith University: add the new affiliation to the resume once it is official, and check the logo and website link
+- [ ] Pathways to Radicalisation: the resume says the report went to the Department of Defence, the project page says Victoria Police. Callum to confirm whether both are right
 - [ ] Pathways to Radicalisation page (`/projects/pathways`): add more detail, if any can be public (Callum to supply). Confirm the funding line, "via the Australian Institute of Criminology"
 - [ ] PhD page (`/projects/phd`): add more detail (Callum to supply)
 - [ ] NIDG and OMCG pages: ask David Bright and Chad Whelan to check the wording

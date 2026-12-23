@@ -30,6 +30,7 @@ A record of changes across computers and sessions. Newest entry first.
 
 ### 2026-12-23, Callum's MacBook Pro (6): bio links to research themes
 - **Changed:** Bio and short bio rewritten around the research themes, with links to the filtered publications list. Research interests on the About page come from `data/themes.json`; `"interest": false` leaves a theme out. "PhD" added after the name on the homepage (`postnominal` in `data/site.json`), and the name made smaller so it fits on one line.
+- **Also:** Resume roles now link to the ransomware (Deakin) and Pathways (Flinders) projects. AVERT is listed without the Alfred Deakin Institute or Deakin, as it is moving to Griffith.
 - **Unfinished / next:** Callum to check the new bio wording.
 - **Watch out for:** Bio links use theme ids from `data/themes.json`. If an id changes, update `data/site.json` too.
 
