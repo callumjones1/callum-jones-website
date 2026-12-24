@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "totals": {
     "citations": {
-      "all": 836,
-      "recent": 807
+      "all": 839,
+      "recent": 810
     },
     "hIndex": {
       "all": 12,
@@ -42,16 +42,16 @@
     },
     {
       "year": 2026,
-      "count": 291
+      "count": 294
     }
   ],
   "counts": {
     "https://doi.org/10.1177/1461444819887141": {
-      "count": 335,
+      "count": 336,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10244078919334708942"
     },
     "https://doi.org/10.1080/1369118X.2020.1751867": {
-      "count": 136,
+      "count": 137,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8896626950901064429,11484291323837769575"
     },
     "https://doi.org/10.1177/17499755241307414": {
@@ -87,7 +87,7 @@
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11239774648936903195"
     },
     "https://doi.org/10.1080/1600910X.2025.2550259": {
-      "count": 18,
+      "count": 19,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3940288226267747303"
     },
     "https://doi.org/10.1080/17440572.2025.2534387": {
