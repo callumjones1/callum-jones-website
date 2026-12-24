@@ -11,11 +11,8 @@ export default function ThemeTabs({ title, tabs }) {
     <>
       <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 mb-5">
         <h2 className="type-h2">{title}</h2>
-        <Link
-          href={active.id ? `/publications/research?theme=${active.id}` : '/publications/research'}
-          className="type-small font-semibold underline underline-offset-4"
-        >
-          {active.id ? `View all: ${active.label}` : 'View all publications'}
+        <Link href="/publications/research" className="type-small font-semibold underline underline-offset-4">
+          View all publications
         </Link>
       </div>
       <div role="group" aria-label="Show recent research by theme" className="flex flex-wrap gap-2 mb-6">
