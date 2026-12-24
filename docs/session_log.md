@@ -29,7 +29,7 @@ A record of changes across computers and sessions. Newest entry first.
 ## Log
 
 ### 2026-12-24, Callum's MacBook Pro (3): subthemes
-- **Changed:** Themes can have subthemes (`parent` in `data/themes.json`, logic in `lib/themes.js`). Far right has Neo-Nazism (new), environmental politics and visual humour; Organised crime has outlaw motorcycle gangs, drug trafficking and ransomware. They show as a second row of filters on Publications and nested on the About page.
+- **Changed:** Themes can have subthemes (`parent` in `data/themes.json`, logic in `lib/themes.js`). Far right has Neo-Nazism (new), environmental politics and visual humour; Organised crime has outlaw motorcycle gangs, drug trafficking and ransomware. They are nested in a topic list beside the publications (a dropdown on phones) and on the About page.
 - **Unfinished / next:** Callum to check which papers belong under Neo-Nazism.
 - **Watch out for:** Existing `?theme=` links still work.
 

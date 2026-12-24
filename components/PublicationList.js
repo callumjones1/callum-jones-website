@@ -6,8 +6,8 @@ import CitationPanel, { CitationCounter, scholarUrl, updated } from '@/component
 import EntryList from '@/components/EntryList'
 import { findTheme, inTheme, mainThemes, subthemesOf } from '@/lib/themes'
 
-// Publications by section, with theme buttons that filter them (choosing a theme shows its
-// subthemes in a second row) and a choice of sort order. Themes are listed in
+// Publications by section, with a list of themes and subthemes that filters them (a dropdown on
+// small screens) and a choice of sort order. Themes are listed in
 // data/themes.json and set on each entry's `themes` in data/publications.json.
 // The theme and sort order are kept in the address (?theme=manosphere&sort=year) so a view can be shared.
 function updateAddress(changes) {
@@ -27,18 +27,18 @@ const SORTS = [
   { id: 'title', label: 'Title', arrows: ['↑', '↓'], names: ['A to Z', 'Z to A'], compare: (a, b) => a.title.localeCompare(b.title, 'en', { ignorePunctuation: true }) },
 ]
 
-// `clearTo` is the theme to go back to when a chosen subtheme is clicked again.
-function ThemeButton({ theme, on, clearTo }) {
+function ThemeButton({ theme, active, sub = false }) {
+  const on = theme.id === active
   return (
     <button
       type="button"
       aria-pressed={on}
-      onClick={() => updateAddress({ theme: on && clearTo ? clearTo : theme.id })}
-      className={`type-small border px-3.5 py-1.5 cursor-pointer transition-colors ${
-        on ? 'bg-ink text-white border-ink' : 'bg-white border-rule hover:border-ink'
-      }`}
+      onClick={() => updateAddress({ theme: theme.id })}
+      className={`flex w-full items-baseline justify-between gap-3 px-3 text-left cursor-pointer transition-colors ${
+        sub ? 'py-1 text-[0.875rem]' : 'py-1.5 type-small font-semibold'
+      } ${on ? 'bg-ink text-white' : 'hover:bg-paper'}`}
     >
-      {theme.label} <span className={on ? 'text-white/70' : 'text-muted'}>{theme.count}</span>
+      {theme.label} <span className={`font-normal ${on ? 'text-white/70' : 'text-muted'}`}>{theme.count}</span>
     </button>
   )
 }
@@ -46,9 +46,10 @@ function ThemeButton({ theme, on, clearTo }) {
 function View({ sections, theme, sort, reverse }) {
   const all = sections.flatMap((s) => s.items)
   const active = findTheme(theme)?.id ?? ''
-  const main = findTheme(active)?.parent ?? active
   const withCounts = (list) => list.map((t) => ({ ...t, count: all.filter((e) => inTheme(e, t.id)).length })).filter((t) => t.count)
-  const subthemes = main ? withCounts(subthemesOf(main)) : []
+  const topics = [{ id: '', label: 'All topics' }, ...mainThemes].flatMap((t) => withCounts([t])).map((t) => ({ ...t, subthemes: t.id ? withCounts(subthemesOf(t.id)) : [] }))
+  const shown = all.filter((e) => inTheme(e, active)).length
+  const parent = findTheme(findTheme(active)?.parent)
   const order = SORTS.find((o) => o.id === sort) || SORTS[0]
   const arrange = (items) => {
     const sorted = items.filter((e) => inTheme(e, active)).sort(order.compare)
@@ -56,18 +57,45 @@ function View({ sections, theme, sort, reverse }) {
   }
 
   return (
-    <>
-      <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-8 mb-12">
-        <div>
-          <div role="group" aria-label="Filter by theme" className="flex flex-wrap gap-2">
-            {withCounts([{ id: '', label: 'All' }, ...mainThemes]).map((t) => <ThemeButton key={t.id} theme={t} on={t.id === main} />)}
-          </div>
-          {subthemes.length > 0 && (
-            <div role="group" aria-label={`Subthemes of ${findTheme(main).label}`} className="flex flex-wrap gap-2 mt-3 pl-4 border-l-2 border-ink">
-              {subthemes.map((t) => <ThemeButton key={t.id} theme={t} on={t.id === active} clearTo={main} />)}
-            </div>
-          )}
-          <div role="group" aria-label="Sort publications" className="flex flex-wrap items-center gap-x-5 gap-y-2 mt-5 type-small">
+    <div className="grid gap-x-12 gap-y-10 lg:grid-cols-[17.5rem_minmax(0,1fr)] items-start">
+      <aside className="space-y-8">
+        <div className="lg:hidden">
+          <label htmlFor="topic" className="type-label text-muted block mb-2">Topic</label>
+          <select
+            id="topic"
+            value={active}
+            onChange={(e) => updateAddress({ theme: e.target.value })}
+            className="w-full max-w-sm border border-rule bg-white px-3 py-2.5 text-base"
+          >
+            {topics.flatMap((t) => [t, ...t.subthemes]).map((t) => (
+              <option key={t.id} value={t.id}>{t.parent && '\u00a0\u00a0\u00a0– '}{t.label} ({t.count})</option>
+            ))}
+          </select>
+        </div>
+        <div className="hidden lg:block">
+          <h2 className="type-label text-muted mb-3">Topics</h2>
+          <ul role="group" aria-label="Filter by theme" className="space-y-0.5">
+            {topics.map((t) => (
+              <li key={t.id}>
+                <ThemeButton theme={t} active={active} />
+                {t.subthemes.length > 0 && (
+                  <ul className="ml-3 mt-0.5 mb-2 border-l border-rule">
+                    {t.subthemes.map((sub) => <li key={sub.id}><ThemeButton theme={sub} active={active} sub /></li>)}
+                  </ul>
+                )}
+              </li>
+            ))}
+          </ul>
+        </div>
+        <CitationCounter />
+      </aside>
+      <div>
+        <div className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3 mb-10">
+          <p role="status" className="type-body">
+            {active ? <><span className="font-semibold">{parent && `${parent.label}: `}{findTheme(active).label}</span> · </> : ''}
+            {shown} publication{shown === 1 ? '' : 's'}
+          </p>
+          <div role="group" aria-label="Sort publications" className="flex flex-wrap items-center gap-x-5 gap-y-2 type-small">
             <span className="text-muted">Sort by</span>
             {SORTS.map((o) => {
               const on = o === order
@@ -86,20 +114,19 @@ function View({ sections, theme, sort, reverse }) {
             })}
           </div>
         </div>
-        <CitationCounter />
+        <div className="space-y-14">
+          {sections
+            .map((s) => ({ ...s, items: arrange(s.items) }))
+            .filter((s) => s.items.length)
+            .map((s) => (
+              <section key={s.heading}>
+                <h2 className="type-h2 mb-6">{s.heading}</h2>
+                <EntryList entries={s.items} showCovers />
+              </section>
+            ))}
+        </div>
       </div>
-      <div className="space-y-14">
-        {sections
-          .map((s) => ({ ...s, items: arrange(s.items) }))
-          .filter((s) => s.items.length)
-          .map((s) => (
-            <section key={s.heading}>
-              <h2 className="type-h2 mb-6">{s.heading}</h2>
-              <EntryList entries={s.items} showCovers />
-            </section>
-          ))}
-      </div>
-    </>
+    </div>
   )
 }
 
