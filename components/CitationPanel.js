@@ -39,7 +39,7 @@ function YearBars({ compact = false }) {
   )
 }
 
-// Counter shown under the topic list. Opens the pop-up.
+// Counter shown above the topic list. Opens the pop-up.
 export function CitationCounter() {
   return (
     <div className="relative w-full max-w-sm bg-white border border-rule p-4 hover:border-ink transition-colors">
