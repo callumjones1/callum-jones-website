@@ -5,12 +5,19 @@
     "homepage": true
   },
   {
-    "id": "visual-humour",
-    "label": "Far-right visual humour"
+    "id": "neo-nazism",
+    "label": "Neo-Nazism",
+    "parent": "far-right"
   },
   {
     "id": "climate",
-    "label": "Far right and the environment"
+    "label": "Far-right environmental politics",
+    "parent": "far-right"
+  },
+  {
+    "id": "visual-humour",
+    "label": "Far-right visual humour",
+    "parent": "far-right"
   },
   {
     "id": "manosphere",
@@ -36,15 +43,18 @@
   },
   {
     "id": "omcgs",
-    "label": "Outlaw motorcycle gangs"
+    "label": "Outlaw motorcycle gangs",
+    "parent": "organised-crime"
   },
   {
     "id": "drug-trafficking",
-    "label": "Drug trafficking"
+    "label": "Drug trafficking",
+    "parent": "organised-crime"
   },
   {
     "id": "ransomware",
-    "label": "Ransomware"
+    "label": "Ransomware",
+    "parent": "organised-crime"
   },
   {
     "id": "networks",

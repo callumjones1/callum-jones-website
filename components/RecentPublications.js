@@ -1,5 +1,6 @@
 import data from '@/data/publications.json'
 import themes from '@/data/themes.json'
+import { inTheme } from '@/lib/themes'
 import { CoverPanel, findCover } from '@/components/Cover'
 import ThemeTabs from '@/components/ThemeTabs'
 
@@ -37,7 +38,7 @@ export default function RecentPublications() {
           tabs={tabs.map(({ id, label }) => ({
             id,
             label,
-            content: <Cards entries={recent.filter((e) => !id || e.themes?.includes(id)).slice(0, COUNT)} />,
+            content: <Cards entries={recent.filter((e) => inTheme(e, id)).slice(0, COUNT)} />,
           }))}
         />
       </div>

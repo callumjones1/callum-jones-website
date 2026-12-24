@@ -4,9 +4,10 @@ import { Suspense } from 'react'
 import { useSearchParams } from 'next/navigation'
 import CitationPanel, { CitationCounter, scholarUrl, updated } from '@/components/CitationPanel'
 import EntryList from '@/components/EntryList'
-import themes from '@/data/themes.json'
+import { findTheme, inTheme, mainThemes, subthemesOf } from '@/lib/themes'
 
-// Publications by section, with theme buttons that filter them and a choice of sort order. Themes are listed in
+// Publications by section, with theme buttons that filter them (choosing a theme shows its
+// subthemes in a second row) and a choice of sort order. Themes are listed in
 // data/themes.json and set on each entry's `themes` in data/publications.json.
 // The theme and sort order are kept in the address (?theme=manosphere&sort=year) so a view can be shared.
 function updateAddress(changes) {
@@ -26,13 +27,28 @@ const SORTS = [
   { id: 'title', label: 'Title', arrows: ['↑', '↓'], names: ['A to Z', 'Z to A'], compare: (a, b) => a.title.localeCompare(b.title, 'en', { ignorePunctuation: true }) },
 ]
 
+// `clearTo` is the theme to go back to when a chosen subtheme is clicked again.
+function ThemeButton({ theme, on, clearTo }) {
+  return (
+    <button
+      type="button"
+      aria-pressed={on}
+      onClick={() => updateAddress({ theme: on && clearTo ? clearTo : theme.id })}
+      className={`type-small border px-3.5 py-1.5 cursor-pointer transition-colors ${
+        on ? 'bg-ink text-white border-ink' : 'bg-white border-rule hover:border-ink'
+      }`}
+    >
+      {theme.label} <span className={on ? 'text-white/70' : 'text-muted'}>{theme.count}</span>
+    </button>
+  )
+}
+
 function View({ sections, theme, sort, reverse }) {
   const all = sections.flatMap((s) => s.items)
-  const inTheme = (e, id) => !id || e.themes?.includes(id)
-  const buttons = [{ id: '', label: 'All' }, ...themes]
-    .map((t) => ({ ...t, count: all.filter((e) => inTheme(e, t.id)).length }))
-    .filter((t) => t.count)
-  const active = buttons.some((t) => t.id === theme) ? theme : ''
+  const active = findTheme(theme)?.id ?? ''
+  const main = findTheme(active)?.parent ?? active
+  const withCounts = (list) => list.map((t) => ({ ...t, count: all.filter((e) => inTheme(e, t.id)).length })).filter((t) => t.count)
+  const subthemes = main ? withCounts(subthemesOf(main)) : []
   const order = SORTS.find((o) => o.id === sort) || SORTS[0]
   const arrange = (items) => {
     const sorted = items.filter((e) => inTheme(e, active)).sort(order.compare)
@@ -44,20 +60,13 @@ function View({ sections, theme, sort, reverse }) {
       <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-8 mb-12">
         <div>
           <div role="group" aria-label="Filter by theme" className="flex flex-wrap gap-2">
-            {buttons.map((t) => (
-              <button
-                key={t.id}
-                type="button"
-                aria-pressed={t.id === active}
-                onClick={() => updateAddress({ theme: t.id })}
-                className={`type-small border px-3.5 py-1.5 cursor-pointer transition-colors ${
-                  t.id === active ? 'bg-ink text-white border-ink' : 'bg-white border-rule hover:border-ink'
-                }`}
-              >
-                {t.label} <span className={t.id === active ? 'text-white/70' : 'text-muted'}>{t.count}</span>
-              </button>
-            ))}
+            {withCounts([{ id: '', label: 'All' }, ...mainThemes]).map((t) => <ThemeButton key={t.id} theme={t} on={t.id === main} />)}
           </div>
+          {subthemes.length > 0 && (
+            <div role="group" aria-label={`Subthemes of ${findTheme(main).label}`} className="flex flex-wrap gap-2 mt-3 pl-4 border-l-2 border-ink">
+              {subthemes.map((t) => <ThemeButton key={t.id} theme={t} on={t.id === active} clearTo={main} />)}
+            </div>
+          )}
           <div role="group" aria-label="Sort publications" className="flex flex-wrap items-center gap-x-5 gap-y-2 mt-5 type-small">
             <span className="text-muted">Sort by</span>
             {SORTS.map((o) => {

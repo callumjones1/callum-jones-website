@@ -4,7 +4,7 @@ Personal site for Callum D. Jones. Next.js static export, deployed to GitHub Pag
 
 - Content: `data/*.json`
 - Homepage "Recent research": the nine newest entries in `data/publications.json` by `date` (`YYYY-MM-DD` or `YYYY-MM`). Entries without a `date` are skipped. Its theme tabs are the themes marked `"homepage": true` in `data/themes.json`
-- Publication themes: names and order are in `data/themes.json`; each entry in `data/publications.json` lists its theme ids in `themes`
+- Publication themes: names and order are in `data/themes.json`; each entry in `data/publications.json` lists its theme ids in `themes`. A theme with a `parent` is a subtheme, and its papers also count towards the parent
 - Site search: `lib/search-index.js` builds `/search.json` from the data files at build time, so new entries are searchable automatically
 - New publications: `.github/workflows/update-publications.yml` runs `scripts/update-publications.mjs` on the 1st and 15th of each month. It adds confident matches to `data/publications.json`, redeploys, and opens a GitHub issue for doubtful ones. To run it by hand: Actions > Update publications > Run workflow. To stop something being added or flagged again, list its DOI in `data/publications-review.json`
 - Citation counts: `.github/workflows/update-citations.yml` runs `scripts/update-citations.mjs` daily, reading the Google Scholar profile into `data/citations.json`. Scholar sometimes refuses GitHub's servers; the last counts then stay

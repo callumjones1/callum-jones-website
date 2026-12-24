@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-24, Callum's MacBook Pro (3): subthemes
+- **Changed:** Themes can have subthemes (`parent` in `data/themes.json`, logic in `lib/themes.js`). Far right has Neo-Nazism (new), environmental politics and visual humour; Organised crime has outlaw motorcycle gangs, drug trafficking and ransomware. They show as a second row of filters on Publications and nested on the About page.
+- **Unfinished / next:** Callum to check which papers belong under Neo-Nazism.
+- **Watch out for:** Existing `?theme=` links still work.
+
 ### 2026-12-24, Callum's MacBook Pro (2): theme tabs on the homepage
 - **Changed:** Recent research on the homepage has tabs for three main themes, each showing the newest work on it, and an "All topics" link to Publications. Mark a theme `"homepage": true` in `data/themes.json` to give it a tab.
 - **Unfinished / next:** Nothing outstanding.

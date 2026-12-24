@@ -2,12 +2,16 @@ import PageHeader from '@/components/PageHeader'
 import Link from 'next/link'
 import RichText from '@/components/RichText'
 import site from '@/data/site.json'
-import themes from '@/data/themes.json'
+import { mainThemes, subthemesOf } from '@/lib/themes'
 
 export const metadata = { title: 'About' }
 
 // Every research theme, apart from any marked `interest: false` in data/themes.json.
-const interests = themes.filter((t) => t.interest !== false)
+const interests = mainThemes.filter((t) => t.interest !== false)
+
+function ThemeLink({ theme }) {
+  return <Link href={`/publications/research?theme=${theme.id}`} className="underline underline-offset-4 hover:no-underline">{theme.label}</Link>
+}
 
 export default function AboutPage() {
   return (
@@ -24,7 +28,12 @@ export default function AboutPage() {
           <ul className="space-y-2 type-body mb-10">
             {interests.map((t) => (
               <li key={t.id}>
-                <Link href={`/publications/research?theme=${t.id}`} className="underline underline-offset-4 hover:no-underline">{t.label}</Link>
+                <ThemeLink theme={t} />
+                {subthemesOf(t.id).length > 0 && (
+                  <ul className="mt-2 mb-3 pl-4 border-l border-rule space-y-1.5 type-small">
+                    {subthemesOf(t.id).map((sub) => <li key={sub.id}><ThemeLink theme={sub} /></li>)}
+                  </ul>
+                )}
               </li>
             ))}
           </ul>
