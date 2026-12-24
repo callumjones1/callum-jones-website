@@ -1,6 +1,6 @@
 'use client'
 
-import { Suspense, useState } from 'react'
+import { Suspense } from 'react'
 import { useSearchParams } from 'next/navigation'
 import CitationPanel, { CitationCounter, scholarUrl, updated } from '@/components/CitationPanel'
 import EntryList from '@/components/EntryList'
@@ -27,57 +27,39 @@ const SORTS = [
   { id: 'title', label: 'Title', arrows: ['↑', '↓'], names: ['A to Z', 'Z to A'], compare: (a, b) => a.title.localeCompare(b.title, 'en', { ignorePunctuation: true }) },
 ]
 
-function ThemeButton({ theme, active, sub = false }) {
+function ThemeButton({ theme, active, sub = false, open }) {
   const on = theme.id === active
   return (
     <button
       type="button"
       aria-pressed={on}
+      aria-expanded={open}
       onClick={() => updateAddress({ theme: theme.id })}
-      className={`flex flex-1 items-baseline justify-between gap-3 pr-2 text-left cursor-pointer transition-colors ${
-        sub ? 'pl-8 py-1.5 text-[0.875rem]' : 'pl-4 py-2.5 type-small font-semibold'
-      } ${on ? 'bg-ink text-white' : 'hover:bg-paper'}`}
+      className={`group flex w-full items-baseline gap-2 -ml-px border-l-2 py-1.5 text-left cursor-pointer transition-colors ${
+        sub ? 'pl-8 text-[0.875rem]' : 'pl-4 type-small'
+      } ${on ? 'border-ink font-semibold' : 'border-transparent hover:border-muted'}`}
     >
-      {theme.label} <span className={`font-normal ${on ? 'text-white/70' : 'text-muted'}`}>{theme.count}</span>
+      <span className="group-hover:underline underline-offset-4">{theme.label}</span>
+      {open !== undefined && (
+        <svg viewBox="0 0 12 12" aria-hidden="true" className={`w-2.5 h-2.5 shrink-0 self-center text-muted transition-transform ${open ? 'rotate-180' : ''}`}>
+          <path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.5" />
+        </svg>
+      )}
+      <span className="ml-auto text-xs font-normal text-muted tabular-nums">{theme.count}</span>
     </button>
   )
 }
 
-// A theme and its subthemes. They open when the theme or one of them is chosen, or with the arrow.
+// A theme, with its subthemes shown while it or one of them is chosen.
 function Topic({ topic, active }) {
-  const chosen = topic.id === active || topic.subthemes.some((t) => t.id === active)
-  // The arrow's choice lasts until another topic is chosen.
-  const [toggled, setToggled] = useState(null)
-  const open = toggled?.active === active ? toggled.open : chosen
-  const on = topic.id === active
-  const listId = `subthemes-${topic.id}`
+  const { subthemes } = topic
+  const open = topic.id === active || subthemes.some((t) => t.id === active)
   return (
     <li>
-      <div className="flex">
-        <ThemeButton theme={topic} active={active} />
-        {topic.subthemes.length > 0 ? (
-          <button
-            type="button"
-            aria-expanded={open}
-            aria-controls={listId}
-            aria-label={`Subtopics of ${topic.label}`}
-            onClick={() => setToggled({ active, open: !open })}
-            className={`w-10 shrink-0 flex items-center justify-center cursor-pointer transition-colors ${on ? 'bg-ink text-white' : 'hover:bg-paper'}`}
-          >
-            <svg viewBox="0 0 12 12" aria-hidden="true" className={`w-3 h-3 transition-transform ${open ? 'rotate-180' : ''}`}>
-              <path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.5" />
-            </svg>
-          </button>
-        ) : <span aria-hidden="true" className={`w-10 shrink-0 ${on ? 'bg-ink' : ''}`} />}
-      </div>
-      {topic.subthemes.length > 0 && (
-        <ul id={listId} hidden={!open} className="pb-2">
-          {topic.subthemes.map((t) => (
-            <li key={t.id} className="flex">
-              <ThemeButton theme={t} active={active} sub />
-              <span aria-hidden="true" className={`w-10 shrink-0 ${t.id === active ? 'bg-ink' : ''}`} />
-            </li>
-          ))}
+      <ThemeButton theme={topic} active={active} open={subthemes.length ? open : undefined} />
+      {open && subthemes.length > 0 && (
+        <ul className="pb-1">
+          {subthemes.map((t) => <li key={t.id}><ThemeButton theme={t} active={active} sub /></li>)}
         </ul>
       )}
     </li>
@@ -99,7 +81,7 @@ function View({ sections, theme, sort, reverse }) {
 
   return (
     <div className="grid gap-x-12 gap-y-10 lg:grid-cols-[17.5rem_minmax(0,1fr)] items-start">
-      <aside className="space-y-6">
+      <aside className="space-y-8">
         <CitationCounter />
         <div className="lg:hidden">
           <label htmlFor="topic" className="type-label text-muted block mb-2">Topic</label>
@@ -114,9 +96,9 @@ function View({ sections, theme, sort, reverse }) {
             ))}
           </select>
         </div>
-        <div className="hidden lg:block bg-white border border-rule">
-          <h2 className="type-label text-muted px-4 pt-4 pb-3">Topics</h2>
-          <ul role="group" aria-label="Filter by theme" className="border-t border-rule divide-y divide-rule">
+        <div className="hidden lg:block">
+          <h2 className="type-label text-muted mb-3">Topics</h2>
+          <ul role="group" aria-label="Filter by theme" className="border-l border-rule">
             {topics.map((t) => <Topic key={t.id} topic={t} active={active} />)}
           </ul>
         </div>

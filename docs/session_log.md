@@ -29,7 +29,7 @@ A record of changes across computers and sessions. Newest entry first.
 ## Log
 
 ### 2026-12-24, Callum's MacBook Pro (4): daily citation updates from a Mac
-- **Changed:** `scripts/setup-daily-citations.command` schedules a daily citation update on a Mac (launchd), as Scholar sometimes blocks GitHub. The GitHub job stays as a backup. On Publications, the citation chart is above the topics.
+- **Changed:** `scripts/setup-daily-citations.command` schedules a daily citation update on a Mac (launchd), as Scholar sometimes blocks GitHub. The GitHub job stays as a backup. On Publications, the citation chart is above the topics, which are a plain list.
 - **Unfinished / next:** Callum to double-click the file once.
 - **Watch out for:** It works in `~/Library/Application Support/callumdjones-citations`, not this folder, and pushes to `main`. Add `remove` to turn it off.
 
