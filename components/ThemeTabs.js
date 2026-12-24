@@ -32,6 +32,9 @@ export default function ThemeTabs({ title, tabs }) {
             {t.label}
           </button>
         ))}
+        <Link href="/publications/research" className="type-small border border-rule bg-white px-3.5 py-1.5 hover:border-ink transition-colors">
+          All topics →
+        </Link>
       </div>
       {active.content}
     </>

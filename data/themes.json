@@ -23,8 +23,7 @@
   },
   {
     "id": "gender",
-    "label": "Gender and masculinity",
-    "homepage": true
+    "label": "Gender and masculinity"
   },
   {
     "id": "disinformation",
@@ -49,8 +48,7 @@
   },
   {
     "id": "networks",
-    "label": "Networks",
-    "homepage": true
+    "label": "Networks"
   },
   {
     "id": "public-services",
