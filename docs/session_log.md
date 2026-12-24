@@ -28,8 +28,13 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-24, Callum's MacBook Pro (4): daily citation updates from a Mac
+- **Changed:** `scripts/setup-daily-citations.command` schedules a daily citation update on a Mac (launchd), as Scholar sometimes blocks GitHub. The GitHub job stays as a backup. On Publications, the citation chart is above the topics.
+- **Unfinished / next:** Callum to double-click the file once.
+- **Watch out for:** It works in `~/Library/Application Support/callumdjones-citations`, not this folder, and pushes to `main`. Add `remove` to turn it off.
+
 ### 2026-12-24, Callum's MacBook Pro (3): subthemes
-- **Changed:** Themes can have subthemes (`parent` in `data/themes.json`, logic in `lib/themes.js`). Far right has Neo-Nazism (new), environmental politics and visual humour; Organised crime has outlaw motorcycle gangs, drug trafficking and ransomware. They are nested in a topic list beside the publications (a dropdown on phones) and on the About page.
+- **Changed:** Themes can have subthemes (`parent` in `data/themes.json`, logic in `lib/themes.js`). Far right has Neo-Nazism (new), environmental politics and visual humour; Organised crime has outlaw motorcycle gangs, drug trafficking and ransomware. On Publications they open under their theme in a topic list, below the citation chart (one dropdown on phones). They are nested on the About page.
 - **Also:** Refreshed the citation counts by hand (836 to 839).
 - **Unfinished / next:** Callum to check which papers belong under Neo-Nazism.
 - **Watch out for:** Existing `?theme=` links still work.

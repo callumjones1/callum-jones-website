@@ -30,6 +30,7 @@ How: covers go in `public/images/covers/` and `data/covers.json`; entries are in
 
 - [ ] PostHog: confirm visits show an IP address and city. If not, turn on IP data capture in Settings > Project > General
 - [ ] Opt out of analytics at callumdjones.com/privacy in each browser Callum uses
+- [ ] Daily citations: double-click `scripts/setup-daily-citations.command` once
 - [ ] Cloudflare: switch `www` to Proxied, to match the other records (optional)
 
 ## By date
