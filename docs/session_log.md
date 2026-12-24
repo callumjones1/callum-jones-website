@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-24, Callum's MacBook Pro (2): theme tabs on the homepage
+- **Changed:** Recent research on the homepage has tabs for five main themes, each showing the newest work on it. Mark a theme `"homepage": true` in `data/themes.json` to give it a tab.
+- **Unfinished / next:** Nothing outstanding.
+- **Watch out for:** Nothing.
+
 ### 2026-12-24, Callum's MacBook Pro: sitemap
 - **Changed:** Added `/sitemap.xml` (built from the pages in `app/`), `/robots.txt` pointing to it, and canonical addresses on every page.
 - **Unfinished / next:** Nothing outstanding. Sitemap submitted in Google Search Console and read successfully.

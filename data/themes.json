@@ -1,7 +1,8 @@
 [
   {
     "id": "far-right",
-    "label": "Far right"
+    "label": "Far right",
+    "homepage": true
   },
   {
     "id": "visual-humour",
@@ -13,7 +14,8 @@
   },
   {
     "id": "manosphere",
-    "label": "Manosphere"
+    "label": "Manosphere",
+    "homepage": true
   },
   {
     "id": "extremism",
@@ -21,7 +23,8 @@
   },
   {
     "id": "gender",
-    "label": "Gender and masculinity"
+    "label": "Gender and masculinity",
+    "homepage": true
   },
   {
     "id": "disinformation",
@@ -29,7 +32,8 @@
   },
   {
     "id": "organised-crime",
-    "label": "Organised crime"
+    "label": "Organised crime",
+    "homepage": true
   },
   {
     "id": "omcgs",
@@ -45,7 +49,8 @@
   },
   {
     "id": "networks",
-    "label": "Networks"
+    "label": "Networks",
+    "homepage": true
   },
   {
     "id": "public-services",
