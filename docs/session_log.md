@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-29, Callum's Windows PC (4): house icon back in the header
+- **Changed:** The header has the house icon again, at Callum's request. The CJ logo stays as the browser tab and phone home screen icon.
+- **Unfinished / next:** Nothing outstanding.
+- **Watch out for:** Nothing.
+
 ### 2026-12-29, Callum's Windows PC (3): site logo and funder logos
 - **Changed:** The site has a logo, a white CJ on navy (chosen by Callum). It replaces the house icon in the header, and is the browser tab and phone home screen icon. Added Australian Institute of Criminology and Victorian Government logos, which show wherever those bodies are the venue.
 - **Unfinished / next:** Nothing outstanding.
