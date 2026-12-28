@@ -28,6 +28,12 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-29, Callum's MacBook Pro: folding topics
+- **Changed:** On Publications, clicking the chosen topic again folds its subtopics away, and another click brings them back. The filter stays on.
+- **Also:** Checked the Search Console "Page with redirect" and "Alternative page with proper canonical tag" notices. Both are expected (missing final slash, `www`/`http`, and `?theme=` links), so nothing to fix.
+- **Unfinished / next:** Callum to check the topic list on the live site.
+- **Watch out for:** Node is not installed on this Mac, so this was linted but not built locally. GitHub did the build.
+
 ### 2026-12-24, Callum's MacBook Pro (4): daily citation updates from a Mac
 - **Changed:** `scripts/setup-daily-citations.command` schedules a daily citation update on a Mac (launchd), as Scholar sometimes blocks GitHub. The GitHub job stays as a backup. On Publications, the citation chart is above the topics, which are a plain list.
 - **Unfinished / next:** Callum to double-click the file once.

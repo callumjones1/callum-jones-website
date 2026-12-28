@@ -1,6 +1,6 @@
 'use client'
 
-import { Suspense } from 'react'
+import { Suspense, useState } from 'react'
 import { useSearchParams } from 'next/navigation'
 import CitationPanel, { CitationCounter, scholarUrl, updated } from '@/components/CitationPanel'
 import EntryList from '@/components/EntryList'
@@ -27,14 +27,14 @@ const SORTS = [
   { id: 'title', label: 'Title', arrows: ['↑', '↓'], names: ['A to Z', 'Z to A'], compare: (a, b) => a.title.localeCompare(b.title, 'en', { ignorePunctuation: true }) },
 ]
 
-function ThemeButton({ theme, active, sub = false, open }) {
+function ThemeButton({ theme, active, sub = false, open, onClick = () => updateAddress({ theme: theme.id }) }) {
   const on = theme.id === active
   return (
     <button
       type="button"
       aria-pressed={on}
       aria-expanded={open}
-      onClick={() => updateAddress({ theme: theme.id })}
+      onClick={onClick}
       className={`group flex w-full items-baseline gap-2 -ml-px border-l-2 py-1.5 text-left cursor-pointer transition-colors ${
         sub ? 'pl-8 text-[0.875rem]' : 'pl-4 type-small'
       } ${on ? 'border-ink font-semibold' : 'border-transparent hover:border-muted'}`}
@@ -50,13 +50,20 @@ function ThemeButton({ theme, active, sub = false, open }) {
   )
 }
 
-// A theme, with its subthemes shown while it or one of them is chosen.
+// A theme, with its subthemes shown while it or one of them is chosen. Clicking the chosen theme
+// again folds its subthemes away (or back out) without changing the filter.
 function Topic({ topic, active }) {
   const { subthemes } = topic
-  const open = topic.id === active || subthemes.some((t) => t.id === active)
+  const [folded, setFolded] = useState(false)
+  const chosen = topic.id === active
+  const open = (chosen && !folded) || subthemes.some((t) => t.id === active)
+  const choose = () => {
+    setFolded(chosen && !folded)
+    if (!chosen) updateAddress({ theme: topic.id })
+  }
   return (
     <li>
-      <ThemeButton theme={topic} active={active} open={subthemes.length ? open : undefined} />
+      <ThemeButton theme={topic} active={active} open={subthemes.length ? open : undefined} onClick={choose} />
       {open && subthemes.length > 0 && (
         <ul className="pb-1">
           {subthemes.map((t) => <li key={t.id}><ThemeButton theme={t} active={active} sub /></li>)}
