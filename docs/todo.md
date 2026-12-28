@@ -23,6 +23,8 @@ How: covers go in `public/images/covers/` and `data/covers.json`; entries are in
 ## Features
 
 - [ ] Research themes: Callum to check the draft theme tags on each paper (`themes` in `data/publications.json`, names in `data/themes.json`)
+- [ ] Visual politics and humour topic: Callum to decide whether "Neoliberal capitalism and the political aesthetics of tradwife imagery" belongs there too
+- [ ] Topic list on Publications: Callum to check that topics fold away on a second click
 - [ ] Research themes: decide whether each theme also gets its own page with a short description
 - [ ] New papers added by the automatic update have no theme until one is added by hand (a published version keeps its preprint's themes)
 
@@ -42,6 +44,8 @@ How: covers go in `public/images/covers/` and `data/covers.json`; entries are in
 
 ## Done
 
+- [x] Visual humour topic widened to "Far-right visual politics and humour", with two papers added (2026-12-29)
+- [x] Search Console indexing notices checked: expected, nothing to fix (2026-12-29)
 - [x] Google Search Console: add callumdjones.com and submit the sitemap (2026-12-24)
 - [x] Research themes: tag papers and add theme filters to the Publications page (2026-12-23)
 - [x] NIPG page: add the date to the ethics approval entry (2026-12-23)
