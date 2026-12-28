@@ -45,8 +45,10 @@ export default function Header() {
       <div className="border-b border-ink/40">
         <div className="max-w-site mx-auto px-6 flex items-center justify-between gap-6 h-20">
           <Link href="/" aria-label={`${site.name}: home`} title="Home" className="flex items-center py-2 hover:opacity-75 transition-opacity">
-            <svg className="w-8 h-8 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-              <path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h4.75v-5.5h3.5V20h4.75V9.5" />
+            {/* Same drawing as app/icon.svg */}
+            <svg className="w-10 h-10 flex-shrink-0" viewBox="0 0 64 64" aria-hidden>
+              <rect width="64" height="64" rx="8" className="fill-ink" />
+              <path d="M35.68 21.66A13.5 13.5 0 1 0 35.68 42.34M50.5 15.3V38.5A7 7 0 0 1 39 44" fill="none" stroke="white" strokeWidth={6.5} />
             </svg>
           </Link>
 

@@ -108,5 +108,15 @@
     "match": "Academy of the Social Sciences in Australia",
     "image": "/images/logos/assa.png",
     "background": "#ffffff"
+  },
+  {
+    "match": "Department of Justice, Victoria",
+    "image": "/images/logos/vic-gov.png",
+    "background": "#ffffff"
+  },
+  {
+    "match": "Australian Institute of Criminology",
+    "image": "/images/logos/aic.png",
+    "background": "#ffffff"
   }
 ]

@@ -19,7 +19,6 @@ How: covers go in `public/images/covers/` and `data/covers.json`; entries are in
 - [ ] PhD page (`/projects/phd`): add more detail (Callum to supply)
 - [ ] NIDG and OMCG pages: ask David Bright and Chad Whelan to check the wording
 - [ ] *Youth* journal: replace the wide logo with a proper cover, if there is one
-- [ ] Past projects: add logos for the Australian Institute of Criminology and the Department of Justice, Victoria (`data/logos.json`). They show a lettered cover for now
 
 ## Features
 
@@ -44,6 +43,7 @@ How: covers go in `public/images/covers/` and `data/covers.json`; entries are in
 
 ## Done
 
+- [x] Site logo, and logos for the Australian Institute of Criminology and Victorian Government (2026-12-29)
 - [x] Daily citations: set up on the Windows PC (2026-12-29)
 - [x] Visual humour topic widened to "Far-right visual politics and humour", with two papers added (2026-12-29)
 - [x] Search Console indexing notices checked: expected, nothing to fix (2026-12-29)

@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-29, Callum's Windows PC (3): site logo and funder logos
+- **Changed:** The site has a logo, a white CJ on navy (chosen by Callum). It replaces the house icon in the header, and is the browser tab and phone home screen icon. Added Australian Institute of Criminology and Victorian Government logos, which show wherever those bodies are the venue.
+- **Unfinished / next:** Nothing outstanding.
+- **Watch out for:** In `data/logos.json` the first match wins, so the Department of Justice must stay above the Australian Institute of Criminology (the Pathways venue names both).
+
 ### 2026-12-29, Callum's Windows PC (2): past projects on the homepage
 - **Changed:** The homepage has a Past projects section below Recent research, filled from `past` in `data/projects.json`. It shares `components/HomeProjects.js` (was `CurrentProjects.js`) with Current projects.
 - **Unfinished / next:** Nothing outstanding.
