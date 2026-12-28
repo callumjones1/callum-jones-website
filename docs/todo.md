@@ -32,7 +32,6 @@ How: covers go in `public/images/covers/` and `data/covers.json`; entries are in
 
 - [ ] PostHog: confirm visits show an IP address and city. If not, turn on IP data capture in Settings > Project > General
 - [ ] Opt out of analytics at callumdjones.com/privacy in each browser Callum uses
-- [ ] Daily citations: double-click `scripts/setup-daily-citations.command` once
 - [ ] Cloudflare: switch `www` to Proxied, to match the other records (optional)
 
 ## By date
@@ -44,6 +43,7 @@ How: covers go in `public/images/covers/` and `data/covers.json`; entries are in
 
 ## Done
 
+- [x] Daily citations: set up on the Windows PC (2026-12-29)
 - [x] Visual humour topic widened to "Far-right visual politics and humour", with two papers added (2026-12-29)
 - [x] Search Console indexing notices checked: expected, nothing to fix (2026-12-29)
 - [x] Google Search Console: add callumdjones.com and submit the sitemap (2026-12-24)

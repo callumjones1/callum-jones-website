@@ -28,6 +28,12 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-29, Callum's Windows PC: daily citation updates from Windows
+- **Changed:** `scripts/setup-daily-citations.ps1` does on Windows what the `.command` file does on a Mac, using Task Scheduler (9am, second try at 2pm, or once the PC is back on). Set up and running on this PC. Citation counts went from 839 to 848.
+- **Also:** Google Scholar had refused (403) GitHub's last five daily checks, so this PC now does the job. The GitHub job stays as a backup.
+- **Unfinished / next:** Nothing outstanding. Setting it up on the Mac as well is optional.
+- **Watch out for:** It works in `%LOCALAPPDATA%\callumdjones-citations` (see `log.txt` there), not this folder, and pushes to `main`. Run the script with `-Remove` to turn it off. Run `npm ci` after pulling if packages have changed.
+
 ### 2026-12-29, Callum's MacBook Pro (2): visual politics topic
 - **Changed:** "Far-right visual humour" is now "Far-right visual politics and humour" (id still `visual-humour`, so links work). Added "Environmental imagery, far-right ideologies..." and "Gendered Environmental Propaganda..." to it; both also stay under environmental politics.
 - **Unfinished / next:** Callum to decide whether the tradwife imagery paper belongs there too.
