@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-29, Callum's MacBook Pro (2): visual politics topic
+- **Changed:** "Far-right visual humour" is now "Far-right visual politics and humour" (id still `visual-humour`, so links work). Added "Environmental imagery, far-right ideologies..." and "Gendered Environmental Propaganda..." to it; both also stay under environmental politics.
+- **Unfinished / next:** Callum to decide whether the tradwife imagery paper belongs there too.
+- **Watch out for:** Not built locally (no Node on this Mac). GitHub did the build.
+
 ### 2026-12-29, Callum's MacBook Pro: folding topics
 - **Changed:** On Publications, clicking the chosen topic again folds its subtopics away, and another click brings them back. The filter stays on.
 - **Also:** Checked the Search Console "Page with redirect" and "Alternative page with proper canonical tag" notices. Both are expected (missing final slash, `www`/`http`, and `?theme=` links), so nothing to fix.
