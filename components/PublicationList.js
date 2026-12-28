@@ -1,13 +1,13 @@
 'use client'
 
-import { Suspense, useState } from 'react'
+import { Suspense, useRef, useState } from 'react'
 import { useSearchParams } from 'next/navigation'
 import CitationPanel, { CitationCounter, scholarUrl, updated } from '@/components/CitationPanel'
 import EntryList from '@/components/EntryList'
 import { findTheme, inTheme, mainThemes, subthemesOf } from '@/lib/themes'
 
 // Publications by section, with a list of themes that filters them (subthemes open under their
-// theme; the whole list is a dropdown on small screens) and a choice of sort order. Themes are listed in
+// theme; on small screens the list is a menu, TopicMenu) and a choice of sort order. Themes are listed in
 // data/themes.json and set on each entry's `themes` in data/publications.json.
 // The theme and sort order are kept in the address (?theme=manosphere&sort=year) so a view can be shared.
 function updateAddress(changes) {
@@ -41,9 +41,7 @@ function ThemeButton({ theme, active, sub = false, open, onClick = () => updateA
     >
       <span className="group-hover:underline underline-offset-4">{theme.label}</span>
       {open !== undefined && (
-        <svg viewBox="0 0 12 12" aria-hidden="true" className={`w-2.5 h-2.5 shrink-0 self-center text-muted transition-transform ${open ? 'rotate-180' : ''}`}>
-          <path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.5" />
-        </svg>
+        <Chevron open={open} className="w-2.5 h-2.5 self-center text-muted" />
       )}
       <span className="ml-auto text-xs font-normal text-muted tabular-nums">{theme.count}</span>
     </button>
@@ -73,6 +71,97 @@ function Topic({ topic, active }) {
   )
 }
 
+function Chevron({ open, className }) {
+  return (
+    <svg viewBox="0 0 12 12" aria-hidden="true" className={`shrink-0 transition-transform ${open ? 'rotate-180' : ''} ${className}`}>
+      <path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.5" />
+    </svg>
+  )
+}
+
+// `arrow` rows leave room for the arrow button; the others pad to match, so the counts line up.
+function MenuRow({ theme, active, sub = false, arrow = false, onChoose }) {
+  const on = theme.id === active
+  return (
+    <button
+      type="button"
+      aria-pressed={on}
+      onClick={() => onChoose(theme.id)}
+      className={`flex min-w-0 flex-1 items-center justify-between gap-3 py-3 text-left cursor-pointer ${
+        sub ? 'pl-8 type-small' : 'pl-4 text-base'
+      } ${arrow ? 'pr-4' : 'pr-16'} ${on ? 'bg-ink text-white font-semibold' : ''}`}
+    >
+      <span>{theme.label}</span>
+      <span className={`text-xs font-normal tabular-nums ${on ? 'text-white/75' : 'text-muted'}`}>{theme.count}</span>
+    </button>
+  )
+}
+
+// The topic list on small screens. Choosing a topic closes the menu; the arrow beside a topic
+// shows its subthemes without choosing it.
+function TopicMenu({ topics, active }) {
+  const [open, setOpen] = useState(false)
+  const [expanded, setExpanded] = useState(null)
+  const trigger = useRef(null)
+  const current = topics.flatMap((t) => [t, ...t.subthemes]).find((t) => t.id === active)
+  const close = () => {
+    setOpen(false)
+    trigger.current?.focus()
+  }
+  const choose = (id) => {
+    updateAddress({ theme: id })
+    close()
+  }
+  const toggle = () => {
+    setExpanded(current?.parent ?? null)
+    setOpen(!open)
+  }
+  return (
+    <div className="lg:hidden" onKeyDown={(e) => e.key === 'Escape' && open && close()}>
+      <h2 className="type-label text-muted mb-2">Topic</h2>
+      <button
+        ref={trigger}
+        type="button"
+        aria-expanded={open}
+        aria-controls="topic-menu"
+        onClick={toggle}
+        className="flex w-full items-center justify-between gap-3 border border-ink bg-white px-4 py-3 text-left text-base font-semibold cursor-pointer"
+      >
+        <span>{current?.label ?? 'All topics'}</span>
+        <Chevron open={open} className="w-4 h-4" />
+      </button>
+      <ul id="topic-menu" hidden={!open} className="border border-t-0 border-ink bg-white divide-y divide-rule/60">
+        {topics.map((t) => {
+          const showing = expanded === t.id
+          return (
+            <li key={t.id}>
+              <div className="flex">
+                <MenuRow theme={t} active={active} arrow={t.subthemes.length > 0} onChoose={choose} />
+                {t.subthemes.length > 0 && (
+                  <button
+                    type="button"
+                    aria-expanded={showing}
+                    aria-label={`${t.label}: subtopics`}
+                    onClick={() => setExpanded(showing ? null : t.id)}
+                    className="flex w-12 shrink-0 items-center justify-center border-l border-rule/60 cursor-pointer"
+                  >
+                    <Chevron open={showing} className="w-4 h-4" />
+                  </button>
+                )}
+              </div>
+              {showing && (
+                <ul className="bg-paper-soft border-t border-rule/60">
+                  {t.subthemes.map((s) => <li key={s.id} className="flex"><MenuRow theme={s} active={active} sub onChoose={choose} /></li>)}
+                </ul>
+              )}
+            </li>
+          )
+        })}
+      </ul>
+    </div>
+  )
+}
+
 function View({ sections, theme, sort, reverse }) {
   const all = sections.flatMap((s) => s.items)
   const active = findTheme(theme)?.id ?? ''
@@ -88,21 +177,9 @@ function View({ sections, theme, sort, reverse }) {
 
   return (
     <div className="grid gap-x-12 gap-y-10 lg:grid-cols-[17.5rem_minmax(0,1fr)] items-start">
-      <aside className="space-y-8">
+      <aside className="flex flex-col gap-8">
         <CitationCounter />
-        <div className="lg:hidden">
-          <label htmlFor="topic" className="type-label text-muted block mb-2">Topic</label>
-          <select
-            id="topic"
-            value={active}
-            onChange={(e) => updateAddress({ theme: e.target.value })}
-            className="w-full max-w-sm border border-rule bg-white px-3 py-2.5 text-base"
-          >
-            {topics.flatMap((t) => [t, ...t.subthemes]).map((t) => (
-              <option key={t.id} value={t.id}>{t.parent && '\u00a0\u00a0\u00a0– '}{t.label} ({t.count})</option>
-            ))}
-          </select>
-        </div>
+        <TopicMenu topics={topics} active={active} />
         <div className="hidden lg:block">
           <h2 className="type-label text-muted mb-3">Topics</h2>
           <ul role="group" aria-label="Filter by theme" className="border-l border-rule">
@@ -113,7 +190,7 @@ function View({ sections, theme, sort, reverse }) {
       <div>
         <div className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3 mb-10">
           <p role="status" className="type-body">
-            {active ? <><span className="font-semibold">{parent && `${parent.label}: `}{findTheme(active).label}</span> · </> : ''}
+            {active && <span className="hidden lg:inline"><span className="font-semibold">{parent && `${parent.label}: `}{findTheme(active).label}</span> · </span>}
             {shown} publication{shown === 1 ? '' : 's'}
           </p>
           <div role="group" aria-label="Sort publications" className="flex flex-wrap items-center gap-x-5 gap-y-2 type-small">

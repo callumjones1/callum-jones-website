@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-29, Callum's Windows PC (5): topics on phones
+- **Changed:** On phones, the topic dropdown on Publications is now a menu (`TopicMenu` in `components/PublicationList.js`): tap a topic to filter, or the arrow beside it to see its subtopics. The homepage topic buttons and the topic list on computers are unchanged.
+- **Unfinished / next:** Callum to check it on a phone.
+- **Watch out for:** Nothing.
+
 ### 2026-12-29, Callum's Windows PC (4): house icon back in the header
 - **Changed:** The header has the house icon again, at Callum's request. The CJ logo stays as the browser tab and phone home screen icon.
 - **Unfinished / next:** Nothing outstanding.

@@ -25,6 +25,7 @@ How: covers go in `public/images/covers/` and `data/covers.json`; entries are in
 - [ ] Research themes: Callum to check the draft theme tags on each paper (`themes` in `data/publications.json`, names in `data/themes.json`)
 - [ ] Visual politics and humour topic: Callum to decide whether "Neoliberal capitalism and the political aesthetics of tradwife imagery" belongs there too
 - [ ] Topic list on Publications: Callum to check that topics fold away on a second click
+- [ ] Topic menu on Publications: Callum to check it on a phone
 - [ ] Research themes: decide whether each theme also gets its own page with a short description
 - [ ] New papers added by the automatic update have no theme until one is added by hand (a published version keeps its preprint's themes)
 
