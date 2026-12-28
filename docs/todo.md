@@ -19,6 +19,7 @@ How: covers go in `public/images/covers/` and `data/covers.json`; entries are in
 - [ ] PhD page (`/projects/phd`): add more detail (Callum to supply)
 - [ ] NIDG and OMCG pages: ask David Bright and Chad Whelan to check the wording
 - [ ] *Youth* journal: replace the wide logo with a proper cover, if there is one
+- [ ] Past projects: add logos for the Australian Institute of Criminology and the Department of Justice, Victoria (`data/logos.json`). They show a lettered cover for now
 
 ## Features
 

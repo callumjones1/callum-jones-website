@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import Image from 'next/image'
-import CurrentProjects from '@/components/CurrentProjects'
+import HomeProjects from '@/components/HomeProjects'
 import RecentPublications from '@/components/RecentPublications'
 import RichText from '@/components/RichText'
 import site from '@/data/site.json'
@@ -50,9 +50,11 @@ export default function HomePage() {
         </div>
       </section>
 
-      <CurrentProjects />
+      <HomeProjects title="Current projects" list="current" href="/projects" linkText="View all projects" />
 
       <RecentPublications />
+
+      <HomeProjects title="Past projects" list="past" href="/projects/past" linkText="View past projects" />
     </>
   )
 }

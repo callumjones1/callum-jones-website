@@ -11,7 +11,7 @@ Personal site for Callum D. Jones. Next.js static export, deployed to GitHub Pag
 - Grant page (`/projects/nipg`): edit `data/nipg.json`. Add progress to `updates` (`date`, `title`, `text`, optional `url`), newest first, and publications to `outputs`
 - PhD page (`/projects/phd`): edit `data/phd.json`. Add paragraphs to `overview`, and related publications to `outputs`. All project pages share `components/ProjectPage.js`
 - Other people's grants that Callum works on (`/projects/omcg`, `/projects/nidg`, `/projects/ransomware`, `/projects/pathways`): edit the matching file in `data/`. Keep the investigators clear. To add an output, put its `url` (or `title` if it has none) from `data/publications.json` in `publications`
-- Project lists, and "Current projects" on the homepage: `data/projects.json`
+- Project lists, and "Current projects" and "Past projects" on the homepage: `data/projects.json`. Move an entry from `current` to `past` and both update
 - Organisation logos: `data/logos.json`, matched on an entry's `venue`; images go in `public/images/logos/`. Reports, submissions, podcasts and radio without a logo get an icon
 - Journal covers: put the image in `public/images/covers/` and set it in `data/covers.json` (`match` is text found in the entry's `title` or `venue`; no image gives a lettered cover)
 - Colours and type: tokens at the top of `app/globals.css`

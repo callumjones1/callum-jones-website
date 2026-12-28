@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-29, Callum's Windows PC (2): past projects on the homepage
+- **Changed:** The homepage has a Past projects section below Recent research, filled from `past` in `data/projects.json`. It shares `components/HomeProjects.js` (was `CurrentProjects.js`) with Current projects.
+- **Unfinished / next:** Nothing outstanding.
+- **Watch out for:** Moving an entry from `current` to `past` moves it on the homepage too. All past projects are shown, in file order.
+
 ### 2026-12-29, Callum's Windows PC: daily citation updates from Windows
 - **Changed:** `scripts/setup-daily-citations.ps1` does on Windows what the `.command` file does on a Mac, using Task Scheduler (9am, second try at 2pm, or once the PC is back on). Set up and running on this PC. Citation counts went from 839 to 848.
 - **Also:** Google Scholar had refused (403) GitHub's last five daily checks, so this PC now does the job. The GitHub job stays as a backup.
