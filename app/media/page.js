@@ -1,5 +1,6 @@
 import PageHeader from '@/components/PageHeader'
 import EntryList from '@/components/EntryList'
+import RichText from '@/components/RichText'
 import sections from '@/data/media.json'
 import site from '@/data/site.json'
 
@@ -20,7 +21,8 @@ export default function MediaPage() {
         <div className="space-y-14">
           {sections.map((s) => (
             <section key={s.heading}>
-              <h2 className="type-h2 mb-6">{s.heading}</h2>
+              <h2 className={`type-h2 ${s.note ? 'mb-2' : 'mb-6'}`}>{s.heading}</h2>
+              {s.note && <p className="type-body text-muted max-w-3xl mb-6"><RichText text={s.note} /></p>}
               <EntryList entries={s.items} showLogos />
             </section>
           ))}

@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-29, Callum's Windows PC (7): research cited in the news
+- **Changed:** The Media page has a "Research cited in the news" section: five articles by other writers that cite *Beyond the Clickbait*, found on its Altmetric page and each checked. A section in `data/media.json` can now have a `note` under its heading.
+- **Unfinished / next:** Callum to send Altmetric pages for other papers, if wanted.
+- **Watch out for:** Altmetric's robots.txt bars automated tools from its details pages and its API needs a key, so this is done by hand. Most of the 83 stories it lists are reprints of articles by co-authors, which were left out.
+
 ### 2026-12-29, Callum's Windows PC (6): structured data for Google
 - **Changed:** The homepage and About page carry hidden structured data naming Callum and linking his profiles (`components/PersonSchema.js`), to help Google's knowledge panel. The homepage's browser tab title now includes the role and Deakin University.
 - **Unfinished / next:** The steps only Callum can do are in `docs/todo.md`.
