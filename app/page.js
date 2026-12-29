@@ -1,13 +1,18 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import HomeProjects from '@/components/HomeProjects'
+import PersonSchema from '@/components/PersonSchema'
 import RecentPublications from '@/components/RecentPublications'
 import RichText from '@/components/RichText'
 import site from '@/data/site.json'
 
+// Longer than the site name alone, so searches that add a field or university can match it.
+export const metadata = { title: { absolute: `${site.name} | ${site.role}, Deakin University` } }
+
 export default function HomePage() {
   return (
     <>
+      <PersonSchema />
       {/* Hero: light band on top, dark band below, headshot spanning both and
           standing on the bottom edge. The name sits beside the photo,
           centred in the dark band. On phones the photo is smaller and

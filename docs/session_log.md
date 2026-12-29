@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-29, Callum's Windows PC (6): structured data for Google
+- **Changed:** The homepage and About page carry hidden structured data naming Callum and linking his profiles (`components/PersonSchema.js`), to help Google's knowledge panel. The homepage's browser tab title now includes the role and Deakin University.
+- **Unfinished / next:** The steps only Callum can do are in `docs/todo.md`.
+- **Watch out for:** Only list profiles in `data/site.json` that load. The Scholar link on ORCID was dead when checked.
+
 ### 2026-12-29, Callum's Windows PC (5): topics on phones
 - **Changed:** On phones, the topic dropdown on Publications is now a menu (`TopicMenu` in `components/PublicationList.js`): tap a topic to filter, or the arrow beside it to see its subtopics. The homepage topic buttons and the topic list on computers are unchanged.
 - **Unfinished / next:** Callum to check it on a phone.

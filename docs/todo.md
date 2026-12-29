@@ -29,6 +29,16 @@ How: covers go in `public/images/covers/` and `data/covers.json`; entries are in
 - [ ] Research themes: decide whether each theme also gets its own page with a short description
 - [ ] New papers added by the automatic update have no theme until one is added by hand (a published version keeps its preprint's themes)
 
+## Google knowledge panel
+
+- [ ] Claim the panel: open its share link while signed in to the Google account that has Search Console, then "Claim this knowledge panel"
+- [ ] ORCID: replace the dead Google Scholar link, add callumdjones.com, and add the job title at Deakin
+- [ ] Google Scholar: add callumdjones.com as the homepage, if it is not there
+- [ ] Deakin Experts: ask for one job title, Research Fellow (it says both Associate Research Fellow and Research Associate)
+- [ ] AVERT: check for duplicate profiles, and keep `/people/callum-d-jones/`
+- [ ] Monash Lens: ask them to update "PhD candidate" and the name
+- [ ] Search Console: request indexing for the homepage and About page
+
 ## Set-up checks
 
 - [ ] PostHog: confirm visits show an IP address and city. If not, turn on IP data capture in Settings > Project > General

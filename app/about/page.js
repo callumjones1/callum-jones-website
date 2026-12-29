@@ -1,5 +1,6 @@
 import PageHeader from '@/components/PageHeader'
 import Link from 'next/link'
+import PersonSchema from '@/components/PersonSchema'
 import RichText from '@/components/RichText'
 import site from '@/data/site.json'
 import { mainThemes, subthemesOf } from '@/lib/themes'
@@ -16,6 +17,7 @@ function ThemeLink({ theme }) {
 export default function AboutPage() {
   return (
     <>
+      <PersonSchema profile />
       <PageHeader eyebrow="About" title="Bio" />
       <div className="max-w-site mx-auto px-6 py-16 grid md:grid-cols-12 gap-10">
         <div className="md:col-span-8 max-w-3xl">

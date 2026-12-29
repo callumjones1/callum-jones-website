@@ -17,6 +17,7 @@ Personal site for Callum D. Jones. Next.js static export, deployed to GitHub Pag
 - Colours and type: tokens at the top of `app/globals.css`
 - Menu: `lib/nav.js`
 - Site logo (CJ): `app/icon.svg`, `app/favicon.ico` and `app/apple-icon.png` for browser tabs and phones. Change all three together. The header has a house icon instead
+- Structured data for Google (who the site is about): `components/PersonSchema.js`, from `data/site.json`. Profiles elsewhere go in `links` (also shown in the footer) or `otherProfiles` (not shown)
 - Headshot: `public/images/headshot.jpg`
 - CV: put a PDF in `public/` and set `"pdf": "/file.pdf"` in `data/resume.json`
 - Visitor analytics: PostHog, set in `data/analytics.json` and `instrumentation-client.js`. Runs only on the live domains in `siteHosts`, and only when `posthogToken` is set. Keep `app/privacy/page.js` in step with what is collected

@@ -1,5 +1,6 @@
 {
   "name": "Callum D. Jones",
+  "alternateNames": ["Callum Jones"],
   "postnominal": "PhD",
   "url": "https://callumdjones.com",
   "role": "Research Fellow in Criminology",
@@ -20,6 +21,10 @@
       "icon": "orcid",
       "url": "https://orcid.org/0000-0002-4269-4827"
     }
+  ],
+  "otherProfiles": [
+    "https://experts.deakin.edu.au/51719-callum-d-jones",
+    "https://avert.net.au/people/callum-d-jones/"
   ],
   "shortBio": [
     "Callum D. Jones is a Research Fellow in Criminology at Deakin University and lead investigator of a National Intelligence Postdoctoral Grant from the Office of National Intelligence.",
