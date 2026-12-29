@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-29, Callum's Windows PC (9): co-authors' articles added to the news coverage
+- **Changed:** Callum expected more coverage, so "Research cited in the news" now includes articles by co-authors (six added). Reprints are mentioned in the entry and not listed separately. Women's Agenda and CommsRoom added to Print coverage, and Phys.org noted on the MSN entry.
+- **Unfinished / next:** Callum to send Altmetric pages for other papers, if wanted.
+- **Watch out for:** This replaces the earlier decision to leave out co-authors' articles. The Conversation's article on Louis Theroux (March 2026) is on Altmetric's list but does not link to the study, so it is left out.
+
 ### 2026-12-29, Callum's Windows PC (8): more news coverage
 - **Changed:** Checked the Altmetric pages for the visual humour chapter, the tradwife paper and "White Warriors and Weak Women". Added one article citing the tradwife paper, and a Global Voices article that discusses Callum's rallies commentary. Each entry under "Research cited in the news" now says which study it cites.
 - **Unfinished / next:** Two stories Altmetric lists without links. See `docs/todo.md`.

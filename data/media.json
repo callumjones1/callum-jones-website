@@ -33,10 +33,23 @@
         "url": "https://www.news.com.au/technology/online/social/monash-university-paper-reveals-insidious-andrew-tate-threat-to-aussie-men-and-women/news-story/f12fa45bfd1e3ac589b77f28d4e930d3"
       },
       {
+        "title": "Misogyny and extremism: Unpacking the language of ‘manfluencers’",
+        "venue": "CommsRoom",
+        "year": "9 Mar 2025",
+        "url": "https://commsroom.co/tate-misogyny-and-extremism-unpacking-the-language-of-manfluencers/"
+      },
+      {
         "title": "Study links ‘manfluencer’ content to extremist radicalization in men",
         "venue": "MSN",
         "year": "4 Mar 2025",
-        "url": "https://www.msn.com/en-us/news/technology/study-links-manfluencer-content-to-extremist-radicalization-in-men/ar-AA1AaH0O"
+        "url": "https://www.msn.com/en-us/news/technology/study-links-manfluencer-content-to-extremist-radicalization-in-men/ar-AA1AaH0O",
+        "description": "Also published by [Phys.org](https://phys.org/news/2025-03-links-manfluencer-content-extremist-radicalization.html)."
+      },
+      {
+        "title": "Andrew Tate’s ‘self-improvement’ content parallels radical messaging from extremist groups",
+        "venue": "Women’s Agenda",
+        "year": "4 Mar 2025",
+        "url": "https://womensagenda.com.au/latest/andrew-tates-self-improvement-content-parallels-radical-messaging-from-extremist-groups/"
       },
       {
         "title": "Bombshell terrorism claim as the ‘extremist radicalisation’ of Australian boys by alleged rapist and men’s rights activist Andrew Tate is called out by experts",
@@ -54,8 +67,16 @@
   },
   {
     "heading": "Research cited in the news",
-    "note": "Articles by other writers that cite studies Dr Jones co-authored.",
+    "note": "Articles that cite studies Dr Jones co-authored, including some written by other authors of those studies.",
     "items": [
+      {
+        "title": "Make ’em laugh: how One Nation uses comedy to normalise harmful ideas",
+        "authors": "Jordan McSwiney and Kurt Sengul",
+        "venue": "The Conversation",
+        "year": "14 Sep 2026",
+        "url": "https://theconversation.com/make-em-laugh-how-one-nation-uses-comedy-to-normalise-harmful-ideas-291658",
+        "description": "Cites [*Harmful Visual Humour on Far-Right Social Media*](https://doi.org/10.4324/9781003359524-26)."
+      },
       {
         "title": "La génération Z est-elle vraiment plus misogyne que les boomers ?",
         "authors": "Julien Hernandez",
@@ -63,6 +84,14 @@
         "year": "25 Mar 2026",
         "url": "https://www.futura-sciences.com/sante/actualites/psychologie-generation-z-elle-vraiment-plus-misogyne-boomers-133084/",
         "description": "Cites [*Beyond the Clickbait*](https://doi.org/10.1177/17499755241307414), on Andrew Tate’s online writing."
+      },
+      {
+        "title": "From violence to sexism, the manosphere is doing real-world harm",
+        "authors": "Stephanie Wescott and Steven Roberts",
+        "venue": "The Conversation",
+        "year": "10 Dec 2025",
+        "url": "https://theconversation.com/from-violence-to-sexism-the-manosphere-is-doing-real-world-harm-262205",
+        "description": "Cites [*Beyond the Clickbait*](https://doi.org/10.1177/17499755241307414), on Andrew Tate’s online writing. Republished by Japan Today and others."
       },
       {
         "title": "Recommending the manosphere: How algorithms amplify antifeminist masculinities",
@@ -97,12 +126,44 @@
         "description": "Cites [*Beyond the Clickbait*](https://doi.org/10.1177/17499755241307414), on Andrew Tate’s online writing."
       },
       {
+        "title": "Influencer Andrew Tate is charged with a raft of sex crimes. His followers will see him as the victim",
+        "authors": "Stephanie Wescott and Steven Roberts",
+        "venue": "The Conversation",
+        "year": "29 May 2025",
+        "url": "https://theconversation.com/influencer-andrew-tate-is-charged-with-a-raft-of-sex-crimes-his-followers-will-see-him-as-the-victim-257805",
+        "description": "Cites [*Beyond the Clickbait*](https://doi.org/10.1177/17499755241307414), on Andrew Tate’s online writing. Republished by NDTV and others."
+      },
+      {
         "title": "‘Adolescence’ pulls in audiences with its dramatic critique of teenage masculinity",
         "authors": "Michael Kehler",
         "venue": "The Conversation",
         "year": "30 Mar 2025",
         "url": "https://theconversation.com/adolescence-pulls-in-audiences-with-its-dramatic-critique-of-teenage-masculinity-253093",
         "description": "Cites [*Beyond the Clickbait*](https://doi.org/10.1177/17499755241307414), on Andrew Tate’s online writing."
+      },
+      {
+        "title": "The manosphere isn’t just about economic power – it’s about gender power",
+        "authors": "Steven Roberts and Stephanie Wescott",
+        "venue": "Monash Lens",
+        "year": "10 Mar 2025",
+        "url": "https://lens.monash.edu/the-manosphere-isnt-just-about-economic-power-its-about-gender-power/",
+        "description": "Cites [*Beyond the Clickbait*](https://doi.org/10.1177/17499755241307414), on Andrew Tate’s online writing. Republished in the Jakarta Post and about 50 Australian newspapers, including [The Examiner](https://www.examiner.com.au/story/8916700/the-manosphere-thrives-on-old-style-sexism-money-just-helps/)."
+      },
+      {
+        "title": "Should misogyny be treated as a form of extremism?",
+        "authors": "Stephanie Wescott and Steven Roberts",
+        "venue": "The Conversation",
+        "year": "27 Aug 2024",
+        "url": "https://theconversation.com/should-misogyny-be-treated-as-a-form-of-extremism-237229",
+        "description": "Cites [*White Warriors and Weak Women*](https://doi.org/10.1080/1057610X.2024.2318813), on neo-Nazi Telegram channels. Republished by Phys.org and others."
+      },
+      {
+        "title": "We research online ‘misogynist radicalisation’. Here’s what parents of boys should know",
+        "authors": "Stephanie Wescott and Steven Roberts",
+        "venue": "The Conversation",
+        "year": "30 Jun 2024",
+        "url": "https://theconversation.com/we-research-online-misogynist-radicalisation-heres-what-parents-of-boys-should-know-232901",
+        "description": "Cites [*White Warriors and Weak Women*](https://doi.org/10.1080/1057610X.2024.2318813), on neo-Nazi Telegram channels. Republished by MSN, AllAfrica and others."
       }
     ]
   },
