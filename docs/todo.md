@@ -19,6 +19,7 @@ How: covers go in `public/images/covers/` and `data/covers.json`; entries are in
 - [ ] PhD page (`/projects/phd`): add more detail (Callum to supply)
 - [ ] NIDG and OMCG pages: ask David Bright and Chad Whelan to check the wording
 - [ ] *Youth* journal: replace the wide logo with a proper cover, if there is one
+- [ ] News coverage of "White Warriors and Weak Women": Callum to check two stories that could not be opened, South China Morning Post (7 September 2025, probably "Online radicalisation in Australia is here", scmp.com article 3324549) and Slate France (1 August 2024). Add them to `data/media.json` if they cite the paper
 
 ## Features
 

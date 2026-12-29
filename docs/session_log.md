@@ -28,6 +28,11 @@ A record of changes across computers and sessions. Newest entry first.
 
 ## Log
 
+### 2026-12-29, Callum's Windows PC (8): more news coverage
+- **Changed:** Checked the Altmetric pages for the visual humour chapter, the tradwife paper and "White Warriors and Weak Women". Added one article citing the tradwife paper, and a Global Voices article that discusses Callum's rallies commentary. Each entry under "Research cited in the news" now says which study it cites.
+- **Unfinished / next:** Two stories Altmetric lists without links. See `docs/todo.md`.
+- **Watch out for:** Articles by co-authors, reprints and translations are left out on purpose.
+
 ### 2026-12-29, Callum's Windows PC (7): research cited in the news
 - **Changed:** The Media page has a "Research cited in the news" section: five articles by other writers that cite *Beyond the Clickbait*, found on its Altmetric page and each checked. A section in `data/media.json` can now have a `note` under its heading.
 - **Unfinished / next:** Callum to send Altmetric pages for other papers, if wanted.
