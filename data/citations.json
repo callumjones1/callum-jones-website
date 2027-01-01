@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2027-01-01",
   "totals": {
     "citations": {
-      "all": 848,
-      "recent": 819
+      "all": 852,
+      "recent": 821
     },
     "hIndex": {
       "all": 12,
@@ -14,7 +14,7 @@
       "recent": 14
     }
   },
-  "sinceYear": 2021,
+  "sinceYear": 2022,
   "years": [
     {
       "year": 2020,
@@ -42,12 +42,12 @@
     },
     {
       "year": 2026,
-      "count": 299
+      "count": 301
     }
   ],
   "counts": {
     "https://doi.org/10.1177/1461444819887141": {
-      "count": 337,
+      "count": 340,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10244078919334708942"
     },
     "https://doi.org/10.1080/1369118X.2020.1751867": {
@@ -74,13 +74,13 @@
       "count": 27,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17063239620915914096"
     },
+    "https://doi.org/10.1080/1057610X.2024.2318813": {
+      "count": 25,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3659317225643053361"
+    },
     "https://doi.org/10.5210/fm.v28i3.12854": {
       "count": 25,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11239774648936903195"
-    },
-    "https://doi.org/10.1080/1057610X.2024.2318813": {
-      "count": 24,
-      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3659317225643053361"
     },
     "https://doi.org/10.4324/9781003325437": {
       "count": 24,
